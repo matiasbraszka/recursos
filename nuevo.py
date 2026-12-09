@@ -6,6 +6,7 @@ recurso.json:
 { "slug": "sistema-de-contenido", "tipo": "Guía gratuita", "titulo": "El sistema que ...",
   "resaltar": "sistema",                      # palabra del título en Instrument Serif celeste (opcional)
   "bajada": "...", "puntos": ["...", "..."],
+  "wa_interes": "instalar … en mi negocio",    # cierra el mensaje de WhatsApp «vengo del recurso X y me interesa …»
   "archivo": "C:/.../guia.pdf",               # se copia a la carpeta (o "link": "https://..." si es externo)
   "boton": "Abrir el recurso gratis",
   "portada": "C:/.../portada.jpg",
@@ -18,6 +19,14 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 BASE = "https://recursos.matiasbraszka.com"
+WHATSAPP = "5492923514625"  # Matías 09/12: el CTA de los recursos va a su WhatsApp con mensaje pre-armado
+
+
+def wa_link(r: dict) -> str:
+    """WhatsApp de Matías con el mensaje armado: «Hola Matías, vengo del recurso X y me interesa Y» (campo wa_interes)."""
+    from urllib.parse import quote
+    msj = f"Hola Matías, vengo del recurso «{r['titulo']}» y me interesa {r.get('wa_interes', 'armar este sistema en mi negocio')}."
+    return f"https://wa.me/{WHATSAPP}?text={quote(msj)}"
 
 
 def main(ruta: str) -> None:
@@ -40,7 +49,8 @@ def main(ruta: str) -> None:
               "puntos": "".join(f"<li>{e(p)}</li>" for p in r.get("puntos", [])), "recurso": e(recurso),
               "boton": e(r.get("boton", "Abrir el recurso gratis")), "slug": r["slug"], "base": BASE,
               "cta_titulo": e(r.get("cta_titulo", "¿Querés este sistema funcionando en tu negocio?")),
-              "cta_bajada": e(r.get("cta_bajada", "Escribime por DM y vemos cómo armarlo en tu operación."))}
+              "cta_bajada": e(r.get("cta_bajada", "Escribime por WhatsApp y vemos cómo armarlo en tu operación.")),
+              "cta_boton": e(r.get("cta_boton", "Escribime por WhatsApp")), "cta_link": e(wa_link(r))}
     page = (RAIZ / "plantilla.html").read_text("utf-8")
     for k, v in campos.items(): page = page.replace("{{" + k + "}}", v)
     (d / "index.html").write_text(page, "utf-8")
