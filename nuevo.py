@@ -17,7 +17,7 @@ import html, json, shutil, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-BASE = "https://matiasbraszka.github.io/recursos"
+BASE = "https://recursos.matiasbraszka.com"
 
 
 def main(ruta: str) -> None:
