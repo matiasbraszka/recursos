@@ -30,7 +30,7 @@
    "pasos": [
     {
      "t": "Open Generative AI · en vez de Higgsfield",
-     "p": "<b>Para qué es:</b> un estudio para crear imágenes y videos con IA, con cientos de modelos en un solo lugar. <b>Cómo se usa:</b> instalás la app de escritorio, elegís el modelo, escribís lo que querés y generás. Con modelos en la nube cargás una clave de Muapi (se paga por uso); con modelos locales no hace falta clave, pero necesitás una buena placa de video. <a href=\"https://github.com/Anil-matcha/Open-Generative-AI\">github.com/Anil-matcha/Open-Generative-AI</a>"
+     "p": "<b>Para qué es:</b> un estudio para crear imágenes y videos con IA, con cientos de modelos en un solo lugar. <b>Cómo se usa:</b> instalás la app de escritorio, elegís el modelo, escribís lo que querés y generás. Con modelos en la nube cargás una clave de Muapi (se paga por uso); con modelos locales no hace falta clave, pero necesitás una buena placa de video. <a href=\"https://github.com/Anil-matcha/Open-Generative-AI\">github.com/Anil-matcha/Open-Generative-AI</a> <br><b>Descargar la app:</b> <a href=\"https://github.com/Anil-matcha/Open-Generative-AI/releases/latest\">la última versión para Windows, Mac o Linux</a> · <b>Probarla sin instalar:</b> <a href=\"https://muapi.ai/open-generative-ai\">versión online</a>"
     },
     {
      "t": "VoiceStudio · en vez de ElevenLabs",
@@ -42,7 +42,7 @@
     },
     {
      "t": "OpenWhispr · en vez de Wispr Flow",
-     "p": "<b>Para qué es:</b> dictar en vez de escribir. <b>Cómo se usa:</b> apretás un atajo de teclado, hablás y el texto aparece donde está el cursor, en cualquier programa. Podés usar modelos locales (privado, sin internet) o en la nube con tu propia clave. Se instala en tu computadora. <a href=\"https://github.com/OpenWhispr/openwhispr\">github.com/OpenWhispr/openwhispr</a>"
+     "p": "<b>Para qué es:</b> dictar en vez de escribir. <b>Cómo se usa:</b> apretás un atajo de teclado, hablás y el texto aparece donde está el cursor, en cualquier programa. Podés usar modelos locales (privado, sin internet) o en la nube con tu propia clave. Se instala en tu computadora. <a href=\"https://github.com/OpenWhispr/openwhispr\">github.com/OpenWhispr/openwhispr</a> <br><b>Descargar la app:</b> <a href=\"https://github.com/OpenWhispr/openwhispr/releases/latest\">la última versión para Windows, Mac o Linux</a>"
     },
     {
      "t": "Cap · en vez de Loom",
@@ -61,7 +61,7 @@
      "p": "<b>Para qué es:</b> atender a tus clientes desde una sola bandeja: el chat de tu web, el email y otros canales, con todo tu equipo. <b>Cómo se usa:</b> pegás el chat en tu web, conectás tus canales y respondés desde el panel. <a href=\"https://github.com/chatwoot/chatwoot\">github.com/chatwoot/chatwoot</a>"
     }
    ],
-   "aviso": "<b>Ojo:</b> no todas van en un servidor. <b>OpenWhispr</b> y <b>Open Generative AI</b> son apps de escritorio: se instalan en tu computadora. Cap y AppFlowy tienen las dos partes: la app en tu compu y la parte web en tu servidor. El prompt ya lo tiene en cuenta.",
+   "aviso": "<b>Ojo:</b> OpenWhispr y Open Generative AI son apps de escritorio: no van en el servidor, se bajan desde su link de descarga y se instalan en tu computadora. Cap y AppFlowy tienen las dos partes: la app en tu compu y la parte web en tu servidor. El prompt ya lo tiene en cuenta.",
    "capturas": []
   },
   "p2": {
