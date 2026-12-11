@@ -1,0 +1,96 @@
+{
+ "slug": "8-apps-gratis",
+ "tipo": "Guía gratis",
+ "titulo": "8 apps gratis para dejar de pagar",
+ "resaltar": "gratis",
+ "bajada": "Las alternativas abiertas a Higgsfield, ElevenLabs, Notion, Wispr Flow, Loom, Asana, Calendly e Intercom, y el prompt para que Claude te las instale en tu servidor.",
+ "puntos": [
+  "El prompt para que Claude te instale las 8 (o las que elijas)",
+  "El link a cada repositorio en GitHub",
+  "Para qué sirve cada una y cómo se usa"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/propios/8-apps/portada.png",
+ "wa_interes": "montar estas herramientas gratis en mi servidor",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/8-apps-gratis",
+  "slug": "8-apps-gratis",
+  "tema": "Apps gratis",
+  "titulo": "8 apps gratis para dejar de pagar",
+  "resaltar": "gratis",
+  "bajada": "Las alternativas abiertas a Higgsfield, ElevenLabs, Notion, Wispr Flow, Loom, Asana, Calendly e Intercom, y el prompt para que Claude te las instale en tu servidor.",
+  "puntos": [
+   "El prompt para que Claude te instale las 8 (o las que elijas)",
+   "El link a cada repositorio en GitHub",
+   "Para qué sirve cada una y cómo se usa"
+  ],
+  "p1": {
+   "h2": "Las 8 herramientas, <em>una por una</em>",
+   "pasos": [
+    {
+     "t": "Open Generative AI · en vez de Higgsfield",
+     "p": "<b>Para qué es:</b> un estudio para crear imágenes y videos con IA, con cientos de modelos en un solo lugar. <b>Cómo se usa:</b> instalás la app de escritorio, elegís el modelo, escribís lo que querés y generás. Con modelos en la nube cargás una clave de Muapi (se paga por uso); con modelos locales no hace falta clave, pero necesitás una buena placa de video. <a href=\"https://github.com/Anil-matcha/Open-Generative-AI\">github.com/Anil-matcha/Open-Generative-AI</a>"
+    },
+    {
+     "t": "VoiceStudio · en vez de ElevenLabs",
+     "p": "<b>Para qué es:</b> clonar y diseñar voces, doblar videos, dictar, transcribir y hacer audiolibros, todo en tu equipo y en cientos de idiomas. <b>Cómo se usa:</b> abrís la app, bajás solo los modelos de voz que necesitás, subís una muestra de tu voz o escribís el texto y generás el audio. También corre en un servidor con Docker. <a href=\"https://github.com/debpalash/VoiceStudio\">github.com/debpalash/VoiceStudio</a>"
+    },
+    {
+     "t": "AppFlowy · en vez de Notion",
+     "p": "<b>Para qué es:</b> documentos, wikis, tareas y bases de datos con IA, con tus datos bajo tu control. <b>Cómo se usa:</b> instalás la app (Mac, Windows o Linux) y armás páginas y tableros como en Notion. Si montás AppFlowy Cloud en tu servidor, lo compartís con tu equipo. <a href=\"https://github.com/AppFlowy-IO/AppFlowy\">github.com/AppFlowy-IO/AppFlowy</a>"
+    },
+    {
+     "t": "OpenWhispr · en vez de Wispr Flow",
+     "p": "<b>Para qué es:</b> dictar en vez de escribir. <b>Cómo se usa:</b> apretás un atajo de teclado, hablás y el texto aparece donde está el cursor, en cualquier programa. Podés usar modelos locales (privado, sin internet) o en la nube con tu propia clave. Se instala en tu computadora. <a href=\"https://github.com/OpenWhispr/openwhispr\">github.com/OpenWhispr/openwhispr</a>"
+    },
+    {
+     "t": "Cap · en vez de Loom",
+     "p": "<b>Para qué es:</b> grabar la pantalla (y tu cámara) y compartirlo con un link, con comentarios y transcripción. <b>Cómo se usa:</b> instalás la app, grabás, recortás y mandás el link. Si montás Cap Web en tu servidor, los videos quedan guardados en tu infraestructura. <a href=\"https://github.com/CapSoftware/Cap\">github.com/CapSoftware/Cap</a>"
+    },
+    {
+     "t": "OpenProject · en vez de Asana",
+     "p": "<b>Para qué es:</b> gestionar proyectos y equipos: tareas, tableros, diagramas de Gantt y planificación. <b>Cómo se usa:</b> entrás desde el navegador, creás un proyecto, cargás las tareas y asignás responsables y fechas. <a href=\"https://github.com/opf/openproject\">github.com/opf/openproject</a>"
+    },
+    {
+     "t": "Cal.diy · en vez de Calendly",
+     "p": "<b>Para qué es:</b> que te reserven reuniones sin ir y venir por mensajes. <b>Cómo se usa:</b> conectás tu calendario, definís en qué horarios estás disponible y compartís tu link para que elijan el turno. Es la edición comunitaria de Cal.com y solo existe para montarla en tu propio servidor. <a href=\"https://github.com/calcom/cal.diy\">github.com/calcom/cal.diy</a>"
+    },
+    {
+     "t": "Chatwoot · en vez de Intercom",
+     "p": "<b>Para qué es:</b> atender a tus clientes desde una sola bandeja: el chat de tu web, el email y otros canales, con todo tu equipo. <b>Cómo se usa:</b> pegás el chat en tu web, conectás tus canales y respondés desde el panel. <a href=\"https://github.com/chatwoot/chatwoot\">github.com/chatwoot/chatwoot</a>"
+    }
+   ],
+   "aviso": "<b>Ojo:</b> no todas van en un servidor. <b>OpenWhispr</b> y <b>Open Generative AI</b> son apps de escritorio: se instalan en tu computadora. Cap y AppFlowy tienen las dos partes: la app en tu compu y la parte web en tu servidor. El prompt ya lo tiene en cuenta.",
+   "capturas": []
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt para que Claude te las instale",
+    "sub": "Pegalo en Claude Code, con acceso a tu servidor. Cambiá lo que está entre [corchetes] y borrá de la lista las que no quieras.",
+    "texto": "Quiero que me instales estas herramientas de código abierto en mi servidor. Mis datos:\n- Servidor: [IP del servidor], usuario [usuario], acceso por SSH con [mi clave / mi contraseña].\n- Dominio: [tudominio.com] (voy a apuntar subdominios a la IP del servidor).\n- Cuáles instalar: [todas] (si no quiero alguna, la borro de la lista).\n\nPara el servidor (con Docker, cada una en su subdominio con HTTPS):\n1. Chatwoot, atención al cliente (reemplaza a Intercom): https://github.com/chatwoot/chatwoot → chat.[tudominio.com]\n2. Cal.diy, agenda de reuniones (reemplaza a Calendly): https://github.com/calcom/cal.diy → agenda.[tudominio.com]\n3. OpenProject, gestión de proyectos (reemplaza a Asana): https://github.com/opf/openproject → proyectos.[tudominio.com]\n4. AppFlowy Cloud, para usar AppFlowy (reemplaza a Notion) con mi equipo: https://github.com/AppFlowy-IO/AppFlowy → notas.[tudominio.com]\n5. Cap Web, para guardar y compartir las grabaciones de Cap (reemplaza a Loom): https://github.com/CapSoftware/Cap → videos.[tudominio.com]\n6. VoiceStudio, voces con IA (reemplaza a ElevenLabs), con su imagen de Docker: https://github.com/debpalash/VoiceStudio → voces.[tudominio.com]\n\nPara mi computadora (son apps de escritorio: pasame el link de descarga para mi sistema, [Windows / Mac / Linux], y los pasos):\n7. OpenWhispr, dictado por voz (reemplaza a Wispr Flow): https://github.com/OpenWhispr/openwhispr\n8. Open Generative AI, imágenes y videos con IA (reemplaza a Higgsfield): https://github.com/Anil-matcha/Open-Generative-AI\nY además: la app de escritorio de Cap conectada a mi servidor y la de AppFlowy conectada a mi AppFlowy Cloud.\n\nCómo quiero que trabajes:\n- Antes de instalar cada una, leé su README y su guía oficial para autoalojarla (self-hosting) y seguí esa. No inventes configuraciones.\n- Revisá primero que el servidor tenga recursos suficientes (si van todas, recomendado 8 GB de RAM o más) y avisame si no alcanza antes de seguir.\n- Instalá Docker si no está, y un proxy inverso (por ejemplo Caddy) para que cada herramienta tenga su subdominio con HTTPS.\n- Decime qué registros DNS tengo que crear y esperá a que te confirme que están.\n- De a una: instalá, probá que abra en el navegador y recién ahí pasá a la siguiente.\n- Generá contraseñas y claves seguras (no uses las de ejemplo) y guardalas en un archivo del servidor que solo pueda leer root.\n- Dejá todo configurado para que arranque solo si el servidor se reinicia, con un respaldo diario de las bases de datos.\n- Al final, dame una tabla con cada herramienta, su dirección, el usuario administrador y lo que me falta configurar a mí (por ejemplo, el correo de salida de Chatwoot y Cal.diy)."
+   },
+   "tips": [
+    [
+     "Empezá por las que más pagás.",
+     "No hace falta montar las 8 el primer día: borrá de la lista las que no uses."
+    ],
+    [
+     "Un servidor alcanza para todas.",
+     "Si tiene memoria suficiente, Claude las deja cada una en su subdominio."
+    ],
+    [
+     "Leé las licencias.",
+     "Son de código abierto y gratis para usar; si las vas a revender o modificar, revisá la licencia de cada repositorio."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés que te las dejemos funcionando?",
+   "bajada": "Uso este tipo de herramientas para no pagar de más. Si querés montarlas en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "montar estas herramientas gratis en mi servidor"
+  }
+ },
+ "cta_titulo": "¿Querés que te las dejemos funcionando?",
+ "cta_bajada": "Uso este tipo de herramientas para no pagar de más. Si querés montarlas en tu negocio, escribime por WhatsApp y lo vemos juntos."
+}
