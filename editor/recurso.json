@@ -6,15 +6,161 @@
  "bajada": "El paso a paso que uso para editar mis reels con Claude Code: la carpeta, las 5 skills y los prompts, listos para copiar.",
  "puntos": [
   "Cómo instalar Claude Code de escritorio y ordenar la carpeta de trabajo",
-  "Las 5 skills: subtítulos, animaciones, escenas, audio y análisis de referencias",
-  "Un solo prompt para instalar todo de una vez",
-  "Cómo definir tu estilo con 5 videos",
-  "El prompt final para editar cada reel, y los 6 errores que te ahorro"
+  "Las 5 skills (subtítulos, animaciones, escenas, audio y análisis de referencias) y un prompt para instalarlas todas",
+  "Cómo definir tu estilo con 5 videos y el prompt final para editar cada reel"
  ],
  "archivo": "E:/lead-magnets/propios/editor/claude-code-edita-tus-videos.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:/lead-magnets/propios/editor/portada.jpg",
  "cta_titulo": "¿Querés este sistema funcionando en tu negocio?",
  "cta_bajada": "Escribime por WhatsApp y lo dejamos armado con tu estilo, tu marca y tus videos.",
- "wa_interes": "armar el sistema de edición de videos con IA para mi marca"
+ "wa_interes": "armar el sistema de edición de videos con IA para mi marca",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/editor",
+  "slug": "editor",
+  "tema": "edición de video",
+  "titulo": "Claude Code edita tus videos",
+  "resaltar": "edita tus videos",
+  "bajada": "El paso a paso que uso para editar mis reels con Claude Code: la carpeta, las 5 skills y los prompts, listos para copiar.",
+  "puntos": [
+   "Cómo instalar Claude Code de escritorio y ordenar la carpeta de trabajo",
+   "Las 5 skills (subtítulos, animaciones, escenas, audio y análisis de referencias) y un prompt para instalarlas todas",
+   "Cómo definir tu estilo con 5 videos y el prompt final para editar cada reel"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Pasos 1 y 2",
+     "t": "Tu estudio de edición armado",
+     "p": "Claude Code de escritorio y una carpeta ordenada donde no se mezcla nada."
+    },
+    {
+     "k": "Pasos 3 y 4",
+     "t": "Un editor con tu estilo",
+     "p": "Cinco skills instaladas y un estilo.md con tus reglas, con números concretos."
+    },
+    {
+     "k": "Paso 5",
+     "t": "Cada reel con un prompt",
+     "p": "Subís los brutos, pegás el prompt final y revisás el resultado antes de exportar."
+    }
+   ],
+   "h2": "Los 5 pasos, en este orden",
+   "pasos": [
+    {
+     "t": "Instalá Claude Code de escritorio, no el del navegador",
+     "p": "Bajalo desde claude.ai/download (Windows o Mac), entrá con tu cuenta y abrí la pestaña <b>Code</b>. La versión del navegador no puede tocar archivos de tu computadora ni correr programas: para editar video necesitás la de escritorio."
+    },
+    {
+     "t": "Creá una carpeta y adentro tres más",
+     "p": "Una carpeta <b>Editor de videos/</b> con <b>material grabado/</b> (los brutos, tal cual salen del celular), <b>referencias/</b> (los 5 videos de estilo y el estilo.md que arma Claude) y <b>resultados/</b> (donde Claude deja cada video terminado). Abrila en Claude Code y dale permiso para leer y escribir adentro. Tres reglas: un video, una subcarpeta dentro de material grabado; nombres sin tildes ni espacios raros (toma1.mp4); y no borres los brutos hasta aprobar el resultado.",
+     "ok": "Claude Code tiene abierta la carpeta y puede leer y escribir adentro."
+    },
+    {
+     "t": "Instalá las 5 skills con un solo prompt",
+     "p": "<b>subtitulos-reels</b> (subtítulos animados palabra por palabra), <b>audio-sfx</b> (voz limpia, música que baja sola y efectos) e <b>instagram-analyzer</b> (desarma tus referencias y escribe tu estilo) van en el paquete de esta guía. <b>remotion</b> (animaciones hechas con código) e <b>hyperframes</b> (escenas armadas como páginas web y pasadas a video) son las skills oficiales y se instalan desde su fuente. Descomprimí el paquete dentro de la carpeta y pegá el prompt de instalación.",
+     "ok": "Claude te confirma con una lista que las 5 skills quedaron disponibles."
+    },
+    {
+     "t": "Definí tu estilo con 5 videos",
+     "p": "Claude no sabe qué es «lindo» para vos. Le mostrás cinco videos (tuyos si ya tenés una estética; si no, de cuentas que te gusten y del mismo tipo de video que vas a hacer) y él escribe las reglas en <b>referencias/estilo.md</b>: cada cuánto corta, cómo son los subtítulos, qué animaciones y qué música. Cinco alcanza: con menos copia de más a un solo video; con más de ocho, el estilo se vuelve un promedio sin gracia.",
+     "ok": "leíste el resumen de 10 líneas y te representa. Si algo no («no quiero tantos zooms»), pedile que corrija el estilo.md."
+    },
+    {
+     "t": "Subí los brutos y pegá el prompt final",
+     "p": "Copiá las tomas en <b>material grabado/&lt;nombre-del-video&gt;/</b> y pegá el prompt final. Para revisar: mirá el video entero una vez, con sonido, como en el celular; pedí cambios concretos («el subtítulo del segundo 12 tapa el gráfico»); y lo que corrijas dos veces, que lo agregue al estilo.md.",
+     "ok": "el video terminado está en resultados/&lt;nombre-del-video&gt;/final.mp4 y lo aprobaste mirándolo en el celular."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> el error más común es pedirle «editalo lindo». Antes de editar, definí el estilo con cinco videos: ese estilo.md es lo que hace que cada video salga más rápido que el anterior.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Los prompts y las skills, <em>textuales</em>",
+   "sub": "Los tres prompts en el orden en que se usan y las tres skills del paquete completas, por si preferís crearlas a mano en .claude/skills/&lt;nombre&gt;/SKILL.md.",
+   "pasos": [
+    {
+     "t": "Instalar todo de una vez",
+     "prompt": "Quiero usar esta carpeta para editar reels. Hacé esto en orden y avisame si algo falla:\n1. Revisá si tengo ffmpeg, Python 3.10+ y Node.js 22+. Instalá lo que falte\n   (en Windows con winget, en Mac con brew) y faster-whisper con pip.\n2. Descomprimí skills-editor.zip y copiá subtitulos-reels, audio-sfx e\n   instagram-analyzer a .claude/skills/ dentro de esta carpeta.\n3. Instalá las skills oficiales: npx skills add remotion-dev/skills\n   y npx skills add heygen-com/hyperframes\n4. Confirmá con una lista que las 5 skills quedaron disponibles."
+    },
+    {
+     "t": "Definir el estilo",
+     "prompt": "Usá la skill instagram-analyzer con los 5 videos de la carpeta referencias.\nDesarmá cada uno (gancho, ritmo de cortes, subtítulos, animaciones,\nzooms, música y efectos) y después escribí referencias/estilo.md con\nlas reglas que se repiten, con números concretos.\nAl final mostrame un resumen de 10 líneas del estilo para que lo apruebe."
+    },
+    {
+     "t": "Prompt final: editar un reel",
+     "prompt": "Editá el reel de material grabado/[nombre-del-video] siguiendo\nreferencias/estilo.md. Formato 1080x1920, 30 fps.\n1. Transcribí todo y quedate con la mejor toma de cada frase.\n   Cortá silencios, repeticiones y errores.\n2. Que los primeros 3 segundos sean el gancho: arrancá con la frase\n   más fuerte, sin silencio al principio.\n3. Subtítulos con subtitulos-reels.\n4. Animaciones y textos en pantalla con remotion o hyperframes, solo\n   donde refuercen lo que digo (datos, pasos, nombres de herramientas).\n5. Audio con audio-sfx: voz limpia, música de fondo, efectos en cortes.\n6. Antes de exportar, mostrame una hoja de cuadros y la lista de\n   cortes para que la apruebe.\nGuardá el resultado en resultados/[nombre-del-video]/final.mp4"
+    },
+    {
+     "t": "Skill subtitulos-reels (SKILL.md)",
+     "prompt": "---\nname: subtitulos-reels\ndescription: Transcribe un video vertical palabra por palabra y le quema subtítulos animados (la palabra que se dice resaltada en color), ubicados en la zona segura de Instagram, TikTok y Shorts. Usar cuando digan \"poné subtítulos\", \"subtitulá este reel\", \"subtítulos animados\" o cuando el prompt de edición pida subtítulos.\n---\n\n# Subtítulos para reels\n\n## Qué necesitás instalado\n- `ffmpeg` en el PATH.\n- Python 3.10+ con `faster-whisper` (`pip install faster-whisper`). Si hay placa NVIDIA, usá `device=\"cuda\"`; si no, `cpu` con `compute_type=\"int8\"`.\n\n## Pasos\n1. **Transcribir con tiempos por palabra.** Modelo `large-v3` (o `medium` si la PC es lenta), `word_timestamps=True`,\n   idioma del video. Guardá `resultados/<nombre>/palabras.json` con `[{\"w\": \"hola\", \"a\": 0.42, \"b\": 0.71}, ...]`.\n2. **Corregir antes de quemar.** Leé la transcripción completa y arreglá nombres propios, marcas y palabras mal\n   escuchadas. Nunca cambies lo que la persona dice: solo cómo se escribe.\n3. **Armar los bloques.** De 1 a 3 palabras por bloque, cortando en pausas (> 0,25 s) y en signos de puntuación.\n   Nunca dejes un bloque más de 1,2 s en pantalla.\n4. **Estilo.** Si existe `referencias/estilo.md`, usá su fuente, tamaño y colores. Si no:\n   - fuente gruesa (Montserrat ExtraBold o similar), 78–90 px sobre 1080×1920, mayúsculas;\n   - blanco con borde negro de 6 px y sombra suave;\n   - la palabra que se está diciendo, resaltada en el color de la marca (pastilla de fondo o color de letra);\n   - entrada con un pop chico (escala 85 % → 100 % en 0,08 s).\n5. **Posición: zona segura.** El centro del subtítulo, entre 1100 y 1450 px desde arriba (en 1080×1920).\n   Más abajo lo tapan el texto y los botones de la app. Si el bloque choca con un texto o gráfico del video, subilo.\n6. **Quemar.** Generá un `.ass` con un evento por bloque (o renderizá los cuadros con HTML si el estilo lo pide) y quemalo:\n   `ffmpeg -i in.mp4 -vf \"ass=subs.ass\" -c:v libx264 -crf 18 -preset medium -c:a copy out.mp4`.\n7. **Control.** Sacá 6 cuadros repartidos (`ffmpeg -ss T -i out.mp4 -frames:v 1 c_T.jpg`), miralos y confirmá:\n   nada cortado, nada tapado, sincronía con la voz (que no se adelante ni se atrase más de 0,1 s).\n\n## Salida\n`resultados/<nombre>/<nombre>-subtitulado.mp4` y el `.ass` al lado, para retocar si hace falta.\n"
+    },
+    {
+     "t": "Skill audio-sfx (SKILL.md)",
+     "prompt": "---\nname: audio-sfx\ndescription: Deja prolijo el audio de un reel - limpia la voz, suma música de fondo que baja sola cuando hablás, pone efectos de sonido en los cortes y animaciones, y normaliza el volumen para redes. Usar cuando digan \"arreglá el audio\", \"poné música\", \"sumá efectos\", \"sonido del reel\".\n---\n\n# Audio y efectos para reels\n\n## Qué necesitás\n- `ffmpeg` en el PATH.\n- Una carpeta `sonidos/` con tu música y tus efectos (whoosh, pop, click, riser). Usá solo bibliotecas libres de\n  derechos o con licencia (la biblioteca de audio de YouTube, Pixabay, o la de tu editor). Nunca bajes música comercial.\n\n## Reglas\n- **La voz manda.** La música va entre −22 y −28 dB por debajo de la voz y baja sola cuando hablás (ducking).\n- **Un efecto tiene que tener sentido**: un whoosh en un cambio de escena, un pop cuando aparece un texto, un click\n  cuando se toca algo en pantalla. Nada de efectos por las dudas: máximo uno cada 2–3 segundos.\n- **El primer segundo no es silencio.** El video arranca con voz o con un golpe de sonido.\n\n## Pasos\n1. **Limpiar la voz**: `highpass=f=80, afftdn=nf=-25, acompressor=threshold=-18dB:ratio=3:attack=5:release=120`.\n2. **Cortar silencios largos** (si el pedido lo dice): detectalos con `silencedetect=n=-35dB:d=0.45` y proponé los cortes\n   antes de aplicarlos.\n3. **Música**: elegí un tema de `sonidos/musica/` que vaya con el tono (lee `referencias/estilo.md` si existe). Mezclá con\n   ducking: `[musica][voz]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300`. Fundido de entrada 0,5 s\n   y de salida 1 s.\n4. **Efectos**: tomá los tiempos de los cortes y de las animaciones (del plan de edición o de la timeline de Remotion /\n   HyperFrames) y poné cada efecto 2–3 cuadros antes del cambio. Volumen de efectos: −12 a −18 dB.\n5. **Normalizar**: `loudnorm=I=-14:TP=-1.5:LRA=11` (lo que piden Instagram, TikTok y YouTube).\n6. **Control**: escuchá el principio, un corte y el final; confirmá que la voz se entiende siempre por encima de todo.\n\n## Salida\n`resultados/<nombre>/<nombre>-audio.wav` (o el video final con el audio ya mezclado) y una lista de qué efecto va en\nqué segundo, para poder ajustarlo.\n"
+    },
+    {
+     "t": "Skill instagram-analyzer (SKILL.md)",
+     "prompt": "---\nname: instagram-analyzer\ndescription: Desarma reels de referencia (de Instagram, TikTok o archivos sueltos) segundo a segundo - gancho, ritmo de cortes, subtítulos, animaciones, música - y guarda el estilo en referencias/estilo.md para que la edición lo copie. Usar cuando digan \"analizá estos reels\", \"definí mi estilo\", \"mirá estas referencias\".\n---\n\n# Analizar reels de referencia\n\n## Qué necesitás\n- `ffmpeg` y Python con `faster-whisper`.\n- Los videos de referencia en `referencias/` (descargados por vos), o los links públicos: si está `yt-dlp` instalado\n  (`pip install yt-dlp`), bajalos con `yt-dlp -o \"referencias/%(id)s.%(ext)s\" <link>`. Si un link pide login, pedile\n  a la persona que lo descargue y lo deje en la carpeta.\n\n## Pasos (por cada video)\n1. **Datos**: duración, resolución, fps (`ffprobe`).\n2. **Cortes**: `ffmpeg -i v.mp4 -vf \"select='gt(scene,0.3)',showinfo\" -f null -` → lista de segundos donde cambia el plano.\n   Calculá el promedio de segundos por plano.\n3. **Hoja de cuadros**: 1 cuadro por segundo en una grilla (`fps=1,scale=270:-1,tile=6x5`). Miralas.\n4. **Transcripción** con tiempos por palabra.\n5. **Desarmar**, anotando en `referencias/analisis/<video>.md`:\n   - gancho (0–3 s): qué se dice, qué se ve, qué pasa en pantalla;\n   - estructura: gancho → desarrollo → giro → cierre/CTA, con los segundos;\n   - subtítulos: fuente, tamaño, color, cuántas palabras, dónde van, cómo entran;\n   - animaciones y gráficos: qué aparece, cada cuánto;\n   - zooms, cortes, transiciones;\n   - música y efectos;\n   - qué lo hace funcionar en una frase.\n\n## Estilo común\nCuando hay 3 a 5 videos analizados, buscá lo que se repite y escribí `referencias/estilo.md` con reglas concretas y\nnúmeros (ej.: «un corte cada 1,8 s», «subtítulos de 2 palabras, amarillo en la palabra activa, a 1250 px»,\n«zoom de 110 % en cada frase importante»). Eso es lo que leen las otras skills al editar.\n"
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude Code de escritorio",
+     "plan pago de Claude (Pro alcanza)"
+    ],
+    [
+     "ffmpeg, Python 3.10+ y Node.js 22+",
+     "los instala Claude en el paso 3"
+    ],
+    [
+     "Una computadora normal",
+     "con NVIDIA transcribe más rápido"
+    ],
+    [
+     "5 videos editados que te gusten",
+     "para definir el estilo"
+    ]
+   ],
+   "tips": [
+    [
+     "Subtítulos más arriba de lo que parece.",
+     "La descripción y los botones de Instagram tapan el último tercio; la skill ya los pone en la zona segura."
+    ],
+    [
+     "Animá solo lo que decís.",
+     "Si todo se mueve, nada se destaca. Y la música siempre de fondo, bajando cuando hablás."
+    ],
+    [
+     "Correcciones cortas, una por mensaje.",
+     "Primero el prompt final; después cada cambio por separado. Y aprobá mirándolo en el celular."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Descargar las 3 skills (ZIP)",
+    "url": "https://recursos.matiasbraszka.com/editor/skills-editor.zip",
+    "nota": "subtitulos-reels, audio-sfx e instagram-analyzer. Descomprimilo dentro de la carpeta del paso 2."
+   },
+   {
+    "t": "Descargar Claude Code de escritorio",
+    "url": "https://claude.ai/download"
+   },
+   {
+    "t": "Skill oficial de Remotion",
+    "url": "https://github.com/remotion-dev/skills"
+   },
+   {
+    "t": "Skill oficial de HyperFrames",
+    "url": "https://github.com/heygen-com/hyperframes"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés este sistema funcionando en tu negocio?",
+   "bajada": "Escribime por WhatsApp y lo dejamos armado con tu estilo, tu marca y tus videos.",
+   "wa_interes": "armar el sistema de edición de videos con IA para mi marca"
+  }
+ }
 }

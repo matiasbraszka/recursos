@@ -6,9 +6,7 @@
  "bajada": "Lo que hace mi IA en una noche, paso por paso, con los prompts que uso para que puedas armar la tuya.",
  "puntos": [
   "Cómo encontrar los reels que reventaron en tu rubro (la regla de las 3 veces la mediana)",
-  "Cómo desarmar un reel ganador: gancho, estructura y ritmo",
-  "Cómo adaptar el guion a tu marca sin copiar",
-  "Voz clonada, escenas y subtítulos hechos por código",
+  "Cómo desarmar un reel ganador y adaptar el guion a tu marca sin copiar",
   "Los 5 prompts para Claude Code, listos para copiar"
  ],
  "archivo": "E:/lead-magnets/propios/maquina/la-maquina-de-contenido.pdf",
@@ -16,5 +14,145 @@
  "portada": "E:/lead-magnets/propios/maquina/portada.png",
  "cta_titulo": "¿Querés esta máquina funcionando en tu negocio?",
  "cta_bajada": "Escribime por WhatsApp y vemos cómo armarla con tu marca, tu voz y tus temas.",
- "wa_interes": "instalar la máquina de contenido en mi negocio o marca personal"
+ "wa_interes": "instalar la máquina de contenido en mi negocio o marca personal",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/maquina",
+  "slug": "maquina",
+  "tema": "contenido con IA",
+  "titulo": "La máquina por dentro",
+  "resaltar": "por dentro",
+  "bajada": "Lo que hace mi IA en una noche, paso por paso, con los prompts que uso para que puedas armar la tuya.",
+  "puntos": [
+   "Cómo encontrar los reels que reventaron en tu rubro (la regla de las 3 veces la mediana)",
+   "Cómo desarmar un reel ganador y adaptar el guion a tu marca sin copiar",
+   "Los 5 prompts para Claude Code, listos para copiar"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Pasos 1 y 2",
+     "t": "Ideas que ya funcionaron",
+     "p": "Una lista de los reels que reventaron en tu rubro, no de las cuentas más grandes."
+    },
+    {
+     "k": "Pasos 3 y 4",
+     "t": "Guiones con tu marca",
+     "p": "La estructura del reel ganador, contada con tus ejemplos y tu forma de hablar."
+    },
+    {
+     "k": "Pasos 5 y 6",
+     "t": "Videos listos para aprobar",
+     "p": "Tu voz, escenas, subtítulos y portada, y vos solo apretás «aprobar»."
+    }
+   ],
+   "h2": "Los 6 pasos de la máquina",
+   "pasos": [
+    {
+     "t": "Mira reels de tu rubro",
+     "p": "Con una cuenta de Instagram aparte, solo para investigar, seguís a 20 a 40 creadores de tu tema y guardás los reels que te gustan. Cada noche la máquina abre esa cuenta, lee tus guardados y revisa los últimos reels de cada referente."
+    },
+    {
+     "t": "Se queda con los que reventaron",
+     "p": "Un reel con 500 mil vistas en una cuenta de 5 millones es normal; uno con 200 mil en una cuenta que suele hacer 10 mil es una idea que funcionó. <b>La regla:</b> vistas del reel ÷ mediana de vistas de los últimos 15 reels de ese creador. Si da 3 o más, es candidato; si da 10 o más, va primero en la fila.",
+     "ok": "tenés una tabla con los outliers ordenados de mayor a menor."
+    },
+    {
+     "t": "Los transcribe y los desarma",
+     "p": "De cada reel elegido baja el video, lo transcribe con Whisper y saca una captura cada medio segundo (la hoja de cuadros: con solo el texto, la IA se pierde la mitad del reel). La ficha responde por qué funcionó: <b>gancho</b> (primeros 3 segundos), <b>estructura</b> (problema, giro, pasos, prueba, cierre), <b>ritmo</b> (cortes, textos en pantalla, sonidos) y <b>CTA</b>. Lo que no se copia: nombres, marcas y frases propias del creador."
+    },
+    {
+     "t": "Escribe un guion nuevo con tu marca",
+     "p": "Cambiar lo mínimo: misma estructura, mismo tipo de gancho, mismo ritmo; cambia todo lo que es tuyo (tema, ejemplos, forma de hablar y CTA). Para eso, una vez, armás el <b>cerebro de tu marca</b>: quién sos en dos líneas, a quién le hablás y qué le duele, cómo hablás (palabras que usás y que nunca usás), tus temas y ejemplos reales, y qué ofrecés al final.",
+     "ok": "leíste el guion, lo tocaste si hacía falta y lo aprobaste. Es el primer freno: recién ahí la máquina gasta en voz y video."
+    },
+    {
+     "t": "Lo narra con tu voz, anima cada escena y le pone subtítulos",
+     "p": "<b>Voz:</b> ElevenLabs lee el guion con tu voz clonada; validala antes de seguir, porque si suena plana nada lo salva. <b>Tiempos:</b> Whisper vuelve a escuchar esa voz y devuelve cada palabra con su segundo exacto. <b>Escenas:</b> una por tramo, hechas por código con tu paleta y tus tipografías. <b>Subtítulos y sonido:</b> nada importante por debajo de los 1500 px en un video de 1080×1920; música baja y sonidos solo donde tienen sentido."
+    },
+    {
+     "t": "Lo programa y lo publica",
+     "p": "Escribe la descripción, arma la portada y te lo deja para revisar. Una noche de punta a punta: a las 03:00 lee guardados y referentes, 03:25 elige los que reventaron, 03:40 los transcribe y desarma, 04:10 escribe los guiones, 08:30 vos los aprobás desde el celular (5 minutos), 08:35 voz, escenas, subtítulos, render y portada, 10:00 revisás el video y queda programado.",
+     "ok": "miraste el video terminado y apretaste «aprobar» (segundo freno). Se publica solo en Instagram, y si querés en TikTok y YouTube."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> la máquina no publica sola sin que la mires. Te ahorra 95 % del trabajo, pero hay dos frenos: cuando aprobás el guion y cuando aprobás el video. Y para investigar, siempre una cuenta aparte, nunca la principal.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Los 5 prompts para <em>Claude Code</em>",
+   "sub": "No hace falta saber programar: le explicás a Claude Code lo que querés en castellano, él escribe los scripts y los corre. Un prompt por paso; lo que está entre [corchetes] lo cambiás vos.",
+   "pasos": [
+    {
+     "t": "Mirar reels de tu rubro",
+     "prompt": "Armame un script en Python que abra mi cuenta de Instagram de investigación (ya logueada en un Chrome aparte), lea mis reels guardados y los últimos 20 reels de cada cuenta de esta lista: [cuentas]. De cada reel guardá en un JSON: link, creador, fecha, vistas, likes, comentarios y el texto de la descripción. Que vaya despacio, con pausas al azar, como una persona. Que no comente, no siga ni dé likes."
+    },
+    {
+     "t": "Quedarse con los que reventaron",
+     "prompt": "Con el JSON de reels, calculá para cada creador la mediana de vistas de sus últimos 15 reels. Marcá como \"outlier\" los reels que tengan 3 veces o más esa mediana y ordenalos de mayor a menor. Dame una tabla: creador, link, vistas, mediana, cuántas veces la supera y de qué trata en una línea."
+    },
+    {
+     "t": "Transcribir y desarmar",
+     "prompt": "Para este reel: bajalo, transcribilo con Whisper (con tiempos por palabra) y sacá una captura cada 0,5 segundos con ffmpeg. Armá una hoja de cuadros (una imagen con todas las capturas en grilla y su tiempo). Mirala junto con el texto y escribime una ficha: gancho, estructura por tramos con sus segundos, ritmo de cortes, recursos visuales, CTA y qué partes son propias del creador y no se pueden usar."
+    },
+    {
+     "t": "Guion nuevo con tu marca",
+     "prompt": "Leé el cerebro de mi marca (cerebro.md) y la ficha del reel. Escribí un guion nuevo para mi marca con la misma estructura, el mismo tipo de gancho y la misma duración por tramo. Usá mis ejemplos reales, no los del creador. Cambiá la palabra del CTA por una nueva: que tenga que ver con el tema, fácil de escribir y que no haya usado antes. Dame el guion por tramos con sus segundos, el texto en pantalla de cada uno y la descripción del post."
+    },
+    {
+     "t": "Voz, escenas y subtítulos",
+     "prompt": "Con el guion aprobado: generá la voz con ElevenLabs (mi voz, en español), transcribila con Whisper para tener los tiempos por palabra y armá el video vertical 1080×1920 a 30 fps con Python y ffmpeg. Una escena por tramo con mi paleta [colores] y mis tipografías [fuentes]. Subtítulos de 2–4 palabras, nunca por debajo de 1500 px. Música a −24 dB y volumen final en −14 LUFS. Antes de entregarlo, sacá una hoja de cuadros del resultado y revisala vos."
+    }
+   ],
+   "costo_titulo": "Lo que vas a necesitar",
+   "costo": [
+    [
+     "Claude Code",
+     "con tu suscripción de Claude"
+    ],
+    [
+     "Cuenta de Instagram aparte",
+     "solo para investigar"
+    ],
+    [
+     "Whisper",
+     "gratis, corre en tu PC"
+    ],
+    [
+     "ElevenLabs",
+     "tu voz clonada (2–3 min de grabación)"
+    ],
+    [
+     "HeyGen",
+     "opcional, tu avatar"
+    ],
+    [
+     "Python + ffmpeg",
+     "editar por código"
+    ],
+    [
+     "PC prendida de noche",
+     "o una rutina en la nube"
+    ]
+   ],
+   "tips": [
+    [
+     "No copies el guion textual.",
+     "Se nota, y a la larga te quita autoridad."
+    ],
+    [
+     "Subtítulos arriba.",
+     "La interfaz de Instagram tapa la parte de abajo y el reel pierde la mitad del mensaje."
+    ],
+    [
+     "Arrancá por el paso 1 esta semana.",
+     "Con los dos primeros pasos ya tenés una lista de ideas que funcionaron en tu rubro."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés esta máquina funcionando en tu negocio?",
+   "bajada": "Escribime por WhatsApp y vemos cómo armarla con tu marca, tu voz y tus temas.",
+   "wa_interes": "instalar la máquina de contenido en mi negocio o marca personal"
+  }
+ }
 }

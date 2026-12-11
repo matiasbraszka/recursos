@@ -7,14 +7,108 @@
  "puntos": [
   "La ecuación del valor y cómo armar una oferta en 5 pasos",
   "Las 4 formas de conseguir clientes y la regla de los 100",
-  "Cómo hacer que cada cliente pague la captación del siguiente",
-  "Un plan de 100 días para hacer volumen absurdo",
-  "Dónde conseguir los libros originales"
+  "Cómo hacer que cada cliente pague la captación del siguiente"
  ],
  "archivo": "E:/lead-magnets/propios/hormozi/los-3-libros-de-hormozi-en-espanol.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:/lead-magnets/propios/hormozi/portada.jpg",
  "cta_titulo": "¿Querés aplicar esto en tu negocio?",
  "cta_bajada": "Escribime por WhatsApp y vemos cómo armar tu oferta y tu sistema para conseguir clientes con IA.",
- "wa_interes": "armar mi oferta y mi sistema para conseguir clientes"
+ "wa_interes": "armar mi oferta y mi sistema para conseguir clientes",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/hormozi",
+  "slug": "hormozi",
+  "tema": "ofertas y clientes",
+  "titulo": "Los 3 libros de Hormozi, en español",
+  "resaltar": "en español",
+  "bajada": "Lo más útil de $100M Offers, $100M Leads y $100M Money Models, explicado en castellano y con un ejercicio por libro para aplicarlo ese mismo día.",
+  "puntos": [
+   "La ecuación del valor y cómo armar una oferta en 5 pasos",
+   "Las 4 formas de conseguir clientes y la regla de los 100",
+   "Cómo hacer que cada cliente pague la captación del siguiente"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "$100M Offers",
+     "t": "Una oferta difícil de rechazar",
+     "p": "Subís el valor bajando el tiempo y el esfuerzo del cliente."
+    },
+    {
+     "k": "$100M Leads",
+     "t": "Gente que sabe que existís",
+     "p": "Elegís una forma de captar y la hacés 100 veces por día."
+    },
+    {
+     "k": "$100M Money Models",
+     "t": "Clientes que pagan al siguiente",
+     "p": "En 30 días cada cliente te deja más de lo que te costó."
+    }
+   ],
+   "h2": "Los 3 libros, en orden",
+   "pasos": [
+    {
+     "t": "La idea que los une: volumen absurdo",
+     "p": "Hormozi repite que hagas tanto volumen que sea absurdo que no te salga. Los tres libros son las tres palancas: mejor oferta (<b>$100M Offers</b>), más gente que la ve (<b>$100M Leads</b>) y más plata por cada cliente (<b>$100M Money Models</b>). Cuando las tres suben juntas, el resultado deja de ser suerte."
+    },
+    {
+     "t": "Offers: la ecuación del valor",
+     "p": "La mayoría no tiene un problema de ventas, tiene un problema de oferta. <b>Valor = (Resultado soñado × Probabilidad de lograrlo) ÷ (Tiempo de espera × Esfuerzo)</b>. Resultado soñado: lo que el cliente quiere, dicho como él lo diría. Probabilidad: sube con pruebas, casos y garantías. Tiempo: cuanto antes llegue una victoria chica, mejor. Esfuerzo: todo lo que hacés vos por él suma valor. Arriba se multiplica, abajo se divide."
+    },
+    {
+     "t": "Offers: cómo se arma, en cinco pasos",
+     "p": "1. Definí el resultado soñado de un cliente concreto. 2. Listá todos los problemas que se le cruzan: antes, durante y después. 3. Convertí cada problema en una solución («no sé qué publicar» → «te damos 30 guiones listos»). 4. Elegí cómo entregás cada solución: hecho por vos, juntos o por él con tu guía; en grupo o uno a uno; en vivo o grabado. 5. Recortá y apilá: quedate con lo que vale mucho y cuesta poco. Potenciadores: <b>escasez</b>, <b>urgencia</b>, <b>bonos</b>, <b>garantía</b> y un <b>nombre</b> que diga para quién es, qué logra y en cuánto tiempo.",
+     "ok": "escribiste 15 problemas de tu cliente con una solución al lado de cada uno y marcaste las 5 que más valor dan y menos te cuestan: esa es tu oferta nueva (20 minutos)."
+    },
+    {
+     "t": "Leads: las cuatro formas de conseguir clientes",
+     "p": "Según a quién le hablás y si es uno a uno o a muchos: <b>contactar a conocidos</b> (gratis y lo más rápido para arrancar), <b>contactar a desconocidos</b> (escala con listas, guiones y gente), <b>publicar contenido</b> (das algo valioso gratis para que te elijan) y <b>anuncios pagos</b> (lo más rápido para escalar si la oferta ya funciona). Un lead magnet es algo gratis que resuelve una parte chica del problema: funciona cuando es específico, se consume rápido y deja con ganas de más. Cuando las cuatro andan, sumás quien las haga por vos: clientes que recomiendan, empleados, agencias y socios."
+    },
+    {
+     "t": "Leads: la regla de los 100",
+     "p": "100 acciones de captación por día, todos los días, durante 100 días: 100 mensajes, 100 minutos de contenido o 100 dólares en anuncios. <b>Semana 1:</b> elegí una sola forma y medí cuántas respuestas te da cada 100. <b>Semanas 2 a 4:</b> mismo volumen, mejor mensaje, cambiando una cosa por vez. <b>Mes 2:</b> escribí cómo lo hacés para delegarlo o automatizarlo. <b>Mes 3:</b> sumá una segunda forma sin bajar la primera.",
+     "ok": "armaste una lista de 100 personas que te conocen y les mandaste un mensaje corto, personal y sin vender: «me acordé de vos porque…»."
+    },
+    {
+     "t": "Money Models: que el cliente pague su propia captación",
+     "p": "¿Cuánto te cuesta conseguir un cliente y cuánto te deja en los primeros 30 días? Si te deja más de lo que costó, cada cliente financia al siguiente. Se combinan cuatro ofertas, en este orden: <b>atracción</b> (la puerta de entrada, fácil de comprar), <b>más arriba</b> (el siguiente paso para quien ya compró), <b>más abajo</b> (una alternativa para el que dijo que no) y <b>continuidad</b> (algo que se paga todos los meses). En servicios: un taller o diagnóstico pago → el programa completo → una versión guiada en cuotas → un acompañamiento mensual.",
+     "ok": "pusiste lo que vendés hoy en una de las cuatro filas y completaste las otras tres, aunque sea en borrador (15 minutos). La que falta es tu próxima plata."
+    },
+    {
+     "t": "Para ir más profundo: los libros originales",
+     "p": "Si esta guía te sirvió, los libros valen cada página. Están en acquisition.com, en Amazon (papel y Kindle) y en Audible (audiolibro leído por él). Hormozi también sube gratis mucho de este contenido a su canal de YouTube."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> esto es un resumen independiente, escrito por Matías Braszka. No está afiliado a Acquisition.com ni a Alex Hormozi. Es la puerta de entrada, no el reemplazo de los libros.",
+   "capturas": []
+  },
+  "p2": {
+   "tips": [
+    [
+     "Un libro por día.",
+     "Hacé el ejercicio antes de pasar al siguiente."
+    ],
+    [
+     "Si una idea te pega fuerte, andá al original.",
+     "Esta guía es la puerta de entrada, no el reemplazo."
+    ],
+    [
+     "Lo que más cuesta es empezar.",
+     "Los primeros días se sienten absurdos; después se hace hábito y tu cerebro se vuelve bueno en lo que repetís."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Conseguir los libros originales",
+    "url": "https://www.acquisition.com",
+    "nota": "También están en Amazon (papel y Kindle) y en Audible."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés aplicar esto en tu negocio?",
+   "bajada": "Escribime por WhatsApp y vemos cómo armar tu oferta y tu sistema para conseguir clientes con IA.",
+   "wa_interes": "armar mi oferta y mi sistema para conseguir clientes"
+  }
+ }
 }
