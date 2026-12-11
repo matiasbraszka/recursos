@@ -94,6 +94,22 @@ const q=document.querySelector('.buscar');
 if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(v)?'':'none')});
 </script>"""
 
+# Contador de personas por red (tabla recursos_visitas, migrations/recursos_visitas_v1.sql del panel). Clave PÚBLICA (publishable):
+# solo puede llamar a recurso_visita(), que valida y no deja leer nada.
+SB_URL = "https://cgdwieoxjoexzlfbxrfc.supabase.co"
+SB_PUBLICA = "sb_publishable_qmvwijEpqxgNqRr8lXsI1A_UT94NitP"
+CONTADOR = """<script>(function(){try{
+var slug=location.pathname.split('/').filter(Boolean)[0];if(!slug)return;
+var ua=navigator.userAgent||'',ref=document.referrer||'',r=(new URLSearchParams(location.search).get('r')||'').toLowerCase();
+if(/bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|headless/i.test(ua))return;
+var f=/^(ig|tt|yt|fb|x|li|wa)$/.test(r)?r:/Instagram/i.test(ua)||/instagram\\.com/i.test(ref)?'ig':/musical_ly|BytedanceWebview|TikTok/i.test(ua)||/tiktok\\.com/i.test(ref)?'tt':
+/youtube\\.com|youtu\\.be/i.test(ref)?'yt':/FBAN|FBAV|FB_IAB/i.test(ua)||/facebook\\.com|fb\\.me/i.test(ref)?'fb':/(^|\\/\\/)(t\\.co|x\\.com|twitter\\.com)/i.test(ref)?'x':
+/linkedin/i.test(ua+ref)?'li':/WhatsApp/i.test(ua)||/whatsapp/i.test(ref)?'wa':(ref&&ref.indexOf(location.host)<0)?'otro':'directo';
+var id=localStorage.getItem('mb_v');if(!id){id=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random().toString(36).slice(2));localStorage.setItem('mb_v',id);}
+fetch('%s/rest/v1/rpc/recurso_visita',{method:'POST',keepalive:true,headers:{'apikey':'%s','Content-Type':'application/json'},
+body:JSON.stringify({p_slug:slug,p_fuente:f,p_visitante:id,p_ref:ref.slice(0,200),p_movil:/Mobi|Android|iPhone/i.test(ua)})});
+}catch(e){}})();</script>""" % (SB_URL, SB_PUBLICA)
+
 
 def _cor(t: str) -> str:
     return re.sub(r"\[([^\]]+)\]", r'<span class="cor">[\1]</span>', e(t))
@@ -226,7 +242,7 @@ def pagina_recurso(r: dict, recurso: str, cta_link: str) -> str:
                + (indice if c else f'<div class="botones"><a class="btn prim" href="{e(recurso)}" target="_blank" rel="noopener">{e(r.get("boton", "Abrir el recurso"))}</a></div>')
                + "</section>")
     return (_cabeza(f'{e(r["titulo"])} · Matías Braszka', e(r["bajada"]), url, f"{url}portada.jpg", extra) + _header()
-            + f'<main class="wrap"><div class="angosto">{portada}{cuerpo}</div>' + _cta(r, cta_link) + "</main>" + FOOTER + JS + "</body></html>")
+            + f'<main class="wrap"><div class="angosto">{portada}{cuerpo}</div>' + _cta(r, cta_link) + "</main>" + FOOTER + JS + CONTADOR + "</body></html>")
 
 
 def _cifrar(texto: str, clave: str) -> dict:
