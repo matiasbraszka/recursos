@@ -54,7 +54,18 @@ def main(ruta: str) -> None:
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "--todo":  # rehace todas las páginas y el panel con el diseño actual
+    if sys.argv[1] == "--ficha":  # python -I nuevo.py --ficha E:/lead-magnets/web/<slug>/ficha.json → la guía entera en la página
+        fi = json.loads(Path(sys.argv[2]).read_text("utf-8"))
+        rj = RAIZ / fi["slug"] / "recurso.json"; r = json.loads(rj.read_text("utf-8"))
+        for dsc in fi.get("descargas", []):  # archivos locales (skills, zip) → se copian a la carpeta del recurso
+            if dsc.get("archivo_local"):
+                src = Path(dsc.pop("archivo_local")); shutil.copy(src, RAIZ / fi["slug"] / src.name); dsc["url"] = src.name
+        r["contenido"] = fi
+        for k_r, k_f in (("titulo", "titulo"), ("bajada", "bajada"), ("puntos", "puntos"), ("resaltar", "resaltar")):
+            if fi.get(k_f): r[k_r] = fi[k_f]
+        if fi.get("cta"): r["cta_titulo"] = fi["cta"].get("titulo", r.get("cta_titulo")); r["cta_bajada"] = fi["cta"].get("bajada", r.get("cta_bajada"))
+        rj.write_text(json.dumps(r, ensure_ascii=False, indent=1), "utf-8"); main(str(rj))
+    elif sys.argv[1] == "--todo":  # rehace todas las páginas y el panel con el diseño actual
         for j in sorted(RAIZ.glob("*/recurso.json")): main(str(j))
     else:
         main(sys.argv[1])

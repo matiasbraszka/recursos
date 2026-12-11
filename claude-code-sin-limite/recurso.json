@@ -7,13 +7,116 @@
  "puntos": [
   "El repositorio (abierto y gratis) y cómo instalarlo",
   "Qué cuentas gratis crear y dónde pegar las claves",
-  "El comando exacto para conectarlo a Claude Code",
-  "Cómo armar la cadena de modelos de reserva"
+  "El comando exacto para conectarlo a Claude Code y tu cadena de reserva"
  ],
  "archivo": "E:\\lead-magnets\\propios\\locura\\claude-code-sin-limite.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\lead-magnets\\propios\\locura\\portada.jpg",
  "cta_titulo": "¿Querés tu entorno de IA <em>armado</em> sin cortes?",
- "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
- "wa_interes": "armar mi entorno de IA sin límites para trabajar"
+ "cta_bajada": "Uso este tipo de sistemas todos los días para trabajar sin frenar. Si querés armarlo en tu equipo o tu negocio, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar mi entorno de IA sin límites para trabajar",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/claude-code-sin-limite",
+  "slug": "claude-code-sin-limite",
+  "tema": "Claude Code gratis",
+  "titulo": "Claude Code gratis y sin límite diario",
+  "resaltar": "sin límite diario",
+  "bajada": "El repositorio y la configuración exacta: FreeLLMAPI en tu compu, conectado a Claude Code con modelos gratuitos de reserva.",
+  "puntos": [
+   "El repositorio (abierto y gratis) y cómo instalarlo",
+   "Qué cuentas gratis crear y dónde pegar las claves",
+   "El comando exacto para conectarlo a Claude Code y tu cadena de reserva"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Pasos 1 y 2",
+     "t": "Las cuotas gratis en un solo lugar",
+     "p": "Las cuotas gratuitas de muchos proveedores juntas en tu compu, con tus claves guardadas y cifradas ahí.",
+     "top": true
+    },
+    {
+     "k": "Paso 3",
+     "t": "Claude Code conectado",
+     "p": "Un comando y Claude Code usa FreeLLMAPI, con una copia de tu configuración para volver atrás."
+    },
+    {
+     "k": "Paso 4",
+     "t": "Trabajo sin cortes",
+     "p": "Cuando un modelo agota su cuota, salta solo al siguiente de tu cadena."
+    }
+   ],
+   "h2": "Los 4 pasos, en este orden",
+   "pasos": [
+    {
+     "t": "Instalá FreeLLMAPI",
+     "p": "<b>FreeLLMAPI</b> es un programa abierto y gratis que corre en tu compu y junta las cuotas gratuitas de decenas de proveedores de IA en una sola dirección que Claude Code sabe usar. En <b>Windows</b>, bajá la app de escritorio FreeLLMAPI desde la Microsoft Store (está firmada y se actualiza sola). En <b>Mac o Linux</b>, instalá Docker y corré el comando de instalación.",
+     "ok": "abrís http://localhost:3001 en el navegador y se crea tu cuenta del panel."
+    },
+    {
+     "t": "Juntá las cuotas gratis",
+     "p": "Creá cuentas gratis en 4 o 5 proveedores (Google AI Studio, Groq, Cerebras, Mistral, OpenRouter): cada uno te da una clave (API key). En el panel, página <b>Keys</b>, pegá cada clave en su proveedor. La lista completa, con los límites de cada modelo, está en freellmapi.co/models.",
+     "ok": "el panel probó cada clave y te muestra cuántos modelos se habilitan."
+    },
+    {
+     "t": "Conectalo a Claude Code",
+     "p": "En la página <b>Keys</b> copiá tu <b>clave unificada</b> (está arriba de todo) y corré el comando de configuración. Lee tu catálogo de modelos, hace una copia de tu configuración actual de Claude Code y le agrega FreeLLMAPI. Si algo no te gusta, volvés atrás con esa copia."
+    },
+    {
+     "t": "Armá tu cadena de reserva",
+     "p": "En el panel, en <b>Fallback Chain</b>, ordená los modelos: el primero se usa siempre y, cuando se le acaba la cuota, salta solo al siguiente. Arriba los más capaces para programar, abajo los más rápidos. Si hace falta cambiar a mitad de una tarea, se le pasa una nota con el contexto para que siga donde estabas."
+    }
+   ],
+   "aviso": "<b>Importante:</b> con esto usás la <b>herramienta</b> Claude Code con <b>modelos gratuitos de otros proveedores</b>, no los modelos de Claude. Para lo más exigente, tu plan de Claude sigue siendo la mejor opción; esto es para que el trabajo no se corte cuando llegás al límite. El propio proyecto aclara que es para uso personal y para aprender, no para producción.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Comandos y prompts, <em>de a uno</em>",
+   "sub": "Copiá cada uno en el paso que corresponde. Donde dice TU-CLAVE-UNIFICADA, pegá la tuya.",
+   "pasos": [
+    {
+     "t": "Instalación (Mac o Linux, con Docker)",
+     "prompt": "curl -fsSL https://freellmapi.co/install.sh | bash"
+    },
+    {
+     "t": "Si preferís que Claude Code lo instale por vos",
+     "prompt": "Instalá FreeLLMAPI (github.com/tashfeenahmed/freellmapi) en esta compu siguiendo\nsu README, dejalo corriendo en http://localhost:3001 y decime cuando esté listo."
+    },
+    {
+     "t": "Configuración exacta",
+     "prompt": "npx freellmapi setup-claude --url http://localhost:3001 --api-key TU-CLAVE-UNIFICADA"
+    },
+    {
+     "t": "Revisar tu configuración con Claude Code",
+     "prompt": "Revisá mi FreeLLMAPI en http://localhost:3001: decime cuántos proveedores y\nmodelos tengo activos y proponeme un orden de reserva para programar."
+    }
+   ],
+   "tips": [
+    [
+     "Con 5 proveedores alcanza.",
+     "No hace falta cargarlos todos: con 5 ya tenés reserva de sobra."
+    ],
+    [
+     "El catálogo se actualiza solo.",
+     "Cuando un proveedor saca o cambia un modelo gratis, aparece sin que hagas nada."
+    ],
+    [
+     "Tus claves quedan en tu compu.",
+     "FreeLLMAPI corre local y las guarda cifradas ahí."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Ver el repositorio en GitHub",
+    "url": "https://github.com/tashfeenahmed/freellmapi",
+    "nota": "FreeLLMAPI es abierto y gratis. El propio proyecto aclara que es para uso personal y para aprender, no para producción."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés tu entorno de IA <em>armado</em> sin cortes?",
+   "bajada": "Uso este tipo de sistemas todos los días para trabajar sin frenar. Si querés armarlo en tu equipo o tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar mi entorno de IA sin límites para trabajar"
+  }
+ }
 }

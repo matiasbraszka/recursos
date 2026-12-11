@@ -5,15 +5,109 @@
  "resaltar": "el loop de la dopamina",
  "bajada": "La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.",
  "puntos": [
-  "La skill Story Loop lista para instalar en Claude",
+  "La skill Story Loop completa, lista para instalar en Claude",
   "Los 4 pasos: en juego, gran pregunta, amague y re-enganche",
-  "Cómo hacer loops en cascada",
-  "Ejemplo antes y después"
+  "Cómo encadenar loops y qué los rompe"
  ],
  "archivo": "E:/lead-magnets/propios/loop/story-loop.zip",
  "boton": "Descargar la skill y la guía",
  "portada": "E:\\lead-magnets\\propios\\loop\\portada.jpg",
  "cta_titulo": "¿Querés guiones que <em>enganchen</em> todas las semanas?",
- "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
- "wa_interes": "armar mi sistema de guiones con Story Loop"
+ "cta_bajada": "Uso este sistema para mis reels. Si querés armarlo para tu marca, con tus guiones y tu voz, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar mi sistema de guiones con Story Loop",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/story-loop",
+  "slug": "story-loop",
+  "tema": "guiones que enganchan",
+  "titulo": "Story Loop: el loop de la dopamina",
+  "resaltar": "el loop de la dopamina",
+  "bajada": "La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.",
+  "puntos": [
+   "La skill Story Loop completa, lista para instalar en Claude",
+   "Los 4 pasos: en juego, gran pregunta, amague y re-enganche",
+   "Cómo encadenar loops y qué los rompe"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "La skill",
+     "t": "Tu guion reescrito",
+     "p": "Con 2 o 3 loops en cascada, listo para grabar y con tu voz.",
+     "top": true
+    },
+    {
+     "k": "La tabla",
+     "t": "Cada loop a la vista",
+     "p": "Gancho, en juego, gran pregunta, amague y re-enganche de cada loop."
+    },
+    {
+     "k": "Los ganchos",
+     "t": "3 alternativas para arrancar",
+     "p": "Tres versiones de la primera frase para probar cuál engancha más."
+    }
+   ],
+   "h2": "Los 4 pasos de cada loop",
+   "pasos": [
+    {
+     "t": "Lo que está en juego",
+     "p": "La dopamina sube más cuando el resultado es <b>incierto</b> (lo encontró un estudio publicado en <i>Science</i>): el guion tiene que abrir esa incertidumbre. Arrancá con un personaje por el que hinchar, algo que se puede perder y urgencia. Ejemplo: «Tengo que llegar a 10 mil seguidores con una cuenta nueva en dos semanas.» No tiene que ser de vida o muerte: le tiene que importar a quien querés que te mire."
+    },
+    {
+     "t": "La gran pregunta",
+     "p": "El contexto justo para que aparezca UNA pregunta en la cabeza del que mira. Ejemplo: «¿Lo logro?» No la contestes todavía: es lo que mantiene a la persona mirando."
+    },
+    {
+     "t": "El amague",
+     "p": "Si todo hace suponer A, mostrá B: el contraste es lo que más engancha. Ejemplo: todos esperan que funcione el reel más producido… y el que explota es el que grabé en 5 minutos."
+    },
+    {
+     "t": "El re-enganche",
+     "p": "Cerrás una pregunta y abrís la siguiente en la misma frase. Ejemplo: «Llegué a 10 mil, pero el reel que lo logró tenía un error que casi me hace borrarlo.» Las grandes historias encadenan loops, uno atrás del otro."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> el amague tiene que ser real. Si el video no cumple el giro, la gente se va y no vuelve.",
+   "capturas": []
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "La skill <em>completa</em>",
+    "sub": "Es el SKILL.md tal cual. En Claude (web o app): Configuración → <b>Capacidades / Skills</b> → subir skill → la carpeta <b>story-loop</b> comprimida en ZIP. En Claude Code: copiá la carpeta <b>story-loop</b> dentro de <b>~/.claude/skills/</b> y abrí una sesión nueva.",
+    "texto": "---\nname: story-loop\ndescription: Reescribe cualquier guion (reel, video, historia, post) con el loop de la dopamina: lo que está en juego, la gran pregunta, el amague y el re-enganche, con loops en cascada y un gancho al inicio de cada uno. Usar cuando pidan \"aplicá story loop\", \"hacé este guion más adictivo\", \"mejorá la retención de este guion\" o pasen un guion para reels.\n---\n\n# Story Loop — el loop de la dopamina aplicado a tu guion\n\nObjetivo: que la persona no pueda dejar de mirar. La dopamina sube cuando el resultado es incierto; el guion tiene que\nmantener esa incertidumbre abierta y cerrarla justo antes de abrir la siguiente.\n\n## Entrada\n- El guion (o la idea) y, si se sabe, a quién le habla y qué tiene que hacer al final (seguir, comentar, comprar).\n- Si falta el público o el objetivo, preguntalo en una línea antes de escribir.\n\n## Los 4 pasos de cada loop\n\n1. **Lo que está en juego.** Tres cosas, explícitas en las primeras líneas:\n   - un **personaje** por el que hinchar (puede ser quien habla);\n   - algo que **se puede perder** (tiempo, plata, una meta, la reputación);\n   - **urgencia** (una fecha, un plazo, un número que corre).\n   No tiene que ser de vida o muerte: le tiene que importar al que mira.\n2. **La gran pregunta.** Da el contexto justo para que aparezca UNA pregunta en la cabeza del que mira\n   (\"¿lo logra?\", \"¿qué carta sale?\", \"¿qué hizo distinto?\"). Escribila para vos al margen: es lo que el guion\n   no puede contestar todavía.\n3. **El amague.** Lo que está en juego y la gran pregunta hacen suponer A: mostrá B. Un giro, un dato que contradice,\n   un error que nadie vio venir. Es el arte del contraste: es lo que más engancha.\n4. **El re-enganche.** Cerrá la gran pregunta y, en la misma frase o la siguiente, abrí otra (nuevo en juego, nueva\n   pregunta). Las buenas historias tienen un loop; las grandes, loops en cascada, uno atrás del otro.\n\nCada loop **arranca con un gancho**: la primera frase tiene que poder leerse sola y dar ganas de la siguiente.\n\n## Cómo trabajar\n1. Resumí el guion original en una línea y marcá dónde están (o faltan) los 4 pasos.\n2. Reescribilo con 2 o 3 loops en cascada según el largo (≈1 loop cada 15-20 s de video).\n3. Mantené el mensaje, los datos y la voz de la persona: no inventes cifras, nombres ni resultados.\n4. Frases cortas, para decir en voz alta. Nada de relleno (\"en este video te voy a contar...\").\n5. El cierre (CTA) va después del último re-enganche, y es una sola acción.\n\n## Salida\n- **Guion nuevo**, listo para grabar.\n- Debajo, una **tabla** por loop: gancho · en juego · gran pregunta · amague · re-enganche.\n- **3 ganchos alternativos** para la primera frase.\n- Si el original ya tenía un buen loop, decilo y cambiá lo mínimo.\n\n## Errores a evitar\n- Contestar la gran pregunta antes del amague (se cae la tensión).\n- Amagues falsos o clickbait que el video no cumple: el giro tiene que ser real.\n- Un solo loop largo en un video de más de 30 s: abrí el siguiente antes de que baje la atención."
+   },
+   "h1": "Cómo <em>usarla</em>",
+   "sub": "Pegalo con tu guion. Te devuelve el guion reescrito, una tabla con los 4 pasos de cada loop y 3 ganchos alternativos.",
+   "pasos": [
+    {
+     "t": "Aplicar story loop a tu guion",
+     "prompt": "Aplicá story loop a este guion. Le hablo a [tu público] y al final quiero\nque [comenten / te sigan / te escriban].\n\n[pegá tu guion o tu idea]"
+    }
+   ],
+   "tips": [
+    [
+     "Un loop cada 15 a 20 segundos.",
+     "Y cada loop arranca con un gancho. En videos de más de 30 segundos, abrí el siguiente antes de que baje la atención."
+    ],
+    [
+     "No contestes antes del amague.",
+     "Si la gran pregunta se responde antes del giro, se cae la tensión."
+    ],
+    [
+     "Nada de relleno al principio.",
+     "«En este video te voy a contar…» mata el gancho. Arrancá por lo que está en juego; el pedido (comentar, seguir) va al final y es uno solo."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Descargar la skill",
+    "nota": "El ZIP trae la carpeta story-loop con el SKILL.md, la versión lista para subir a Claude y la guía en PDF.",
+    "url": "story-loop.zip"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés guiones que <em>enganchen</em> todas las semanas?",
+   "bajada": "Uso este sistema para mis reels. Si querés armarlo para tu marca, con tus guiones y tu voz, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar mi sistema de guiones con Story Loop"
+  }
+ }
 }

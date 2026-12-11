@@ -5,15 +5,112 @@
  "resaltar": "un solo video",
  "bajada": "El sistema paso a paso: grabás una vez, Claude edita y arma 30 variaciones para que el algoritmo te diga cuál gana.",
  "puntos": [
-  "Cómo conectar Drive a Claude",
-  "El prompt para crear tu skill de edición (ganchos, subtítulos, cortes y zoom)",
-  "El prompt para la skill de reels de prueba: 30 variaciones",
+  "Cómo conectar Drive a Claude y armar tus carpetas",
+  "Los prompts para crear tu skill de edición y la de reels de prueba",
   "Cómo publicarlos como reels de prueba y elegir el ganador"
  ],
  "archivo": "E:\\lead-magnets\\propios\\prueba\\reels-de-prueba.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\lead-magnets\\propios\\prueba\\portada.jpg",
  "cta_titulo": "¿Querés este sistema <em>funcionando</em> en tu marca?",
- "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
- "wa_interes": "armar el sistema de reels de prueba para mi marca"
+ "cta_bajada": "Yo edito y pruebo mis reels así. Si querés armarlo para tu marca o tu negocio, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar el sistema de reels de prueba para mi marca",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/reels-de-prueba",
+  "slug": "reels-de-prueba",
+  "tema": "reels con IA",
+  "titulo": "30 reels de prueba con un solo video",
+  "resaltar": "un solo video",
+  "bajada": "El sistema paso a paso: grabás una vez, Claude edita y arma 30 variaciones para que el algoritmo te diga cuál gana.",
+  "puntos": [
+   "Cómo conectar Drive a Claude y armar tus carpetas",
+   "Los prompts para crear tu skill de edición y la de reels de prueba",
+   "Cómo publicarlos como reels de prueba y elegir el ganador"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Paso 3",
+     "t": "Un reel editado solo",
+     "p": "Del crudo al reel con gancho, subtítulos, cortes y zoom, todo con código.",
+     "top": true
+    },
+    {
+     "k": "Paso 4",
+     "t": "30 versiones de una grabación",
+     "p": "Otro gancho, otro estilo de subtítulo y otro orden, sin repetir combinación."
+    },
+    {
+     "k": "Paso 5",
+     "t": "Sabés qué variable gana",
+     "p": "La planilla te dice qué gancho y qué estilo funcionan, y eso pasa a tu receta."
+    }
+   ],
+   "h2": "Los 5 pasos, en este orden",
+   "pasos": [
+    {
+     "t": "Subí la grabación a Drive",
+     "p": "Creá en Drive una carpeta <b>Reels / Crudos</b> y otra <b>Reels / Editados</b>. Cada vez que grabás, subís el video a Crudos. Grabá vertical, con buena luz y sin miedo a los silencios: la edición los saca."
+    },
+    {
+     "t": "Conectá Drive a Claude",
+     "p": "En Claude: <b>Personalizar → Conectores → Google Drive</b> y autorizás. En Claude Code podés trabajar directo con la carpeta sincronizada en tu compu (Google Drive para escritorio)."
+    },
+    {
+     "t": "Tu skill de edición",
+     "p": "Una skill es una receta que Claude sigue siempre igual. Esta toma el crudo y devuelve el reel listo: corta silencios, sube el gancho al principio, pone subtítulos, zoom y música.",
+     "ok": "la probaste con 2 o 3 grabaciones y el resultado es el que publicarías."
+    },
+    {
+     "t": "Skill de reels de prueba: 30 variaciones",
+     "p": "De un reel editado salen 30 versiones (10 ganchos, 3 estilos de subtítulo y 2 órdenes), cada archivo con el nombre de su combinación y una planilla para anotar resultados. Así sabés <b>qué variable</b> hizo que un reel funcione, no solo cuál funcionó."
+    },
+    {
+     "t": "Publicá y elegí el ganador",
+     "p": "Al publicar en Instagram, activá <b>«Reel de prueba»</b> (Trial). A las 24-72 h mirá retención y reproducciones de cada versión y anotalo en la planilla. La que gana la compartís con tus seguidores y la variable ganadora pasa a la receta de edición.",
+     "ok": "tenés el ganador y tu skill de edición actualizada con lo que ganó."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> publicá de a pocas versiones por día, no las 30 juntas, y siempre como <b>reel de prueba</b>: se muestran primero a gente que no te sigue y, si una no funciona, no te quema la cuenta.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Copiá y pegá en <em>Claude Code</em>",
+   "sub": "Un prompt para cada skill y uno para leer los resultados. Pegalos de a uno.",
+   "pasos": [
+    {
+     "t": "Crear la skill de edición",
+     "prompt": "Creá una skill llamada «editar-reel». Entrada: un video vertical de la\ncarpeta Reels/Crudos. Salida: el reel editado en Reels/Editados.\nTodo con código (Python + ffmpeg), sin herramientas de generar video.\nPasos:\n1. Transcribí el audio con tiempos por palabra (Whisper local).\n2. Cortá silencios y muletillas largas (pausas de más de 0,4 s).\n3. Gancho: los primeros 3 segundos tienen que ser la frase más fuerte;\n   si está más adelante, subila al principio.\n4. Subtítulos grandes, 2 a 4 palabras por vez, por arriba del 75 %\n   de la altura (que no los tape la interfaz de Instagram).\n5. Zoom suave cada vez que hay una idea nueva.\n6. Música de fondo baja y volumen parejo (-14 LUFS).\nMostrame una hoja con cuadros cada 2 s para revisar antes de exportar."
+    },
+    {
+     "t": "Crear la skill de reels de prueba",
+     "prompt": "Creá una skill llamada «reels-de-prueba». Entrada: un reel editado\ncon la skill «editar-reel». Salida: 30 versiones en Reels/Prueba/[fecha].\nCombiná estas variables (sin repetir combinación):\n- 10 ganchos distintos: reescribí la primera frase de 10 maneras\n  (pregunta, dato, contradicción, resultado, error común...) y mostralo\n  como texto grande en pantalla los primeros 2 segundos.\n- 3 estilos de subtítulo (color, tamaño, posición).\n- Orden: original, o empezar por el resultado.\nNombrá cada archivo con su combinación (gancho-03_estilo-b_resultado)\ny armá una planilla con las 30 versiones para anotar resultados."
+    },
+    {
+     "t": "Leer los resultados",
+     "prompt": "Te paso la planilla de las 30 versiones con sus métricas. Decime qué gancho,\nestilo y orden funcionan mejor, y actualizá la skill «editar-reel» para que\nlos próximos reels salgan con lo que ganó."
+    }
+   ],
+   "tips": [
+    [
+     "Necesitás Claude Code.",
+     "Es el que edita con código en tu compu (Python y ffmpeg, que Claude te instala). Más una cuenta de Google Drive y tu Instagram profesional."
+    ],
+    [
+     "Sin gastar créditos.",
+     "Todo se edita con código: sin herramientas de generar video."
+    ],
+    [
+     "Corregí la receta.",
+     "Probá la skill de edición con 2 o 3 grabaciones hasta que el resultado sea el que publicarías."
+    ]
+   ]
+  },
+  "descargas": [],
+  "cta": {
+   "titulo": "¿Querés este sistema <em>funcionando</em> en tu marca?",
+   "bajada": "Yo edito y pruebo mis reels así. Si querés armarlo para tu marca o tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar el sistema de reels de prueba para mi marca"
+  }
+ }
 }

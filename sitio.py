@@ -75,6 +75,7 @@ section.blq{padding:44px 0 8px;scroll-margin-top:80px}
 .card .c{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{font-size:17px;line-height:1.25}.card p{margin:0;font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .ir{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--celeste)}
+.mini{padding:40px 0 6px}.mini .indice{border:0;padding:4px 0 0}.candado{display:flex;flex-wrap:wrap;gap:10px;max-width:460px}.candado .buscar{margin:0;flex:1;min-width:200px}.err{width:100%;color:#ff9b9b;font-size:14px;margin:0}
 .buscar{width:100%;max-width:420px;padding:13px 16px;border-radius:12px;border:1px solid var(--linea);background:rgba(255,255,255,.05);color:var(--texto);font:500 15px 'DM Sans';margin:0 0 26px}
 footer{text-align:center;font-size:13px;color:var(--mut);padding:10px 0 34px}footer img{height:26px;display:block;margin:0 auto 8px;opacity:.85}
 @media (max-width:760px){
@@ -111,9 +112,8 @@ def _cabeza(titulo, desc, url, img, extra="") -> str:
 
 
 def _header(volver=True) -> str:
-    return ('<header><div class="wrap"><a href="/"><img src="/assets/mb-marca-hueso.png" alt="Matías Braszka"></a>'
-            + ('<a class="volver" href="/">← Todos los recursos</a>' if volver else '<a class="volver" href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a>')
-            + '</div></header>')
+    return ('<header><div class="wrap"><a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener"><img src="/assets/mb-marca-hueso.png" alt="Matías Braszka"></a>'
+            '<a class="volver" href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></div></header>')
 
 
 FOOTER = ('<footer><img src="/assets/mb-marca-hueso.png" alt="Matías Braszka">Recursos gratis de IA para tu negocio · '
@@ -128,7 +128,7 @@ def _cta(r, link) -> str:
 
 def _card(r) -> str:
     return (f'<a class="card" href="/{r["slug"]}/"><img src="/{r["slug"]}/portada.jpg" alt="{e(r["titulo"])}" loading="lazy">'
-            f'<div class="c"><span class="tipo">{e(r.get("tipo", "Recurso gratis"))}</span><h3>{e(r["titulo"])}</h3>'
+            f'<div class="c"><span class="tipo">{e(r.get("tipo", "Recurso gratis")).replace(" · PDF", "")}</span><h3>{e(r["titulo"])}</h3>'
             f'<p>{e(r["bajada"])}</p><span class="ir">Ver la guía →</span></div></a>')
 
 
@@ -144,10 +144,10 @@ def todos() -> list:
     return sorted(rs, key=lambda r: -r["_fecha"])
 
 
-def contenido(c: dict, d: Path) -> tuple:
+def contenido(c: dict, d: Path, extra: list = None) -> tuple:
     """Bloques de la guía completa a partir de la ficha de guia_movil. Devuelve (índice, html)."""
     a, b = c.get("p1", {}), c.get("p2", {})
-    blq = []  # (ancla, nombre, html)
+    blq = list(extra or [])  # (ancla, nombre, html)
     if a.get("opciones"):
         tj = "".join(f'<div class="tj"><div class="k">{o.get("k", "")}</div><h3>{o["t"]}</h3><p>{o["p"]}</p></div>' for o in a["opciones"])
         blq.append(("logras", "Qué vas a lograr", f'<h2>Qué vas a <em>lograr</em></h2><div class="tarjetas">{tj}</div>'))
@@ -188,6 +188,21 @@ def contenido(c: dict, d: Path) -> tuple:
     return indice, cuerpo
 
 
+CLAVE_PANEL = "operaciones123"  # Matías 11/12: el panel con todos los recursos va con contraseña; cada recurso se abre solo con su link
+
+
+def _descargas(r: dict, recurso: str, c: dict) -> str:
+    """Botones para bajar lo que la guía usa (skills, ZIP, repos). El PDF de la guía NO se ofrece: la guía está en la página."""
+    ds = list((c or {}).get("descargas", []))  # [{"t": "Descargar la skill", "url": "...", "nota": "..."}]
+    if recurso and not recurso.lower().endswith(".pdf") and not any(d.get("url") == recurso for d in ds):
+        ds.insert(0, {"t": r.get("boton", "Descargar"), "url": recurso})
+    if not ds:
+        return ""
+    bts = "".join(f'<a class="btn {"prim" if i == 0 else "sec"}" href="{e(d["url"])}" target="_blank" rel="noopener">{e(d["t"])}</a>' for i, d in enumerate(ds))
+    notas = "".join(f'<p class="sub" style="margin:10px 0 0">{d["nota"]}</p>' for d in ds if d.get("nota"))
+    return f'<h2>Lo que vas a <em>usar</em></h2><div class="botones">{bts}</div>{notas}'
+
+
 def pagina_recurso(r: dict, recurso: str, cta_link: str) -> str:
     d = RAIZ / r["slug"]
     url = f'{BASE}/{r["slug"]}/'
@@ -195,44 +210,67 @@ def pagina_recurso(r: dict, recurso: str, cta_link: str) -> str:
     if r.get("resaltar") and r["resaltar"] in r["titulo"]:
         titulo_html = titulo_html.replace(e(r["resaltar"]), f"<em>{e(r['resaltar'])}</em>", 1)
     c = r.get("contenido")
-    indice, cuerpo = contenido(c, d) if c else ("", "")
-    es_pdf = recurso.lower().endswith(".pdf")
-    primero = re.search(r'id="([^"]+)"', cuerpo)
-    botones = ((f'<a class="btn prim" href="#{primero.group(1) if primero else ""}">Leer la guía acá</a>'
-                f'<a class="btn sec" href="{e(recurso)}" target="_blank" rel="noopener">{"Descargar el PDF" if es_pdf else e(r.get("boton", "Descargar"))}</a>')
-               if c else f'<a class="btn prim" href="{e(recurso)}" target="_blank" rel="noopener">{e(r.get("boton", "Abrir el recurso gratis"))}</a>')
-    otros = [x for x in todos() if x["slug"] != r["slug"]][:3]
+    desc_html = _descargas(r, recurso, c)
+    extra_blq = [("descargas", "Lo que vas a usar", desc_html)] if desc_html else []
+    indice, cuerpo = contenido(c, d, extra_blq) if c else ("", "")
+    minutos = max(2, round(len(_sin_tags(cuerpo).split()) / 200))
     ld = {"@context": "https://schema.org", "@type": "HowTo" if c else "Article", "name": r["titulo"], "description": r["bajada"],
           "image": f"{url}portada.jpg", "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}}
     if c and c.get("p1", {}).get("pasos"):
         ld["step"] = [{"@type": "HowToStep", "name": _sin_tags(p["t"]), "text": _sin_tags(p.get("p", ""))} for p in c["p1"]["pasos"]]
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    # mini portada: se entiende que la guía arranca acá mismo (sin botones de descarga ni de "ver la guía")
+    portada = (f'<section class="mini"><div class="tipo">{e(r.get("tipo", "Guía gratis")).replace(" · PDF", "")} · {minutos} min de lectura</div>'
+               f'<h1>{titulo_html}</h1><p class="bajada">{e(r["bajada"])}</p>'
+               + ('<ul class="puntos">' + "".join(f"<li>{e(p)}</li>" for p in r.get("puntos", [])) + "</ul>")
+               + (indice if c else f'<div class="botones"><a class="btn prim" href="{e(recurso)}" target="_blank" rel="noopener">{e(r.get("boton", "Abrir el recurso"))}</a></div>')
+               + "</section>")
     return (_cabeza(f'{e(r["titulo"])} · Matías Braszka', e(r["bajada"]), url, f"{url}portada.jpg", extra) + _header()
-            + '<main class="wrap"><section class="hero"><img class="portada" src="portada.jpg" alt="' + e(r["titulo"]) + '"><div>'
-            + f'<div class="tipo">{e(r.get("tipo", "Recurso gratis"))}</div><h1>{titulo_html}</h1><p class="bajada">{e(r["bajada"])}</p>'
-            + '<ul class="puntos">' + "".join(f"<li>{e(p)}</li>" for p in r.get("puntos", [])) + "</ul>"
-            + f'<div class="botones">{botones}</div></div></section>'
-            + (f'<div class="angosto">{indice}{cuerpo}</div>' if c else "")
-            + _cta(r, cta_link)
-            + ('<section class="blq"><h2>Más recursos <em>gratis</em></h2><div class="grilla">' + "".join(_card(x) for x in otros) + "</div></section>" if otros else "")
-            + "</main>" + FOOTER + JS + "</body></html>")
+            + f'<main class="wrap"><div class="angosto">{portada}{cuerpo}</div>' + _cta(r, cta_link) + "</main>" + FOOTER + JS + "</body></html>")
+
+
+def _cifrar(texto: str, clave: str) -> dict:
+    """AES-GCM con clave derivada (PBKDF2-SHA256): el contenido del panel no se puede leer sin la contraseña."""
+    import base64, os
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    sal, iv = os.urandom(16), os.urandom(12)
+    k = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=sal, iterations=150_000).derive(clave.encode())
+    b = lambda x: base64.b64encode(x).decode()
+    return {"sal": b(sal), "iv": b(iv), "dato": b(AESGCM(k).encrypt(iv, texto.encode("utf-8"), None))}
+
+
+PANEL_JS = """<script>
+const C=%s;const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function abrir(clave){
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(clave),'PBKDF2',false,['deriveKey']);
+ const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:d(C.sal),iterations:150000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+ const t=await crypto.subtle.decrypt({name:'AES-GCM',iv:d(C.iv)},k,d(C.dato));
+ document.getElementById('panel').innerHTML=new TextDecoder().decode(t);document.getElementById('candado').remove();
+ localStorage.setItem('mb_panel',clave);
+ const q=document.querySelector('.buscar');q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(v)?'':'none')});
+}
+const f=document.getElementById('candado');
+f.addEventListener('submit',ev=>{ev.preventDefault();const v=f.clave.value.toLowerCase().replace(/\\s+/g,'');abrir(v).catch(()=>{f.querySelector('.err').textContent='Contraseña incorrecta'})});
+const g=localStorage.getItem('mb_panel');if(g)abrir(g).catch(()=>localStorage.removeItem('mb_panel'));
+</script>"""
 
 
 def panel() -> None:
-    """Página principal: todos los recursos en tarjetas + buscador. También sitemap.xml y robots.txt."""
+    """Panel con todos los recursos, con contraseña (contenido cifrado). Fuera de Google; las páginas de cada recurso sí van al sitemap."""
     rs = todos()
-    desc = "Guías, prompts y skills de IA que uso en mi negocio, gratis y paso a paso: Claude, automatizaciones, contenido y más."
-    pag = (_cabeza("Recursos gratis de IA · Matías Braszka", desc, f"{BASE}/", f"{BASE}/{rs[0]['slug']}/portada.jpg" if rs else "")
-           + _header(volver=False) + '<main class="wrap"><section style="padding:48px 0 18px;max-width:720px">'
-           + '<div class="tipo">Recursos gratis</div><h1>Todo lo que uso con IA, <em>gratis</em></h1>'
-           + f'<p class="bajada">{desc} Elegí uno y seguilo paso a paso.</p>'
-           + '<input class="buscar" type="search" placeholder="Buscar: Claude, reels, Instagram…" aria-label="Buscar recurso"></section>'
-           + '<div class="grilla">' + "".join(_card(r) for r in rs) + "</div>"
-           + _cta({"cta_titulo": "¿Querés que lo armemos en tu negocio?", "cta_bajada": "Escribime por WhatsApp y vemos qué te conviene automatizar primero."},
-                  "https://wa.me/5492923514625?text=" + "Hola%20Mat%C3%ADas%2C%20vengo%20de%20tus%20recursos%20gratis%20y%20me%20interesa%20armar%20IA%20en%20mi%20negocio.")
-           + "</main>" + FOOTER + JS + "</body></html>")
+    desc = "Guías, prompts y skills de IA que uso en mi negocio, gratis y paso a paso."
+    adentro = ('<input class="buscar" type="search" placeholder="Buscar: Claude, reels, Instagram…" aria-label="Buscar recurso">'
+               f'<p class="sub" style="margin:-14px 0 20px">{len(rs)} recursos</p><div class="grilla">' + "".join(_card(r) for r in rs) + "</div>")
+    candado = ('<form id="candado" class="candado"><input class="buscar" name="clave" type="password" placeholder="Contraseña" autocomplete="current-password" required>'
+               '<button class="btn prim" type="submit">Entrar</button><p class="err"></p></form>')
+    pag = (_cabeza("Recursos · Matías Braszka", desc, f"{BASE}/", "", '<meta name="robots" content="noindex,nofollow">')
+           + _header() + '<main class="wrap"><section style="padding:48px 0 18px;max-width:720px">'
+           + '<div class="tipo">Panel de recursos</div><h1>Todos los <em>recursos</em></h1>'
+           + f'<p class="bajada">{desc}</p>{candado}</section><div id="panel"></div></main>' + FOOTER
+           + PANEL_JS % json.dumps(_cifrar(adentro, CLAVE_PANEL)) + "</body></html>")
     (RAIZ / "index.html").write_text(pag, "utf-8")
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                      + f"<url><loc>{BASE}/</loc></url>" + "".join(f"<url><loc>{BASE}/{r['slug']}/</loc></url>" for r in rs)
-                                      + "</urlset>", "utf-8")
+                                      + "".join(f"<url><loc>{BASE}/{r['slug']}/</loc></url>" for r in rs) + "</urlset>", "utf-8")
     (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", "utf-8")
