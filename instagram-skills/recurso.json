@@ -6,14 +6,143 @@
  "bajada": "La guía para instalar todas las skills, gratis, y cómo usarlas en tu cuenta en el orden que rinde.",
  "puntos": [
   "El repositorio gratis y las 3 formas de instalarlo",
-  "Qué hace cada una de las 13 skills",
-  "El archivo de tu voz, para que todo suene a vos",
+  "Qué hace cada una de las 13 skills y el archivo de tu voz",
   "En qué orden usarlas la primera semana"
  ],
  "archivo": "E:\\lead-magnets\\propios\\ig\\instagram-skills.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\lead-magnets\\propios\\ig\\portada.jpg",
- "cta_titulo": "¿Querés tu Instagram <em>en automático</em>?",
- "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
- "wa_interes": "armar mi Instagram con Claude en automático"
+ "cta_titulo": "¿Querés tu Instagram en automático?",
+ "cta_bajada": "Yo llevo mis cuentas con sistemas así. Si querés armarlo en la tuya, con tu voz y tu rubro, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar mi Instagram con Claude en automático",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/instagram-skills",
+  "slug": "instagram-skills",
+  "tema": "Instagram con Claude",
+  "titulo": "Las 13 skills de Claude para Instagram",
+  "resaltar": "Instagram",
+  "bajada": "La guía para instalar todas las skills, gratis, y cómo usarlas en tu cuenta en el orden que rinde.",
+  "puntos": [
+   "El repositorio gratis y las 3 formas de instalarlo",
+   "Qué hace cada una de las 13 skills y el archivo de tu voz",
+   "En qué orden usarlas la primera semana"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Día 1",
+     "t": "Un perfil que convierte",
+     "p": "Con nota de 1 a 100 y reescrito en orden de importancia."
+    },
+    {
+     "k": "Día 2",
+     "t": "Ideas para todo el mes",
+     "p": "Lo que está funcionando en tu rubro, ordenado en tu archivo de ideas."
+    },
+    {
+     "k": "Días 4 a 7",
+     "t": "Contenido que suena a vos",
+     "p": "Reels, carruseles, descripciones y respuestas escritos con tu voz, sin olor a IA."
+    }
+   ],
+   "h2": "De la instalación a tu <em>primera semana</em>",
+   "pasos": [
+    {
+     "t": "Instalá las 13 skills",
+     "p": "Es un repositorio gratis y abierto (licencia MIT) para que Claude te lleve la cuenta: reels, carruseles, historias, descripciones, comentarios, mensajes y análisis. Elegí una de las 3 formas de instalarlo (están más abajo, listas para copiar). Con Claude Code las aprovechás completas; sin Claude Code también funcionan, pegando el SKILL.md de cada una en un chat.",
+     "ok": "/ig-reel funciona."
+    },
+    {
+     "t": "Armá tu voz",
+     "p": "Todas las skills leen un archivo con tu forma de hablar. Pasale a Claude tres reels tuyos y pedile tu <b>voice.md</b>. Lleva diez minutos y es lo que hace que no suene a IA.",
+     "ok": "tenés tu voice.md guardado."
+    },
+    {
+     "t": "Día 1 · Perfil y voz",
+     "p": "Con tu voice.md listo, corré <b>/ig-profile</b>: le pone nota a tu perfil (de 1 a 100) y te lo reescribe en orden de importancia. Arreglá primero lo que la nota marca como más importante."
+    },
+    {
+     "t": "Día 2 · Qué funciona",
+     "p": "Corré <b>/ig-viral</b> con 10 cuentas de tu rubro: busca qué está funcionando, lo ordena por cuánto superó lo normal de cada cuenta y te deja el archivo de ideas para todo el mes. Es la mejor de las 13.",
+     "ok": "tenés tu archivo de ideas."
+    },
+    {
+     "t": "Día 3 · La semana",
+     "p": "<b>/ig-plan</b> con esas ideas: qué subir cada día, en qué formato, cuándo y con qué cuentas interactuar."
+    },
+    {
+     "t": "Días 4 a 7 · Producir y responder",
+     "p": "<b>/ig-reel</b> (3 ganchos de 26 fórmulas con puntaje, guion, texto en pantalla y tiempos) y <b>/ig-carousel</b> (la portada que hace deslizar, el texto de cada lámina y los archivos 1080×1350). Antes de publicar, <b>/ig-caption</b> (te muestra los 125 caracteres que se ven antes del «más») y <b>/ig-human</b> (saca lo que suena a IA). Para responder, <b>/ig-reply</b> (tus comentarios, ordenados por prioridad) y <b>/ig-dm</b> (la entrega por palabra clave, el primer mensaje y dos seguimientos)."
+    },
+    {
+     "t": "Las 4 que sumás después",
+     "p": "<b>/ig-story</b>: la secuencia diaria de historias y qué sticker usar para cada objetivo. <b>/ig-comment</b>: comentarios en publicaciones de otros, según el tipo de post, nunca genéricos.<b>/ig-repurpose</b>: un video, podcast o newsletter convertido en una semana de reels y carruseles. <b>/ig-audit</b>: análisis de lo que ya publicaste, qué funcionó de verdad y por qué."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> las skills están escritas en inglés, pero le hablás en castellano y te responde en castellano. Y sin tu voice.md todo va a sonar a IA: armalo antes de producir."
+  },
+  "p2": {
+   "h1": "Los comandos, <em>listos para copiar</em>",
+   "sub": "Elegí una sola forma de instalar (1, 2 o 3) y después usá los prompts. Lo que está entre [corchetes] lo cambiás vos.",
+   "pasos": [
+    {
+     "t": "Instalar · la más fácil: pegale esto a Claude",
+     "prompt": "https://github.com/Jakeschincariol/instagram-agent-skill\n\nInstalá esta skill y confirmá que /ig-reel funciona."
+    },
+    {
+     "t": "Instalar · a mano, en Claude Code",
+     "prompt": "git clone https://github.com/Jakeschincariol/instagram-agent-skill.git\ncp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/"
+    },
+    {
+     "t": "Instalar · como plugin, dentro de Claude Code",
+     "prompt": "/plugin marketplace add Jakeschincariol/instagram-agent-skill\n/plugin install instagram-agent"
+    },
+    {
+     "t": "Tu voz (pasale tres reels tuyos)",
+     "prompt": "escribí mi voice.md a partir de estos"
+    },
+    {
+     "t": "Para arrancar hoy",
+     "prompt": "/ig-viral Mi rubro es [tu rubro]. Estas son 10 cuentas que sigo: [@cuenta1 ...].\nDecime qué formatos y ganchos les están funcionando y armá mi archivo de ideas."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Las 13 skills (licencia MIT)",
+     "Gratis"
+    ],
+    [
+     "Claude",
+     "Usa tu plan"
+    ]
+   ],
+   "tips": [
+    [
+     "Primero tu voz.",
+     "Diez minutos con tres reels tuyos y todo deja de sonar a IA."
+    ],
+    [
+     "Arrancá por /ig-viral.",
+     "Te deja el archivo de ideas para todo el mes."
+    ],
+    [
+     "Sin Claude Code también funcionan.",
+     "Pegás el SKILL.md de cada una en un chat."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Descargar las 13 skills (GitHub)",
+    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "nota": "Repositorio gratis y abierto (licencia MIT), con casi 13 mil estrellas."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés tu Instagram en automático?",
+   "bajada": "Yo llevo mis cuentas con sistemas así. Si querés armarlo en la tuya, con tu voz y tu rubro, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar mi Instagram con Claude en automático"
+  }
+ }
 }

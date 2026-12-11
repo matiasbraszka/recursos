@@ -80,7 +80,7 @@ section.blq{padding:44px 0 8px;scroll-margin-top:80px}
 footer{text-align:center;font-size:13px;color:var(--mut);padding:10px 0 34px}footer img{height:26px;display:block;margin:0 auto 8px;opacity:.85}
 @media (max-width:760px){
  body{font-size:16px}.hero{grid-template-columns:1fr;gap:24px;padding:28px 0 20px}.hero img.portada{max-width:250px;margin:0 auto;display:block}
- h1{font-size:30px}h2{font-size:24px}.btn{flex:1;text-align:center}.tarjetas,.dos{grid-template-columns:1fr}
+ h1{font-size:30px}h2{font-size:24px}.botones{flex-direction:column}.btn{text-align:center}.tarjetas,.dos{grid-template-columns:1fr}
  .grilla{grid-template-columns:1fr 1fr;gap:12px}.card .c{padding:10px 12px 12px}.card h3{font-size:15px}.card p{display:none}
  .cta{padding:22px}.cta p{font-size:18px}.prompt pre{font-size:15px}
 }

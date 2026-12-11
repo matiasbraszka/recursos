@@ -5,11 +5,9 @@
  "resaltar": "Duet",
  "bajada": "La comparación de los 4 agentes de IA que trabajan mientras dormís, y la guía para instalar Claude Duet paso a paso.",
  "puntos": [
-  "Qué hace cada uno, dónde corre y con qué apps se conecta",
-  "Cuánto cuesta, en qué plan viene y en qué países está (al 10/12/2026)",
-  "Cómo pide permiso cada uno antes de pagar, borrar o mandar algo",
+  "Qué hace cada uno, cuánto cuesta y en qué países está (al 10/12/2026)",
   "Cuál conviene según tu caso y cuál vale la pena pagar",
-  "Guía para instalar Claude Duet en 4 pasos + 5 pedidos listos para copiar"
+  "Claude Duet instalado en 4 pasos, con 5 pedidos listos para copiar"
  ],
  "wa_interes": "poner un agente de IA a trabajar en mi negocio",
  "archivo": "E:/reels/EST-0092/lead-magnet/claude-duet-vs-dots-muse-grokbot.pdf",
@@ -17,5 +15,182 @@
  "portada": "E:/reels/EST-0092/lead-magnet/portada.jpg",
  "cta_titulo": "¿Querés un agente así trabajando en tu negocio?",
  "cta_bajada": "Escribime por WhatsApp y vemos qué tareas darle y cómo conectarlo en tu operación.",
- "cta_boton": "Escribime por WhatsApp"
+ "cta_boton": "Escribime por WhatsApp",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/claude-duet",
+  "slug": "claude-duet",
+  "tema": "agentes proactivos",
+  "titulo": "Claude Duet vs. Dots, Muse y GrokBot",
+  "resaltar": "Duet",
+  "bajada": "La comparación de los 4 agentes de IA que trabajan mientras dormís, y la guía para instalar Claude Duet paso a paso.",
+  "puntos": [
+   "Qué hace cada uno, cuánto cuesta y en qué países está (al 10/12/2026)",
+   "Cuál conviene según tu caso y cuál vale la pena pagar",
+   "Claude Duet instalado en 4 pasos, con 5 pedidos listos para copiar"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Parte 1",
+     "t": "Saber cuál te sirve",
+     "p": "Los 4 comparados en lo que importa: qué hacen, precio, países y cómo te piden permiso."
+    },
+    {
+     "k": "Parte 2",
+     "t": "Claude Duet funcionando",
+     "p": "Instalado en 4 pasos y configurado para que trabaje solo, con tus reglas."
+    },
+    {
+     "k": "Primer día",
+     "t": "Tareas que se hacen solas",
+     "p": "5 pedidos listos para copiar: mail, cobros, reuniones, presupuestos y leads."
+    }
+   ],
+   "h2": "La comparación y la instalación, en orden",
+   "pasos": [
+    {
+     "t": "Qué es un agente proactivo",
+     "p": "Un chat común espera que le escribas. Un agente proactivo hace lo contrario: revisa tus apps por su cuenta, sigue trabajando aunque cierres la compu y te escribe solo cuando algo te necesita. Los cuatro tienen lo mismo en el fondo: una compu propia en la nube, con su propio navegador, conectada a tu mail, tu calendario y tus herramientas, y los cuatro frenan para pedirte permiso antes de hacer algo delicado."
+    },
+    {
+     "t": "Claude Duet · Anthropic",
+     "p": "Te escribe primero: resumen cada mañana, preparación de reuniones, seguimiento de pendientes, investigación y borradores. Corre en su propia compu y navegador en la nube (con tu permiso, usa tu Chrome o tu Mac). Le hablás desde iPhone, Android, Mac y web. Más de 15.000 conectores y plugins (Gmail y Google Workspace, Slack, HubSpot, Stripe, Canva, Notion, Salesforce, Office 365). Modelo: Claude Opus 5.5. <b>Precio:</b> sin costo extra en Pro, Max, Ultra y Team; en el plan gratis no está. <b>Países:</b> 153, sin lista de espera; todavía no en la Unión Europea (EEE), Reino Unido y Suiza. Te pide OK antes de pagar (siempre, aunque tengas una regla), borrar o mandar algo sensible."
+    },
+    {
+     "t": "Dots · OpenAI (dentro de ChatGPT)",
+     "p": "Agentes «siempre encendidos» que siguen trabajando en tus objetivos, investigan en segundo plano y aprenden tus preferencias. Le hablás desde ChatGPT, Slack y Teams. Más de 4.000 apps a través de plugins. Modelos: GPT-6 Astra y GPT-6.1 Terra. <b>Precio:</b> tu primer Dot viene sin costo extra en ChatGPT Plus (US$20/mes), Pro y Business Premium. <b>Países:</b> «mercados elegibles»; desde el 02/12/2026 suma Unión Europea, Reino Unido y Suiza. Latinoamérica: sin confirmar."
+    },
+    {
+     "t": "Muse · Meta",
+     "p": "Agente personal que navega, manda mails, compra, completa formularios y te sugiere cosas sin que le preguntes. Corre en una máquina virtual en la nube de Meta, con un navegador que podés mirar en vivo, y se usa también desde WhatsApp. Modelo: Muse Spark 1.3. <b>Precio:</b> versión gratis y dos planes de US$20 y US$100 por mes. <b>Países:</b> EE. UU. y Unión Europea (mayores de 18). Latinoamérica: sin confirmar. Tus accesos quedan en una bóveda que Muse no puede leer."
+    },
+    {
+     "t": "GrokBot · Grok (ex xAI)",
+     "p": "Creás «Bots», cada uno con su propia compu en la nube: usan apps, navegan y escriben y corren código. Desde la versión 1.0 suma bots de equipo para Slack, Teams y videollamadas. <b>Precio, países y modelo:</b> sin confirmar al 10/12/2026; terceros reportan desde US$30/mes, con planes de US$100 y US$200."
+    },
+    {
+     "t": "Cuál vale la pena pagar",
+     "p": "<b>1. Claude Duet, si estás en Latinoamérica:</b> el que más conectores de negocio tiene, el que está en más países y el único que no se paga aparte si ya tenés Claude Pro. Es el que yo pagaría para el negocio. <b>2. Dots, si ya pagás ChatGPT Plus o estás en Europa:</b> hace lo mismo en lo grueso y viene en Plus sin costo extra. <b>3. Muse, gratis y para lo personal:</b> brilla en compras, viajes y trámites desde WhatsApp. <b>4. GrokBot, esperá:</b> puede servir si programás, pero yo no pagaría hasta que el precio y los países estén confirmados."
+    },
+    {
+     "t": "Instalá Duet · Bajá la app o entrá por la web",
+     "p": "Necesitás un plan Pro, Max, Ultra o Team de Claude (el gratis no sirve), facturado en uno de los 153 países habilitados. En claude.com/product/claude-duet tocá <b>Get the mobile app</b> (iPhone o Android) o <b>Get started on web</b>, que te lleva a claude.ai/duet. Para la Mac, la app está en claude.com/download."
+    },
+    {
+     "t": "Iniciá sesión con tu cuenta de Claude",
+     "p": "La misma cuenta donde tenés el plan pago. Duet usa la configuración y los límites de esa cuenta. Si tu plan es Team, el dueño entra a <b>Organization settings › Products › Claude Duet</b> y elige <b>Enable now</b>; si nadie elige nada, se activa solo el 17/12/2026 en los países habilitados."
+    },
+    {
+     "t": "Conectá tu mail, tu calendario y tus apps",
+     "p": "Las apps que ya tenías conectadas en Claude pasan solas. Cada conexión nueva la arrancás vos, y la podés cortar cuando quieras."
+    },
+    {
+     "t": "Decile qué necesitás",
+     "p": "Escribile como a alguien de tu equipo, o preguntale directamente en qué te puede ayudar. Más abajo tenés 5 pedidos listos para copiar."
+    },
+    {
+     "t": "Configuralo para que trabaje solo",
+     "p": "<b>Resumen de la mañana:</b> tu día y tus prioridades, con respuestas en borrador para revisar. <b>Chequeos durante el día:</b> revisa tus apps cada pocas horas. <b>Pestaña Tasks:</b> agregás una tarea o aceptás una que te sugiera, y te avisa cuando termina. <b>Rutinas:</b> se piden por chat («repetí esto todos los lunes a las 9»). <b>Aprobaciones:</b> te muestra una tarjeta con su recomendación; <b>Allow once</b> aprueba esa acción sola, y las reglas fijas las revisás en <b>Settings › Rules</b>."
+    },
+    {
+     "t": "Cuidá los límites y tu seguridad",
+     "p": "No cobra aparte: usa los límites de 5 horas y semanales de tu plan (el resumen y los chequeos cuentan solo para el semanal). Si llegás al límite, se pausan hasta que se renueve; para gastar menos, apagá lo que no usás o usá <b>Pause all scheduled tasks</b>. Las contraseñas, siempre por el inicio de sesión seguro, nunca en el chat. Para apagarlo del todo: <b>Turn off Claude Duet › Delete data</b>."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> los cuatro pueden equivocarse, y lo dicen sus propias empresas. Revisá cada borrador y cada pedido de aprobación antes de confirmar. Los datos son al 10/12/2026 y cambian cada semana: antes de pagar, chequeá la página oficial.",
+   "capturas": [
+    {
+     "img": "img/real-anuncio.jpg",
+     "capt": "El anuncio oficial: Claude Duet sale de la versión de prueba, sin lista de espera (10/12/2026)."
+    },
+    {
+     "img": "img/real-producto.jpg",
+     "capt": "La página oficial, claude.com/product/claude-duet: arrancás por Get the mobile app o Get started on web."
+    },
+    {
+     "img": "img/duet-chat.jpg",
+     "capt": "Duet te escribe primero, desde el primer día."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "5 pedidos para tu <em>primer día</em>",
+   "sub": "Copialos tal cual (Duet entiende español) y cambiá lo que está entre [corchetes]. Funcionan si conectaste esas apps. Empezá con uno solo: cuando lo haga bien una semana, dale una regla para que lo haga sin preguntarte y sumá el siguiente.",
+   "pasos": [
+    {
+     "t": "El mail ordenado",
+     "prompt": "Todas las mañanas a las [8], mandame un resumen de los mails de clientes que quedaron sin responder y de lo que tengo en el calendario. Dejame los borradores de respuesta listos para revisar."
+    },
+    {
+     "t": "La plata bajo control",
+     "prompt": "Revisá Stripe todos los días y avisame solo si hay un pago rechazado, un reembolso o una disputa. Si no pasa nada, no me escribas."
+    },
+    {
+     "t": "Reuniones preparadas",
+     "prompt": "Una hora antes de cada reunión, armame un resumen de quién viene y de lo último que hablamos por mail o por Slack."
+    },
+    {
+     "t": "Presupuestos que no se enfrían",
+     "prompt": "Seguí los presupuestos que mandé esta semana por Gmail. Si alguien no respondió en [3] días, prepará un recordatorio corto y pedime OK antes de mandarlo."
+    },
+    {
+     "t": "Leads que no se pierden",
+     "prompt": "Todos los viernes, armame una lista de los leads nuevos de HubSpot y marcá los que todavía nadie contactó."
+    }
+   ],
+   "costo_titulo": "Cuánto cuesta cada uno (al 10/12/2026)",
+   "costo": [
+    [
+     "Claude Duet",
+     "Sin costo extra en Pro, Max, Ultra y Team"
+    ],
+    [
+     "Dots",
+     "Primer Dot sin costo extra en ChatGPT Plus (US$20/mes)"
+    ],
+    [
+     "Muse",
+     "Gratis, o US$20 y US$100/mes"
+    ],
+    [
+     "GrokBot",
+     "Sin confirmar (terceros: desde US$30/mes)"
+    ]
+   ],
+   "tips": [
+    [
+     "No pagues dos.",
+     "Elegí el que se conecta con las apps donde ya trabajás."
+    ],
+    [
+     "Una tarea, una semana.",
+     "Dale una sola tarea durante una semana y recién ahí decidí si suma."
+    ],
+    [
+     "Las contraseñas, nunca en el chat.",
+     "Siempre por el inicio de sesión seguro."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Abrir Claude Duet",
+    "url": "https://claude.com/product/claude-duet",
+    "nota": "La página oficial: desde ahí bajás la app del celular o entrás por la web."
+   },
+   {
+    "t": "Bajar Claude para Mac",
+    "url": "https://claude.com/download"
+   },
+   {
+    "t": "Guía oficial de Duet (en inglés)",
+    "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés un agente así trabajando en tu negocio?",
+   "bajada": "Escribime por WhatsApp y vemos qué tareas darle y cómo conectarlo en tu operación.",
+   "wa_interes": "poner un agente de IA a trabajar en mi negocio"
+  }
+ }
 }

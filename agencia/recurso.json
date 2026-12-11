@@ -6,15 +6,170 @@
  "bajada": "Los 7 agentes gratis que instalaría primero, qué hace cada uno y el prompt para que trabajen juntos como un equipo.",
  "puntos": [
   "Cómo instalarlos con un clic o desde Claude Code",
-  "Los que construyen: diseño, desarrollo y control de calidad",
-  "Los que cuidan y los que venden: seguridad, Reddit y anuncios",
-  "El orquestador: le das un objetivo y coordina al resto",
+  "Qué hace cada uno: los que construyen, los que cuidan, los que venden y el orquestador",
   "El prompt para que los 7 trabajen juntos, listo para copiar"
  ],
  "archivo": "E:\\reels\\EST-0093\\lead-magnet\\tu-agencia-de-ia-en-7-agentes.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\reels\\EST-0093\\lead-magnet\\portada.jpg",
  "cta_titulo": "¿Querés este equipo funcionando en tu negocio?",
- "cta_bajada": "Escribime por WhatsApp y vemos cómo armarlo en tu operación.",
- "wa_interes": "armar un equipo de agentes de IA en mi negocio"
+ "cta_bajada": "Yo uso agentes así todos los días para mi operación: contenido, ventas y seguimiento. Si querés armarlo en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar un equipo de agentes de IA en mi negocio",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/agencia",
+  "slug": "agencia",
+  "tema": "equipo de agentes",
+  "titulo": "Tu agencia de IA en 7 agentes",
+  "resaltar": "7 agentes",
+  "bajada": "Los 7 agentes gratis que instalaría primero, qué hace cada uno y el prompt para que trabajen juntos como un equipo.",
+  "puntos": [
+   "Cómo instalarlos con un clic o desde Claude Code",
+   "Qué hace cada uno: los que construyen, los que cuidan, los que venden y el orquestador",
+   "El prompt para que los 7 trabajen juntos, listo para copiar"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Construir",
+     "t": "Tu web o tu app, hecha y probada",
+     "p": "Diseño, desarrollo y un control de calidad que solo aprueba con pruebas."
+    },
+    {
+     "k": "Cuidar y vender",
+     "t": "Código seguro y primeros clientes",
+     "p": "Un auditor para lo que escribió la IA, y Reddit y anuncios para traer compradores."
+    },
+    {
+     "k": "Coordinar",
+     "t": "Un jefe de equipo que no sos vos",
+     "p": "Le das un objetivo y el orquestador reparte el trabajo y revisa cada etapa."
+    }
+   ],
+   "h2": "Los 7 agentes, en el orden en que trabajan",
+   "pasos": [
+    {
+     "t": "Instalalos (sin instalar los 300)",
+     "p": "The Agency (github.com/msitarzewski/agency-agents) es un repositorio de código abierto, gratis y con licencia MIT, con 300 agentes listos para usar: cada uno es un archivo con la personalidad, las reglas y el método de trabajo de un especialista. <b>Opción A, sin terminal:</b> bajá la app de escritorio Agency Agents desde agencyagents.app (Windows, Mac y Linux), buscás el agente por nombre y lo instalás con un clic en Claude Code, Cursor, Copilot, Gemini CLI, Codex y otras. <b>Opción B, con Claude Code:</b> los comandos están más abajo. Después le pedís el agente por su nombre; están en inglés, pero les hablás en castellano y te responden en castellano."
+    },
+    {
+     "t": "Plan · Agents Orchestrator",
+     "p": "specialized/agents-orchestrator.md. Es el jefe del equipo: le das un solo objetivo y él arma el plan, le pasa cada parte al especialista que corresponde, revisa que cada etapa esté bien y recién ahí avanza. Sin orquestador, el que coordina sos vos. <b>Cuándo usarlo:</b> cuando el trabajo tiene varias partes y no querés coordinar vos a cada agente."
+    },
+    {
+     "t": "Diseño · UI Designer",
+     "p": "design/design-ui-designer.md. Define el sistema de diseño: colores, tipografías, botones y componentes, para que todo se vea de la misma marca y sea fácil de leer. <b>Cuándo usarlo:</b> antes del Frontend, para que construya sobre una base prolija."
+    },
+    {
+     "t": "Construcción · Frontend Developer",
+     "p": "engineering/engineering-frontend-developer.md. Arma las pantallas de tu web o tu app en React, Vue o Angular, cuidando que carguen rápido y se vean bien en el celular. <b>Cuándo usarlo:</b> cuando ya sabés qué querés mostrar y necesitás que exista."
+    },
+    {
+     "t": "Control · AI-Generated Code Security Auditor",
+     "p": "security/security-ai-generated-code-auditor.md. Revisa el código que escribió la IA y busca lo que las IA suelen dejar mal: contraseñas y claves a la vista, bases de datos abiertas y agujeros para inyectar instrucciones. <b>Cuándo usarlo:</b> siempre que la IA haya escrito código que va a estar en internet."
+    },
+    {
+     "t": "Control · Reality Checker",
+     "p": "testing/testing-reality-checker.md. El que no se deja convencer: arranca siempre en «falta trabajo» y solo aprueba si le mostrás pruebas de que funciona. <b>Cuándo usarlo:</b> antes de publicar cualquier cosa. Es tu control de calidad."
+    },
+    {
+     "t": "Lanzamiento · Reddit Community Builder",
+     "p": "marketing/marketing-reddit-community-builder.md. Te ayuda a aparecer en las comunidades donde ya están tus compradores, aportando valor primero y sin parecer publicidad. <b>Cuándo usarlo:</b> cuando querés tus primeros clientes sin pagar anuncios."
+    },
+    {
+     "t": "Lanzamiento · Ad Creative Strategist",
+     "p": "paid-media/paid-media-creative-strategist.md. Escribe los textos de tus anuncios en Meta y Google y arma las pruebas para saber cuál funciona mejor. <b>Cuándo usarlo:</b> cuando vas a invertir en publicidad y no querés adivinar."
+    }
+   ],
+   "aviso": "<b>Regla de oro:</b> el objetivo que le das al orquestador tiene que ser concreto y medible. «Haceme una web» no sirve. «Una landing para mi servicio de X, con formulario que me llegue por mail, publicada y probada en celular» sí."
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt para que <em>los 7</em> trabajen juntos",
+    "sub": "Pegalo en Claude Code con los agentes instalados. El orquestador divide el objetivo, el UI Designer define cómo se ve, el Frontend lo arma, el auditor y el Reality Checker lo prueban, y Reddit y anuncios traen a los clientes. Vos definís el objetivo, contestás cuando te pregunte y aprobás antes de publicar.",
+    "texto": "Usá el agente Agents Orchestrator.\n\nObjetivo: [lo que querés lograr, concreto y medible].\nEquipo disponible: UI Designer, Frontend Developer,\nAI-Generated Code Security Auditor, Reality Checker,\nReddit Community Builder y Ad Creative Strategist.\n\nArmá el plan por etapas y asigná cada tarea al agente que\ncorresponda. No avances de etapa sin que el Reality Checker\nla apruebe con pruebas. Antes de publicar, pasá todo por el\nauditor de seguridad. Al final, preparame 3 publicaciones\npara Reddit y 5 anuncios para Meta.\n\nAvisame en cada etapa qué se hizo y qué necesitás de mí."
+   },
+   "h1": "Si querés ir <em>de a uno</em>",
+   "sub": "Primero la instalación (opción B, con Claude Code) y después un pedido de ejemplo para cada agente. Cambiá lo que corresponda a tu negocio.",
+   "pasos": [
+    {
+     "t": "Instalar todos",
+     "prompt": "git clone https://github.com/msitarzewski/agency-agents\ncd agency-agents\n./scripts/install.sh --tool claude-code"
+    },
+    {
+     "t": "Instalar solo los 7 de esta guía",
+     "prompt": "cp engineering/engineering-frontend-developer.md \\\n   design/design-ui-designer.md \\\n   testing/testing-reality-checker.md \\\n   security/security-ai-generated-code-auditor.md \\\n   marketing/marketing-reddit-community-builder.md \\\n   paid-media/paid-media-creative-strategist.md \\\n   specialized/agents-orchestrator.md  ~/.claude/agents/"
+    },
+    {
+     "t": "Cómo se pide un agente",
+     "prompt": "Usá el agente Frontend Developer y armame la página de inicio"
+    },
+    {
+     "t": "Agents Orchestrator",
+     "prompt": "Usá el agente Agents Orchestrator."
+    },
+    {
+     "t": "UI Designer",
+     "prompt": "Usá el agente UI Designer: definime el sistema de diseño de mi marca (colores #0A1118 y #66A3E0) y los componentes que voy a necesitar para la landing."
+    },
+    {
+     "t": "Frontend Developer",
+     "prompt": "Usá el agente Frontend Developer: armame una landing para mi servicio de X, con título, tres beneficios, testimonios y un botón a WhatsApp."
+    },
+    {
+     "t": "AI-Generated Code Security Auditor",
+     "prompt": "Usá el agente de seguridad: auditá el proyecto, buscá claves expuestas y permisos abiertos, arreglalos y volvé a revisar."
+    },
+    {
+     "t": "Reality Checker",
+     "prompt": "Usá el agente Reality Checker: revisá la landing antes de publicarla. Probá cada botón y formulario y decime qué falla, con pruebas."
+    },
+    {
+     "t": "Reddit Community Builder",
+     "prompt": "Usá el agente Reddit Community Builder: encontrá 5 comunidades donde está mi cliente ideal y escribime 3 publicaciones que aporten valor."
+    },
+    {
+     "t": "Ad Creative Strategist",
+     "prompt": "Usá el agente Ad Creative Strategist: escribime 5 anuncios para Meta con ganchos distintos y un plan para probarlos con poco presupuesto."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "The Agency: 300 agentes (licencia MIT)",
+     "Gratis"
+    ]
+   ],
+   "tips": [
+    [
+     "No instales los 300.",
+     "Con estos 7 armás algo de punta a punta."
+    ],
+    [
+     "El orquestador primero.",
+     "Sin él, los agentes son especialistas sueltos y el que copia y pega entre ellos sos vos."
+    ],
+    [
+     "Tu trabajo es corto.",
+     "Definir bien el objetivo, contestar cuando te pregunte y aprobar antes de publicar."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Ver los agentes en GitHub",
+    "url": "https://github.com/msitarzewski/agency-agents",
+    "nota": "The Agency: 300 agentes de código abierto, gratis y con licencia MIT."
+   },
+   {
+    "t": "Bajar la app Agency Agents",
+    "url": "https://agencyagents.app",
+    "nota": "La opción sin terminal: instalás cada agente con un clic en Claude Code, Cursor, Copilot, Gemini CLI, Codex y otras."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés este equipo funcionando en tu negocio?",
+   "bajada": "Yo uso agentes así todos los días para mi operación: contenido, ventas y seguimiento. Si querés armarlo en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar un equipo de agentes de IA en mi negocio"
+  }
+ }
 }

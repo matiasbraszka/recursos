@@ -6,15 +6,159 @@
  "bajada": "3 pasos para dejar a Claude Duet trabajando para vos y 5 tareas listas para copiar y pegar.",
  "puntos": [
   "Qué es Duet, quién lo tiene y cuánto consume",
-  "Paso 1: conectar tus apps (y qué apagar antes)",
-  "Paso 2: tu resumen de la mañana, con la instrucción lista",
-  "Paso 3: reglas y aprobaciones para tener la última palabra",
+  "3 pasos: tus apps, tu resumen de la mañana y tus reglas",
   "5 tareas para darle hoy: agenda, cobros, tablero, mails y clientes"
  ],
  "archivo": "E:\\reels\\EST-0095\\lead-magnet\\como-usar-claude-duet.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\reels\\EST-0095\\lead-magnet\\portada.jpg",
  "cta_titulo": "¿Querés un asistente así armado para tu negocio?",
- "cta_bajada": "Escribime por WhatsApp y vemos cómo armarlo en tu operación.",
- "wa_interes": "armar un asistente de IA para mi negocio"
+ "cta_bajada": "Yo uso agentes de IA todos los días para mi operación: contenido, ventas y seguimiento. Si querés armarlo en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar un asistente de IA para mi negocio",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/como-usar-duet",
+  "slug": "como-usar-duet",
+  "tema": "asistente proactivo",
+  "titulo": "Cómo usar Claude Duet",
+  "resaltar": "Claude Duet",
+  "bajada": "3 pasos para dejar a Claude Duet trabajando para vos y 5 tareas listas para copiar y pegar.",
+  "puntos": [
+   "Qué es Duet, quién lo tiene y cuánto consume",
+   "3 pasos: tus apps, tu resumen de la mañana y tus reglas",
+   "5 tareas para darle hoy: agenda, cobros, tablero, mails y clientes"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Paso 1",
+     "t": "Un asistente que ya te conoce",
+     "p": "Conectado a tu mail, tu calendario y tu Drive, con tu memoria y tus skills de Claude."
+    },
+    {
+     "k": "Paso 2",
+     "t": "Tu día resumido cada mañana",
+     "p": "Lo que importa, con borradores listos para aprobar y avisos solo si es urgente."
+    },
+    {
+     "k": "Paso 3",
+     "t": "La última palabra, siempre tuya",
+     "p": "Reglas para que no te llene de avisos y nada se manda, paga o firma sin tu OK."
+    }
+   ],
+   "h2": "Qué es Duet y los 3 pasos para dejarlo trabajando",
+   "pasos": [
+    {
+     "t": "Qué es Claude Duet y quién lo tiene",
+     "p": "Es una app de Anthropic donde Claude trabaja como tu asistente de forma proactiva: no espera a que le escribas. Tiene su propia computadora en la nube con su propio navegador, revisa tus cosas cada pocas horas y te escribe cuando algo necesita tu atención. <b>Planes:</b> Pro, Max, Ultra y Team, sin costo extra (Pro arranca en US$ 20 por mes). <b>Dónde:</b> celular, compu y web, en más de 150 países; por ahora no está en Europa (EEE), Reino Unido ni Suiza. <b>Consumo:</b> usa los mismos límites de tu plan; el resumen de la mañana y las revisiones de fondo cuentan para el límite semanal, no para el de 5 horas. <b>Control:</b> antes de mandar, pagar, firmar o borrar algo, te pide permiso. No opera inversiones ni mueve plata entre cuentas."
+    },
+    {
+     "t": "Conectá tus apps (empezá por pocas)",
+     "p": "Duet usa los mismos conectores que tu cuenta de Claude; se revisan desde la app principal de Claude, en <b>Personalizar → Conectores</b>. Arrancá con tres: tu mail, tu calendario y tu Drive. Apagá lo que no querés que vea antes de empezar (si apagás una app en un lado, se apaga en los dos). Algunas integraciones todavía tienen funciones limitadas (Slack, por ejemplo): sumalas cuando lo básico ya funcione. Tu memoria y tus skills de Claude también se usan en Duet: si tenés una skill para redactar mails con tu estilo, Duet la aprovecha.",
+     "ok": "le mandaste el primer mensaje para presentarte y te devolvió lo que necesita tu atención esta semana."
+    },
+    {
+     "t": "Armá tu resumen de la mañana",
+     "p": "Es lo más útil de Duet: cada mañana te llega un resumen con lo que importa. Escribí <b>una sola instrucción fija</b> que diga qué vigilar, cada cuánto avisarte y qué tiene que pasar siempre por vos. Duet revisa tus cuentas conectadas cada algunas horas, aunque tengas el celular apagado."
+    },
+    {
+     "t": "Reglas y aprobaciones",
+     "p": "Cuando Duet necesita una decisión, te muestra una tarjeta con su recomendación: podés aprobarla una vez o decirle que ahora no. Lo importante (mandar mensajes, pagar, firmar, borrar) siempre pasa por vos. Ponele reglas para que no te llene de avisos. La primera semana aprobá todo a mano y mirá cómo decide; cuando confíes, ajustá las reglas."
+    },
+    {
+     "t": "Cuidá el consumo",
+     "p": "Si llegás al límite, el resumen y las revisiones se pausan hasta que se renueve. Para gastar menos: apagá lo que no uses o pedile que frene rutinas que ya no necesitás. Ir de a poco te ahorra sustos y también consumo."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> Duet revisa tus cuentas cada algunas horas, no es instantáneo. Lo que necesite respuesta al minuto (alarmas, guardias) dejalo fuera de Duet.",
+   "capturas": [
+    {
+     "img": "img/duet-chat.jpg",
+     "capt": "Duet te escribe primero: no espera a que le hables."
+    },
+    {
+     "img": "img/real-ayuda.jpg",
+     "capt": "La guía oficial: Duet viene en Pro, Max, Ultra y Team, en 153 países."
+    },
+    {
+     "img": "img/real-producto.jpg",
+     "capt": "La página de Claude Duet: lo bajás al celular o lo usás desde la web."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Copiá y pegá, <em>de a uno</em>",
+   "sub": "Primero los tres textos de los pasos y después 5 tareas para darle hoy. Lo que está entre [corchetes] lo cambiás vos.",
+   "pasos": [
+    {
+     "t": "Paso 1 · Primer mensaje para presentarte",
+     "prompt": "Hola Duet. Soy [tu nombre] y tengo [tu negocio]. Mis prioridades son: [1], [2] y [3].\nRevisá mi mail y mi calendario y decime qué cosas de esta semana\nnecesitan mi atención. No mandes nada sin preguntarme."
+    },
+    {
+     "t": "Paso 2 · Instrucción fija (copiala y adaptala)",
+     "prompt": "Todas las mañanas a las 8, mandame un resumen con:\n1. Los mails que necesitan respuesta, con un borrador para que lo apruebe.\n2. Las reuniones del día y si hay alguna que se pisa.\n3. Pagos o facturas pendientes.\nDurante el día, avisame solo si algo es urgente.\nSiempre preguntame antes de mandar, pagar o firmar."
+    },
+    {
+     "t": "Paso 3 · Ejemplos de reglas",
+     "prompt": "Avisame solo si una factura pasa los 1.000 dólares.\nNo me escribas los fines de semana salvo que sea urgente.\nSi un cliente pregunta por precios, prepará la respuesta y esperá mi OK.\nLos mails de newsletters y promociones no me los resumas."
+    },
+    {
+     "t": "Tarea 1 · Agenda sin choques",
+     "prompt": "Cada mañana revisá mi calendario y avisame si hay reuniones que se pisan.\nProponeme cómo reordenarlas y esperá mi OK antes de mover nada."
+    },
+    {
+     "t": "Tarea 2 · Cobros pendientes",
+     "prompt": "Revisá las facturas que no me pagaron y dejame escritos los recordatorios\npara cada cliente, amables y cortos. No los mandes sin mi aprobación."
+    },
+    {
+     "t": "Tarea 3 · Tablero del negocio",
+     "prompt": "Armame un tablero con los números de mi negocio (ventas, clientes nuevos,\ncobrado del mes) y mantenelo actualizado. Avisame si algo cae más de 20 %."
+    },
+    {
+     "t": "Tarea 4 · Mails al día",
+     "prompt": "Cada mañana decime qué mails necesitan respuesta y prepará los borradores\ncon mi tono. Los que sean de rutina, agrupalos en una sola lista."
+    },
+    {
+     "t": "Tarea 5 · Seguimiento de clientes",
+     "prompt": "Si un cliente no me respondió en 3 días, avisame y prepará un mensaje\nde seguimiento. Yo decido si se manda."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude Pro (o Max, Ultra, Team)",
+     "Desde US$ 20/mes"
+    ],
+    [
+     "Claude Duet",
+     "Sin costo extra"
+    ]
+   ],
+   "tips": [
+    [
+     "Arrancá con tres apps.",
+     "Mail, calendario y Drive: con eso ya te ayuda en serio."
+    ],
+    [
+     "La primera semana, aprobá todo a mano.",
+     "Mirá cómo decide y recién ahí ajustá las reglas."
+    ],
+    [
+     "Una sola instrucción fija.",
+     "Qué vigilar, cada cuánto avisarte y qué pasa siempre por vos."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Abrir Claude Duet",
+    "url": "https://claude.com/product/claude-duet",
+    "nota": "La página oficial: desde ahí bajás la app del celular o entrás por la web."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés un asistente así armado para tu negocio?",
+   "bajada": "Yo uso agentes de IA todos los días para mi operación: contenido, ventas y seguimiento. Si querés armarlo en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "armar un asistente de IA para mi negocio"
+  }
+ }
 }
