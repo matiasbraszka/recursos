@@ -1,0 +1,19 @@
+{
+ "slug": "claude-code-sin-limite",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "Claude Code gratis y sin límite diario",
+ "resaltar": "sin límite diario",
+ "bajada": "El repositorio y la configuración exacta: FreeLLMAPI en tu compu, conectado a Claude Code con modelos gratuitos de reserva.",
+ "puntos": [
+  "El repositorio (abierto y gratis) y cómo instalarlo",
+  "Qué cuentas gratis crear y dónde pegar las claves",
+  "El comando exacto para conectarlo a Claude Code",
+  "Cómo armar la cadena de modelos de reserva"
+ ],
+ "archivo": "E:\\lead-magnets\\propios\\locura\\claude-code-sin-limite.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\lead-magnets\\propios\\locura\\portada.jpg",
+ "cta_titulo": "¿Querés tu entorno de IA <em>armado</em> sin cortes?",
+ "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
+ "wa_interes": "armar mi entorno de IA sin límites para trabajar"
+}
