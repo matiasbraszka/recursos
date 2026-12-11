@@ -1,0 +1,20 @@
+{
+ "slug": "anuncios-ugc",
+ "tipo": "Guía rápida en 2 páginas",
+ "titulo": "Anuncios UGC con Claude + MuAPI",
+ "resaltar": "UGC",
+ "bajada": "Cómo hacer un anuncio UGC con IA por menos de un dólar, todo desde un chat de Claude: la modelo, tu producto en su mano, el video hablando y las variaciones para test A/B.",
+ "puntos": [
+  "Cómo conectar MuAPI a Claude en 4 pasos (y cuánto saldo cargar)",
+  "Qué modelo usar: Seedance 2.5, Happy Horse 1.1 o ChatGPT Image",
+  "Los 5 prompts listos para copiar, en orden",
+  "El atajo para hacerlo todo con un solo mensaje"
+ ],
+ "wa_interes": "hacer anuncios con IA para mi negocio",
+ "archivo": "E:/reels/EST-0036/lead-magnet/anuncios-ugc-claude-muapi.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:/reels/EST-0036/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés hacer anuncios con IA para tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué anuncios armar para tu producto y cómo testearlos.",
+ "cta_boton": "Escribime por WhatsApp"
+}
