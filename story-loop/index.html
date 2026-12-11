@@ -1,69 +1,77 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Story Loop: el loop de la dopamina · Matías Braszka</title>
-<meta name="description" content="La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.">
-<meta property="og:title" content="Story Loop: el loop de la dopamina">
-<meta property="og:description" content="La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.">
-<meta property="og:image" content="https://recursos.matiasbraszka.com/story-loop/portada.jpg">
-<meta name="robots" content="noindex">
-<link rel="icon" href="../assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Prompt:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap">
-<style>
-  :root { --noche:#0A1118; --noche2:#101B25; --hueso:#F4F4EF; --texto:#F4F6F8; --mut:#9FB0C2; --azul:#2D68C4; --celeste:#66A3E0; --linea:rgba(244,246,248,.10); }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:'DM Sans',sans-serif; color:var(--texto); background:radial-gradient(1200px 600px at 80% -10%, rgba(45,104,196,.28), transparent 60%), var(--noche); min-height:100vh; }
-  header { padding:22px 20px; border-bottom:1px solid var(--linea); }
-  header img { height:34px; display:block; }
-  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
-  .hero { display:grid; grid-template-columns:330px 1fr; gap:44px; align-items:center; padding:48px 0 40px; }
-  .hero img.portada { width:100%; border-radius:14px; box-shadow:0 24px 60px rgba(0,0,0,.5), 0 0 0 1px var(--linea); }
-  .tipo { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--celeste); }
-  h1 { font-family:'Prompt',sans-serif; font-size:36px; line-height:1.15; margin:10px 0 14px; font-weight:700; }
-  h1 em { font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; color:var(--celeste); font-size:1.12em; }
-  .bajada { font-size:17px; line-height:1.6; color:var(--mut); margin:0 0 22px; }
-  ul { list-style:none; padding:0; margin:0 0 28px; }
-  li { position:relative; padding:7px 0 7px 28px; font-size:15.5px; line-height:1.45; }
-  li::before { content:""; position:absolute; left:2px; top:13px; width:11px; height:11px; border-radius:3px; transform:rotate(45deg); background:var(--celeste); box-shadow:0 0 12px rgba(102,163,224,.6); }
-  .botones { display:flex; flex-wrap:wrap; gap:10px; }
-  .btn { display:inline-block; padding:15px 24px; border-radius:12px; font-weight:700; font-size:15px; text-decoration:none; transition:transform .15s, background .15s; }
-  .btn:hover { transform:translateY(-1px); }
-  .btn.prim { background:var(--azul); color:#fff; } .btn.prim:hover { background:#3A78DA; }
-  .btn.sec { background:rgba(244,246,248,.06); color:var(--texto); border:1px solid var(--linea); }
-  .cta { background:linear-gradient(135deg, rgba(45,104,196,.22), rgba(16,27,37,.9)); border:1px solid var(--linea); border-radius:18px; padding:30px; margin:0 0 50px; display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between; backdrop-filter:blur(8px); }
-  .cta p { margin:0; font-family:'Prompt',sans-serif; font-size:19px; font-weight:600; max-width:600px; line-height:1.4; }
-  .cta span { display:block; font-family:'DM Sans',sans-serif; font-size:14.5px; font-weight:400; color:var(--mut); margin-top:6px; }
-  footer { text-align:center; font-size:12px; color:var(--mut); padding:0 0 30px; }
-  @media (max-width:760px) {
-    .hero { grid-template-columns:1fr; gap:26px; padding:30px 0 22px; }
-    .hero img.portada { max-width:270px; margin:0 auto; display:block; }
-    h1 { font-size:27px; } .btn { flex:1; text-align:center; }
-  }
-</style>
-</head>
-<body>
-<header><div class="wrap"><img src="../assets/mb-marca-hueso.png" alt="Matías Braszka"></div></header>
-<main class="wrap">
-  <section class="hero">
-    <img class="portada" src="portada.jpg" alt="Story Loop: el loop de la dopamina">
-    <div>
-      <div class="tipo">Guía gratis · PDF</div>
-      <h1>Story Loop: <em>el loop de la dopamina</em></h1>
-      <p class="bajada">La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.</p>
-      <ul><li>La skill Story Loop lista para instalar en Claude</li><li>Los 4 pasos: en juego, gran pregunta, amague y re-enganche</li><li>Cómo hacer loops en cascada</li><li>Ejemplo antes y después</li></ul>
-      <div class="botones">
-        <a class="btn prim" href="story-loop.zip" target="_blank" rel="noopener">Descargar la skill y la guía</a>
-      </div>
-    </div>
-  </section>
-  <section class="cta">
-    <p>¿Querés guiones que &lt;em&gt;enganchen&lt;/em&gt; todas las semanas?<span>Escribime por WhatsApp y lo vemos juntos.</span></p>
-    <a class="btn sec" href="https://wa.me/5492923514625?text=Hola%20Mat%C3%ADas%2C%20vengo%20del%20recurso%20%C2%ABStory%20Loop%3A%20el%20loop%20de%20la%20dopamina%C2%BB%20y%20me%20interesa%20armar%20mi%20sistema%20de%20guiones%20con%20Story%20Loop." target="_blank" rel="noopener">Escribime por WhatsApp</a>
-  </section>
-</main>
-<footer>© Matías Braszka · @mati_bsz</footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Story Loop: el loop de la dopamina · Matías Braszka</title><meta name="description" content="La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla."><link rel="canonical" href="https://recursos.matiasbraszka.com/story-loop/"><meta property="og:type" content="article"><meta property="og:title" content="Story Loop: el loop de la dopamina · Matías Braszka"><meta property="og:description" content="La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla."><meta property="og:url" content="https://recursos.matiasbraszka.com/story-loop/"><meta property="og:image" content="https://recursos.matiasbraszka.com/story-loop/portada.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Prompt:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap"><style>
+:root{--noche:#0A1118;--noche2:#0F212E;--hueso:#F4F4EF;--crema:#FEF4E1;--texto:#F4F6F8;--mut:#9FB0C2;--azul:#2D68C4;--celeste:#66A3E0;--linea:rgba(244,246,248,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--texto);background:radial-gradient(1200px 600px at 80% -10%,rgba(45,104,196,.26),transparent 60%),var(--noche);min-height:100vh;font-size:16.5px;line-height:1.6}
+a{color:var(--celeste)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.angosto{max-width:760px;margin:0 auto}
+header{padding:18px 0;border-bottom:1px solid var(--linea);position:sticky;top:0;background:rgba(10,17,24,.88);backdrop-filter:blur(10px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header img{height:32px;display:block}
+.volver{font-size:14px;font-weight:700;text-decoration:none;color:var(--mut)}.volver:hover{color:var(--texto)}
+.tipo{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--celeste)}
+h1{font-family:'Prompt',sans-serif;font-size:40px;line-height:1.12;margin:10px 0 14px;font-weight:800;letter-spacing:-.5px}
+h2{font-family:'Prompt',sans-serif;font-size:28px;line-height:1.15;margin:0 0 18px;font-weight:800;letter-spacing:-.3px}
+h1 em,h2 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--celeste);font-size:1.12em;letter-spacing:0}
+h3{font-family:'Prompt',sans-serif;font-size:18px;margin:0 0 4px}
+.bajada{font-size:18px;color:var(--mut);margin:0 0 22px}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,background .15s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}.btn.prim{background:var(--azul);color:#fff}.btn.prim:hover{background:#3A78DA}
+.btn.sec{background:rgba(244,246,248,.06);color:var(--texto);border:1px solid var(--linea)}
+.botones{display:flex;flex-wrap:wrap;gap:10px}
+ul.puntos{list-style:none;padding:0;margin:0 0 26px}
+ul.puntos li{position:relative;padding:6px 0 6px 28px;font-size:16px;line-height:1.45}
+ul.puntos li::before{content:"";position:absolute;left:2px;top:12px;width:11px;height:11px;border-radius:3px;transform:rotate(45deg);background:var(--celeste);box-shadow:0 0 12px rgba(102,163,224,.6)}
+.hero{display:grid;grid-template-columns:320px 1fr;gap:44px;align-items:center;padding:44px 0 36px}
+.hero img.portada{width:100%;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 1px var(--linea)}
+.indice{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 8px;border-top:1px solid var(--linea)}
+.indice a{font-size:14px;font-weight:700;text-decoration:none;color:var(--texto);background:rgba(244,246,248,.05);border:1px solid var(--linea);padding:8px 14px;border-radius:30px}
+.indice a span{color:var(--celeste);margin-right:6px}
+section.blq{padding:44px 0 8px;scroll-margin-top:80px}
+.num{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--celeste);margin-bottom:8px}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tj{background:rgba(255,255,255,.04);border:1px solid rgba(102,163,224,.22);border-radius:14px;padding:18px}
+.tj .k{font-size:12px;font-weight:700;color:var(--celeste);letter-spacing:.08em;text-transform:uppercase}
+.tj p{margin:4px 0 0;color:#C9D3DC;font-size:15px}
+.linea{position:relative;padding-left:46px;display:flex;flex-direction:column;gap:26px}
+.linea::before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:rgba(102,163,224,.3)}
+.pa{position:relative}.pa .k{position:absolute;left:-46px;top:0;width:36px;height:36px;border-radius:50%;background:var(--noche);border:2px solid var(--celeste);color:var(--celeste);font:800 15px Prompt;display:flex;align-items:center;justify-content:center}
+.pa p{margin:0;color:#C9D3DC}.pa .ok{color:#9fd0ff;font-size:14.5px;margin-top:4px}
+.aviso{margin-top:26px;background:rgba(254,244,225,.07);border:1px solid rgba(254,244,225,.35);border-radius:14px;padding:16px 18px;color:var(--crema);font-size:15.5px}
+.cap{margin:26px 0 0}.cap img{width:100%;border-radius:14px;border:1px solid rgba(102,163,224,.3);display:block}.cap figcaption{font-size:13.5px;color:var(--mut);margin-top:6px}
+.prompt{position:relative;background:#07111a;border:1px solid rgba(102,163,224,.35);border-left:3px solid var(--celeste);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.prompt .t{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--celeste);margin-bottom:10px}
+.prompt pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:'DM Sans',sans-serif;font-size:15.5px;line-height:1.6;color:#e9eef2}
+.cor{color:var(--crema);font-weight:700}
+.copiar{font:700 13px 'DM Sans';letter-spacing:0;text-transform:none;background:var(--azul);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+.copiar.ok{background:#1f8a5a}
+.sub{color:var(--mut);margin:-8px 0 20px}
+.costo{width:100%;border-collapse:collapse;font-size:15.5px}.costo td{padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.15)}.costo td:last-child{text-align:right}
+.costo tr:last-child td{border:0;color:#9fd0ff;font-weight:700}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tip b{display:block;font-family:Prompt;font-size:16px;color:#fff}
+.cta{background:var(--crema);color:var(--noche);border-radius:18px;padding:30px;margin:48px 0;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font-family:'Prompt',sans-serif;font-size:21px;font-weight:700;max-width:600px;line-height:1.3}
+.cta span{display:block;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:400;color:#33454f;margin-top:6px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;text-decoration:none;color:var(--texto);background:rgba(255,255,255,.035);border:1px solid var(--linea);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:rgba(102,163,224,.5)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--noche2)}
+.card .c{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:17px;line-height:1.25}.card p{margin:0;font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .ir{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--celeste)}
+.buscar{width:100%;max-width:420px;padding:13px 16px;border-radius:12px;border:1px solid var(--linea);background:rgba(255,255,255,.05);color:var(--texto);font:500 15px 'DM Sans';margin:0 0 26px}
+footer{text-align:center;font-size:13px;color:var(--mut);padding:10px 0 34px}footer img{height:26px;display:block;margin:0 auto 8px;opacity:.85}
+@media (max-width:760px){
+ body{font-size:16px}.hero{grid-template-columns:1fr;gap:24px;padding:28px 0 20px}.hero img.portada{max-width:250px;margin:0 auto;display:block}
+ h1{font-size:30px}h2{font-size:24px}.btn{flex:1;text-align:center}.tarjetas,.dos{grid-template-columns:1fr}
+ .grilla{grid-template-columns:1fr 1fr;gap:12px}.card .c{padding:10px 12px 12px}.card h3{font-size:15px}.card p{display:none}
+ .cta{padding:22px}.cta p{font-size:18px}.prompt pre{font-size:15px}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Story Loop: el loop de la dopamina", "description": "La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.", "image": "https://recursos.matiasbraszka.com/story-loop/portada.jpg", "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}}</script></head><body><header><div class="wrap"><a href="/"><img src="/assets/mb-marca-hueso.png" alt="Matías Braszka"></a><a class="volver" href="/">← Todos los recursos</a></div></header><main class="wrap"><section class="hero"><img class="portada" src="portada.jpg" alt="Story Loop: el loop de la dopamina"><div><div class="tipo">Guía gratis · PDF</div><h1>Story Loop: <em>el loop de la dopamina</em></h1><p class="bajada">La skill para Claude que aplica los 4 pasos a cualquier guion, y la guía para usarla.</p><ul class="puntos"><li>La skill Story Loop lista para instalar en Claude</li><li>Los 4 pasos: en juego, gran pregunta, amague y re-enganche</li><li>Cómo hacer loops en cascada</li><li>Ejemplo antes y después</li></ul><div class="botones"><a class="btn prim" href="story-loop.zip" target="_blank" rel="noopener">Descargar la skill y la guía</a></div></div></section><section class="cta"><p>¿Querés guiones que &lt;em&gt;enganchen&lt;/em&gt; todas las semanas?<span>Escribime por WhatsApp y lo vemos juntos.</span></p><a class="btn prim" href="https://wa.me/5492923514625?text=Hola%20Mat%C3%ADas%2C%20vengo%20del%20recurso%20%C2%ABStory%20Loop%3A%20el%20loop%20de%20la%20dopamina%C2%BB%20y%20me%20interesa%20armar%20mi%20sistema%20de%20guiones%20con%20Story%20Loop." target="_blank" rel="noopener">Escribime por WhatsApp</a></section><section class="blq"><h2>Más recursos <em>gratis</em></h2><div class="grilla"><a class="card" href="/anuncios-ugc/"><img src="/anuncios-ugc/portada.jpg" alt="Anuncios UGC con Claude + MuAPI" loading="lazy"><div class="c"><span class="tipo">Guía rápida en 2 páginas</span><h3>Anuncios UGC con Claude + MuAPI</h3><p>Cómo hacer un anuncio UGC con IA por menos de un dólar, todo desde un chat de Claude: la modelo, tu producto en su mano, el video hablando y las variaciones para test A/B.</p><span class="ir">Ver la guía →</span></div></a><a class="card" href="/instagram-skills/"><img src="/instagram-skills/portada.jpg" alt="Las 13 skills de Claude para Instagram" loading="lazy"><div class="c"><span class="tipo">Guía gratis · PDF</span><h3>Las 13 skills de Claude para Instagram</h3><p>La guía para instalar todas las skills, gratis, y cómo usarlas en tu cuenta en el orden que rinde.</p><span class="ir">Ver la guía →</span></div></a><a class="card" href="/claude-code-sin-limite/"><img src="/claude-code-sin-limite/portada.jpg" alt="Claude Code gratis y sin límite diario" loading="lazy"><div class="c"><span class="tipo">Guía gratis · PDF</span><h3>Claude Code gratis y sin límite diario</h3><p>El repositorio y la configuración exacta: FreeLLMAPI en tu compu, conectado a Claude Code con modelos gratuitos de reserva.</p><span class="ir">Ver la guía →</span></div></a></div></section></main><footer><img src="/assets/mb-marca-hueso.png" alt="Matías Braszka">Recursos gratis de IA para tu negocio · <a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></footer><script>
+document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.closest('.prompt').querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)});
+}));
+const q=document.querySelector('.buscar');
+if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(v)?'':'none')});
+</script></body></html>

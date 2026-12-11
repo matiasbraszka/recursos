@@ -7,12 +7,168 @@
  "puntos": [
   "Los 5 pasos en el orden correcto",
   "Un prompt listo para copiar por cada paso",
-  "El prompt atajo que hace que Claude te guíe en todo"
+  "El prompt completo para que Claude te guíe en todo"
  ],
  "archivo": "E:\\lead-magnets\\propios\\ops-v2\\ops.pdf",
- "boton": "Descargar la guía gratis",
  "portada": "E:\\lead-magnets\\propios\\ops-v2\\portada.jpg",
  "cta_titulo": "¿Querés este sistema armado en tu negocio?",
- "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
- "wa_interes": "armar el sistema de IA de 5 pasos en mi negocio"
+ "cta_bajada": "Escribime y vemos cómo armarlo con tu contexto, tus tareas y tus herramientas.",
+ "wa_interes": "armar el sistema de IA de 5 pasos en mi negocio",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/propios/ops-v2",
+  "slug": "ops",
+  "tema": "empezar con IA",
+  "titulo": "El prompt de los 5 pasos",
+  "resaltar": "5 pasos",
+  "kicker": "Guía rápida · empezar con IA",
+  "titulo_html": "Empezá con IA<br>en <span style=\"color:#66A3E0\">5 pasos</span> <em>en orden</em>",
+  "bajada": "El error más común es arrancar por un asistente que haga todo. Este es el orden que funciona, con el prompt para que Claude te guíe en cada paso.",
+  "puntos": [
+   "Los 5 pasos en el orden correcto",
+   "Un prompt listo para copiar por cada paso",
+   "El prompt completo para que Claude te guíe en todo"
+  ],
+  "p1": {
+   "h2": "Los 5 pasos, en este orden",
+   "pie": "Los pasos",
+   "pasos": [
+    {
+     "t": "Base: Claude te conoce",
+     "p": "Conectalo a lo que ya usás (mail, Drive, calendario) y cargale el contexto de tu negocio: qué vendés, a quién, tu tono.",
+     "ok": "pedile un mail para un cliente y tiene que sonar a vos."
+    },
+    {
+     "t": "Skills: una receta por tarea",
+     "p": "Un día entero para esto: cada tarea que te come tiempo se vuelve una receta que Claude repite igual.",
+     "ok": "la misma tarea sale igual de bien tres veces seguidas."
+    },
+    {
+     "t": "Tu herramienta propia",
+     "p": "Con Claude y Make, una automatización que usa tus skills sola. Puede terminar siendo un software que vendés.",
+     "ok": "funciona sin que vos toques nada."
+    },
+    {
+     "t": "Recién ahí, el asistente",
+     "p": "Un equipo de agentes que usan tus skills, con permisos claros, y que manejás desde el celular.",
+     "ok": "le pedís algo desde el celular y lo resuelve con tus skills."
+    },
+    {
+     "t": "La memoria",
+     "p": "Contexto, skills y decisiones en Notion o GitHub: si cambiás de herramienta, no empezás de cero.",
+     "ok": "abrís otra herramienta de IA, le pasás esa carpeta y entiende tu negocio."
+    }
+   ],
+   "capturas": [
+    {
+     "img": "img/f14.jpg",
+     "capt": "Paso 1: Claude conectado a lo que ya usás."
+    },
+    {
+     "img": "img/f38.jpg",
+     "capt": "Paso 3: tu herramienta, lista para vender."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> el error más común es querer, el primer día, un asistente que haga todo. Sin contexto, sin recetas y sin memoria, responde genérico y lo abandonás a la semana.",
+   "h2b": "Lo que tenés al terminar",
+   "opciones": [
+    {
+     "k": "Pasos 1 y 2",
+     "t": "Claude que te conoce",
+     "p": "Responde con tu tono y hace tus tareas repetitivas siempre igual de bien.",
+     "top": true
+    },
+    {
+     "k": "Paso 3",
+     "t": "Un sistema que corre solo",
+     "p": "Una automatización con tus skills que trabaja sin que la toques."
+    },
+    {
+     "k": "Pasos 4 y 5",
+     "t": "Un equipo que no se pierde",
+     "p": "Agentes con permisos y una memoria que no depende de ninguna app."
+    }
+   ],
+   "chips": [
+    "Claude",
+    "Make",
+    "Notion o GitHub",
+    "sin programar"
+   ]
+  },
+  "p2": {
+   "kicker": "Copiá y pegá · un prompt por paso",
+   "h1": "Si querés ir <em>de a uno</em>",
+   "sub": "Un mini prompt por paso, para mandarlos por separado.",
+   "pie": "Los prompts",
+   "pasos": [
+    {
+     "t": "Base",
+     "prompt": "Haceme 10 preguntas sobre mi negocio y con mis respuestas armá un documento de contexto para cargar en este proyecto (qué vendo, a quién, tono, precios, procesos)."
+    },
+    {
+     "t": "Skills",
+     "prompt": "Esta es una tarea que hago seguido: [tarea]. Escribí una skill con los pasos, lo que nunca tiene que pasar y 2 ejemplos de resultado bueno. Después probala."
+    },
+    {
+     "t": "Herramienta",
+     "prompt": "Diseñame en Make un escenario que use esta skill de punta a punta: [skill]. Decime cada módulo, qué conectar y cómo probarlo."
+    },
+    {
+     "t": "Asistente",
+     "prompt": "Armá un equipo de 3 agentes para mi negocio (uno por área), con qué hace cada uno, qué skills usa y qué tiene que consultarme antes de hacerlo."
+    },
+    {
+     "t": "Memoria",
+     "prompt": "Proponeme una estructura de carpetas en Notion (o GitHub) para guardar contexto, skills y decisiones de mi negocio, y armá la primera versión con lo que ya hicimos."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude Pro",
+     "US$ 20/mes"
+    ],
+    [
+     "Make (plan gratis)",
+     "US$ 0"
+    ],
+    [
+     "Notion (plan gratis)",
+     "US$ 0"
+    ],
+    [
+     "Total",
+     "US$ 20/mes"
+    ]
+   ],
+   "tips": [
+    [
+     "Un paso por día.",
+     "En una semana tenés el sistema armado sin perder tiempo de trabajo."
+    ],
+    [
+     "Probá cada skill 3 veces.",
+     "Si sale igual de bien las tres, está lista; si no, corregí la receta."
+    ],
+    [
+     "Empezá por lo que más se repite.",
+     "Las tareas de todos los días son las que más tiempo te devuelven."
+    ]
+   ],
+   "prompt_completo": {
+    "t": "Copialo y pegalo en <em>Claude</em>",
+    "sub": "Abrí un proyecto nuevo, pegalo entero y contestale. Te lleva paso por paso y no avanza hasta que el anterior esté listo.",
+    "texto": "Quiero empezar a usar IA en mi negocio en el orden correcto. Sos mi guía.\nMi negocio: [qué hacés, a quién le vendés, cuántas personas son].\nHerramientas que ya uso: [mail, calendario, Drive, CRM, WhatsApp, etc.].\n\nVamos a hacer 5 pasos, en este orden. No pases al siguiente hasta que yo te confirme que el anterior está listo. En cada paso: explicame qué vamos a lograr, haceme las preguntas que necesites, dame las instrucciones exactas (qué clic, qué pantalla) y al final hacé un chequeo de que quedó bien.\n\nPASO 1 · Base: configurar Claude y conectarlo a lo que ya uso (conectores), y armar un documento de contexto de mi negocio (qué vendo, a quién, tono, precios, procesos) para cargar en el proyecto.\n\nPASO 2 · Skills: listá conmigo las 10 tareas que más tiempo me comen. Elegimos las 3 más repetitivas y para cada una escribimos una skill (receta paso a paso, con ejemplos buenos y malos) y la probamos.\n\nPASO 3 · Herramienta propia: con Claude y Make armamos una automatización que use una de esas skills de punta a punta (ej.: llega un formulario → Claude lo procesa → me avisa por WhatsApp). Decime también si eso podría venderse como servicio.\n\nPASO 4 · Asistente: un equipo de agentes (uno por área) que usan mis skills y que pueda manejar desde el celular. Definí qué hace cada uno, qué puede hacer solo y qué tiene que pedirme permiso.\n\nPASO 5 · Memoria: una estructura de proyectos y carpetas en Notion o GitHub con todo el contexto, las skills y las decisiones, para que si cambio de herramienta no empiece de cero.\n\nEmpezá por el paso 1 con tus preguntas."
+   }
+  },
+  "cta": {
+   "titulo": "¿Querés este sistema armado en tu negocio?",
+   "bajada": "Escribime y vemos cómo armarlo con tu contexto, tus tareas y tus herramientas.",
+   "wa_interes": "armar el sistema de IA de 5 pasos en mi negocio"
+  },
+  "portada": {
+   "titulo_html": "El prompt de los<br><em>5 pasos</em>",
+   "bajada": "El orden correcto para empezar con IA, con un prompt por paso."
+  }
+ }
 }
