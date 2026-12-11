@@ -3,17 +3,16 @@
  "tipo": "Guía gratis · PDF",
  "titulo": "El prompt de los 5 pasos",
  "resaltar": "5 pasos",
- "bajada": "Copialo en Claude y te guía él mismo para empezar en IA en el orden correcto.",
+ "bajada": "El error más común es arrancar por un asistente que haga todo. Este es el orden que funciona, con el prompt para que Claude te guíe en cada paso.",
  "puntos": [
-  "El prompt completo, listo para copiar y pegar",
-  "Por qué no arrancar por el asistente",
-  "Qué tenés que tener al final de cada paso",
-  "Un mini prompt por paso, por si querés ir de a uno"
+  "Los 5 pasos en el orden correcto",
+  "Un prompt listo para copiar por cada paso",
+  "El prompt atajo que hace que Claude te guíe en todo"
  ],
- "archivo": "E:\\lead-magnets\\propios\\ops\\ops.pdf",
+ "archivo": "E:\\lead-magnets\\propios\\ops-v2\\ops.pdf",
  "boton": "Descargar la guía gratis",
- "portada": "E:\\lead-magnets\\propios\\ops\\portada.jpg",
- "cta_titulo": "¿Querés este sistema <em>armado</em> en tu negocio?",
+ "portada": "E:\\lead-magnets\\propios\\ops-v2\\portada.jpg",
+ "cta_titulo": "¿Querés este sistema armado en tu negocio?",
  "cta_bajada": "Escribime por WhatsApp y lo vemos juntos.",
  "wa_interes": "armar el sistema de IA de 5 pasos en mi negocio"
 }
