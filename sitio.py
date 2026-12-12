@@ -16,7 +16,7 @@ FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel
            '&family=Instrument+Serif:ital@1&display=swap">')
 CSS = """
 :root{--fondo:#FFFFFF;--texto:#0A1118;--mut:#4A5866;--suave:#6B7785;--linea:#E4E8EE;--caja:#F6F8FB;--azul:#2D68C4;--azul2:#1F4F9E;--celeste:#66A3E0;--noche:#0F212E;--crema:#FEF4E1}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}code{overflow-wrap:anywhere}html{scroll-behavior:smooth}
 body{margin:0;font-family:'DM Sans',sans-serif;color:var(--texto);background:var(--fondo);min-height:100vh;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:var(--azul)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}.angosto{max-width:740px;margin:0 auto}

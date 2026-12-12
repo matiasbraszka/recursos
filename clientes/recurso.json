@@ -1,0 +1,143 @@
+{
+ "slug": "clientes",
+ "tipo": "Guía gratis",
+ "titulo": "Que Grok te arme la lista de posibles clientes",
+ "resaltar": "lista",
+ "bajada": "El paso a paso, el prompt y los criterios para que Grok Bot revise los perfiles públicos que rodean a tu competencia y te deje una planilla filtrada, con los límites reales y cómo cuidar tu cuenta de Instagram.",
+ "puntos": [
+  "El prompt completo para pegar en Grok Bot, con lo que cambiás entre [corchetes]",
+  "Cómo armar los criterios y cómo limpiar la lista antes de escribirle a nadie",
+  "Tres primeros mensajes que no suenan a spam, y lo que sí y lo que no puede hacer"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/clientes/portada.jpg",
+ "wa_interes": "un sistema que me traiga clientes",
+ "cta_titulo": "¿Querés un sistema que te traiga clientes de verdad?",
+ "cta_bajada": "Una lista es el comienzo. Si querés que armemos juntos el sistema completo para que te lleguen clientes, escribime por WhatsApp.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/clientes",
+  "slug": "clientes",
+  "tema": "Clientes con Grok",
+  "titulo": "Que Grok te arme la lista de posibles clientes",
+  "resaltar": "lista",
+  "bajada": "El paso a paso, el prompt y los criterios para que Grok Bot revise los perfiles públicos que rodean a tu competencia y te deje una planilla filtrada, con los límites reales y cómo cuidar tu cuenta de Instagram.",
+  "puntos": [
+   "El prompt completo para pegar en Grok Bot, con lo que cambiás entre [corchetes]",
+   "Cómo armar los criterios y cómo limpiar la lista antes de escribirle a nadie",
+   "Tres primeros mensajes que no suenan a spam, y lo que sí y lo que no puede hacer"
+  ],
+  "p1": {
+   "h2": "El paso a paso, <em>de la cuenta a la lista</em>",
+   "pasos": [
+    {
+     "t": "Elegí a quién le vas a mirar la audiencia",
+     "p": "Armá una lista de 5 a 10 cuentas de Instagram de competidores directos: gente que vende algo parecido a lo tuyo, a un cliente parecido al tuyo. Cuentas con comunidad activa, no con millones de seguidores comprados. Anotá el link de cada una (instagram.com/usuario).",
+     "ok": "tenés entre 5 y 10 links y entrás a cada uno y ves publicaciones con comentarios reales."
+    },
+    {
+     "t": "Definí los criterios de «cliente posible»",
+     "p": "Antes de pedirle nada a la IA, escribí qué hace que una persona valga la pena: qué dice la biografía, qué rubro, cuántos seguidores como mínimo, en qué país. Usá la sección «Cómo armar los criterios» de más abajo. Menos criterios pero claros rinden más que veinte difusos.",
+     "ok": "podés explicar los criterios en 4 o 5 líneas y una persona que no te conoce los aplicaría igual que vos."
+    },
+    {
+     "t": "Tené lista la herramienta: Grok Bot",
+     "p": "Grok Bot es el agente de Grok que trabaja en una computadora en la nube, con navegador, archivos y terminal, y que puede seguir trabajando aunque cierres tu compu. Viene en el plan <b>Premium de la suscripción de X/Grok (30 US$ por mes)</b> o en los planes superiores. Está en beta y los límites de uso cambian, así que revisá el plan antes de pagar: <a href=\"https://grok.com/plans\">grok.com/plans</a> · <a href=\"https://docs.grok.com/grok-bot/overview\">cómo funciona Grok Bot</a>.",
+     "ok": "entrás a Grok Bot con tu cuenta y ves la caja para escribirle."
+    },
+    {
+     "t": "Conectá tu Google Drive (para que escriba la planilla)",
+     "p": "Grok Bot tiene conectores nativos, entre ellos Google Drive. Crear la planilla con el conector depende de que le des permiso de escritura (por defecto es solo lectura). Creá antes una hoja en blanco llamada «Leads [tu rubro]» y compartila con la cuenta conectada. Si no te deja escribir, pedile que te devuelva la tabla en el chat o en un archivo CSV y pegala vos.",
+     "ok": "Grok Bot ve la hoja «Leads [tu rubro]» o te entregó la tabla en el chat."
+    },
+    {
+     "t": "Instagram: entrá vos, no le pases tu contraseña",
+     "p": "Sin iniciar sesión, Instagram casi no muestra seguidores, quiénes dieron me gusta ni los comentarios completos. Por eso el agente va a necesitar una sesión abierta. Cuando pida contraseña, código de verificación o captcha, el agente se frena y te da el control: ingresá vos y no se la escribas en el chat. <b>Usá una cuenta secundaria de trabajo, no la principal de tu negocio.</b>",
+     "ok": "la sesión de Instagram quedó abierta en el navegador del agente, con una cuenta que podés arriesgar."
+    },
+    {
+     "t": "Pegá el prompt y dejalo trabajar, en tandas chicas",
+     "p": "Pegá el prompt grande (más abajo) con tus links y criterios. Empezá con 2 competidores y 50 perfiles para probar. Si la planilla sale bien, ampliás. El agente puede tardar horas en una tanda grande: por eso se le pide ritmo lento y pausas.",
+     "ok": "la primera planilla tiene 20 o más filas y revisaste 10 de ellas a mano."
+    },
+    {
+     "t": "Limpiá la lista antes de usarla",
+     "p": "La IA se equivoca: confunde perfiles de negocio con personas, cuenta mal seguidores o marca como real una cuenta falsa. Usá el prompt de revisión (más abajo) y después mirá vos las primeras 30 filas. Borrá competidores, colegas y cuentas sin relación.",
+     "ok": "cada fila que queda es una persona real que encaja con tu cliente ideal."
+    },
+    {
+     "t": "Escribí de a poco, uno por uno",
+     "p": "Mandá pocos mensajes por día, a mano, desde la cuenta de trabajo, con una frase que hable de la persona y no un texto copiado. Usá los mensajes de la sección «Primer mensaje» y anotá en la planilla quién respondió.",
+     "ok": "tenés una columna «Estado» (contactado, respondió, agendado) y menos de 20 mensajes enviados por día."
+    },
+    {
+     "t": "Límites honestos",
+     "p": "• Instagram no muestra seguidores, me gusta ni listas completas sin iniciar sesión, y aun con sesión la lista de quiénes dieron me gusta suele estar recortada. El agente va a ver solo una parte de la audiencia.<br>• «Perfil real» y «biografía optimizada» son juicios: la IA los puede aplicar mal. Revisá vos una muestra.<br>• Dos horas sin parar y miles de perfiles no están garantizados. Depende de tu plan, de los límites de uso (beta) y de que Instagram no frene al agente con avisos o captchas.<br>• Los términos de Instagram prohíben la recolección automatizada de datos. Pueden limitar o suspender la cuenta que se use. No hay garantía de que no pase.<br>• Estás armando una base con datos personales de terceros: usala solo para contactos puntuales y respetuosos, no la compartas, no la vendas, y borrá a quien te lo pida. Revisá la ley de datos personales de tu país.<br>• Grok Bot guarda las sesiones iniciadas en una computadora en la nube compartida: usá cuentas separadas y no le dejes accesos a cosas importantes."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> los términos de Instagram prohíben la recolección automatizada de datos y pueden restringir tu cuenta. No es un método sin riesgo: hacelo con una cuenta secundaria, ritmo bajo, solo datos públicos, y nunca con mensajes masivos automáticos. Revisá también las normas de datos personales de tu país antes de guardar y usar esa lista.",
+   "capturas": []
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt para Grok Bot",
+    "sub": "Pegalo en Grok Bot. Cambiá todo lo que está entre [corchetes]. Empezá con pocos competidores para probar.",
+    "texto": "Quiero que armes una lista de posibles clientes para mi negocio, a partir de la audiencia pública de mis competidores en Instagram. Trabajá con calma y avisame si algo no se puede.\n\nMI NEGOCIO\n- Qué vendo: [descripción en una frase]\n- Mi cliente ideal: [quién es, en qué rubro está, en qué país]\n\nCOMPETIDORES (cuentas de Instagram a revisar):\n[link 1]\n[link 2]\n[link 3]\n(hasta [10] cuentas)\n\nQUÉ TENÉS QUE BUSCAR en cada competidor, en este orden:\n1. Personas que comentan en las publicaciones y reels recientes (los últimos [20] posteos), sobre todo los que responden a llamados a la acción, como comentar una palabra para recibir algo.\n2. Personas que dan me gusta en esas publicaciones, solo si Instagram te deja ver la lista.\n3. Seguidores de la cuenta, solo si Instagram te deja ver la lista.\nSi algo no es visible, no lo inventes y no intentes saltear los bloqueos: anotalo y seguí con lo que sí podés ver.\n\nPARA CADA PERSONA, entrá a su perfil público y revisá estos CRITERIOS:\n- Es un perfil real de una persona o de un emprendedor (no una tienda, no un bot, no un competidor, no una cuenta de sorteos o de ofertas).\n- La biografía está completa y dice algo claro de a qué se dedica.\n- Tiene foto de perfil propia (no vacía, no una imagen genérica).\n- Tiene como mínimo [2000] seguidores.\n- Tiene publicaciones recientes (último posteo hace menos de [90] días).\n- Encaja con mi cliente ideal: [rubro / palabras clave de la biografía / país].\n- Se excluye si en la biografía aparece: [palabras que descartan, por ejemplo: «revendedor», «sorteos», «ofertas», «agencia»].\n\nSOLO CARGÁ A LA PLANILLA a quien cumpla TODOS los criterios.\n\nPLANILLA: usá la hoja de Google Sheets «[Leads mi rubro]» (o, si no podés escribir en ella, dame la tabla en el chat). Columnas:\nNombre | Usuario | Link de Instagram | Seguidores | De qué competidor salió | Cómo apareció (comentó / siguió / dio me gusta) | Qué dice su biografía (resumen corto) | Por qué encaja (una frase) | Estado (vacío)\nOrdená por Seguidores, de mayor a menor. No repitas personas.\n\nREGLAS DE TRABAJO (importante, cuidá la cuenta):\n- Trabajá lento: abrí un perfil a la vez, con pausas de varios segundos entre uno y otro, y no pases de [60] perfiles por hora.\n- Usá solo información pública del perfil. No mandes mensajes, no sigas a nadie, no des me gusta, no comentes, no guardes nada fuera de la planilla.\n- Si Instagram pide verificación, captcha o muestra un aviso de actividad inusual, frená enseguida y avisame. No intentes saltearlo.\n- No guardes correos, teléfonos ni datos privados, aunque aparezcan.\n- Hacé primero una prueba con [2] competidores y [50] perfiles, mostrame cómo quedó la planilla y esperá mi OK antes de seguir con el resto.\n- Al terminar, decime cuántos perfiles revisaste, cuántos cumplieron los criterios, cuántos no pudiste ver y por qué."
+   },
+   "h1": "Los otros prompts",
+   "sub": "Para limpiar la lista y para escribir los primeros mensajes.",
+   "pasos": [
+    {
+     "t": "Prompt para revisar y limpiar la lista",
+     "prompt": "Revisá la planilla «[Leads mi rubro]» fila por fila y limpiala. Hacé esto:\n1. Eliminá duplicados (mismo usuario o mismo link).\n2. Marcá en una columna nueva «Revisión» las filas dudosas con un motivo corto: parece una tienda o una marca, parece un competidor o un colega, biografía vacía o confusa, perfil casi sin publicaciones, seguidores que no coinciden con lo que ves en el perfil, probable cuenta falsa o de compra de seguidores.\n3. Eliminá las filas que no encajan con mi cliente ideal: [descripción de mi cliente ideal].\n4. Verificá de nuevo, abriendo el perfil, 15 filas al azar y decime cuántas estaban bien.\n5. Dejame la hoja ordenada por seguidores, con la columna «Estado» vacía.\n6. Al final, dame un resumen: filas al inicio, filas eliminadas por cada motivo, filas que quedaron y el porcentaje de acierto en la verificación.\nNo agregues datos nuevos ni personas nuevas. No envíes mensajes ni interactúes con ninguna cuenta."
+    },
+    {
+     "t": "Prompt para armar la lista de criterios (antes de empezar)",
+     "prompt": "Quiero definir criterios claros para decidir quién es un posible cliente mío. Mi negocio: [qué vendo]. Mi cliente ideal: [quién es]. Lo que NO quiero: [tipos de personas que no me sirven]. Hacé estas 3 cosas: 1) Preguntame de a una las 6 cosas que necesites saber para afinar. 2) Con mis respuestas, escribí una lista de entre 5 y 8 criterios que se puedan comprobar mirando solo un perfil público de Instagram (biografía, foto, seguidores, publicaciones recientes), cada uno en una línea, sin ambigüedad. 3) Marcá cuáles son obligatorios y cuáles suman puntos."
+    },
+    {
+     "t": "Primer mensaje de contacto: tres variantes",
+     "prompt": "Escribí 3 variantes de un primer mensaje directo de Instagram para una persona que encaja con mi cliente ideal. Datos míos: soy [nombre], me dedico a [qué hago]. Datos de la persona: [usuario], [qué dice su biografía], [algo concreto de su último posteo]. Reglas: máximo 3 líneas cada uno; que mencione algo específico de la persona; que NO venda nada ni mande links en el primer mensaje; que termine con una pregunta fácil de responder; que suene a una persona escribiendo, sin frases de plantilla, sin emojis de más, sin «te escribo porque»; en español rioplatense. Variante A: desde un comentario sobre su contenido. Variante B: desde una pregunta sobre su negocio. Variante C: desde algo en común (mismo rubro, mismo tipo de clientes). Ejemplos de tono: A) «Vi tu último reel sobre [tema] y me quedé con [detalle]. ¿Eso lo estás probando con clientes ya o recién arrancás?» B) «Hola [nombre], ¿cómo estás consiguiendo hoy a tus clientes nuevos? Pregunto porque trabajo con gente de [rubro] y quiero entender qué les funciona.» C) «Hola [nombre], también ayudo a [tipo de cliente] y vi que vos estás en lo mismo. Me gustó cómo explicás [tema]. ¿Te cuento algo que nos está funcionando?»"
+    }
+   ],
+   "costo_titulo": "Cuánto cuesta de verdad",
+   "costo": [
+    [
+     "Grok Bot (plan Premium)",
+     "30 US$ por mes (sin impuestos). Los planes Super (100) y Ultra (200) dan más uso. Beta: el uso incluido puede cambiar."
+    ],
+    [
+     "Google Sheets",
+     "Gratis con una cuenta de Google"
+    ],
+    [
+     "Instagram",
+     "Gratis, pero con riesgo de límites o bloqueo si se abusa del ritmo"
+    ],
+    [
+     "Tu tiempo de revisión",
+     "Calculá 1 hora para revisar y limpiar cada tanda de 100 filas, y el tiempo de escribir los mensajes"
+    ]
+   ],
+   "tips": [
+    [
+     "Pocos y buenos.",
+     "Una lista de 150 personas bien filtradas rinde más que 1.000 sin revisar."
+    ],
+    [
+     "Cuenta secundaria, ritmo bajo.",
+     "Si la actividad se ve anormal, Instagram puede limitar la cuenta. No la pongas en riesgo con tu cuenta principal."
+    ],
+    [
+     "Primero conversá.",
+     "La lista es solo el punto de partida. El primer mensaje tiene que abrir una conversación, no vender."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés un sistema que te traiga clientes de verdad?",
+   "bajada": "Una lista es el comienzo. Si querés que armemos juntos el sistema completo para que te lleguen clientes, escribime por WhatsApp.",
+   "wa_interes": "un sistema que me traiga clientes"
+  }
+ }
+}

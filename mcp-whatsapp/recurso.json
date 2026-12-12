@@ -1,0 +1,183 @@
+{
+ "slug": "mcp-whatsapp",
+ "tipo": "Guía gratis",
+ "titulo": "Un agente de WhatsApp con Claude y el MCP de Meta",
+ "resaltar": "WhatsApp",
+ "bajada": "Cómo usar el MCP oficial de Meta para configurar tu WhatsApp Business con Claude, y qué más hace falta para que un agente con IA atienda a tus clientes las 24 horas. Con el prompt completo, la prueba y los costos reales.",
+ "puntos": [
+  "El conector oficial de Meta, paso a paso (URL y comandos textuales de la documentación)",
+  "El prompt grande «creame el agente de WhatsApp»: catálogo, descuento, horarios, seguimiento y alertas",
+  "La verdad sobre lo que el MCP hace, lo que no, y cuánto cuesta"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/mcp-whatsapp/portada.jpg",
+ "wa_interes": "un agente de WhatsApp con IA para mi negocio",
+ "cta_titulo": "¿Querés un agente de WhatsApp para tu negocio?",
+ "cta_bajada": "Lo armamos juntos: configuración, reglas, prueba y puesta en marcha. Escribime por WhatsApp y lo vemos.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/mcp-whatsapp",
+  "slug": "mcp-whatsapp",
+  "tema": "Agente de WhatsApp",
+  "titulo": "Un agente de WhatsApp con Claude y el MCP de Meta",
+  "resaltar": "WhatsApp",
+  "bajada": "Cómo usar el MCP oficial de Meta para configurar tu WhatsApp Business con Claude, y qué más hace falta para que un agente con IA atienda a tus clientes las 24 horas. Con el prompt completo, la prueba y los costos reales.",
+  "puntos": [
+   "El conector oficial de Meta, paso a paso (URL y comandos textuales de la documentación)",
+   "El prompt grande «creame el agente de WhatsApp»: catálogo, descuento, horarios, seguimiento y alertas",
+   "La verdad sobre lo que el MCP hace, lo que no, y cuánto cuesta"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Configurar",
+     "t": "Número, plantillas y webhook con una conversación",
+     "p": "Claude usa las herramientas del MCP de Meta para registrar el número, crear plantillas y suscribir el webhook."
+    },
+    {
+     "k": "Atender",
+     "t": "Un agente que responde a cualquier hora",
+     "p": "Un servidor chico recibe cada mensaje, le pregunta a Claude por la API y contesta por WhatsApp."
+    },
+    {
+     "k": "Cuidar",
+     "t": "Reglas claras antes de hablar con clientes",
+     "p": "Descuento máximo, cuándo pasa a una persona, ventana de 24 horas y alertas al equipo."
+    }
+   ],
+   "h2": "Del conector al agente, <em>paso a paso</em>",
+   "pasos": [
+    {
+     "t": "Primero lo que hace (y lo que no hace) el MCP",
+     "p": "El MCP se llama <b>WhatsApp Business Tools</b>, lo anunció Meta el 15 de septiembre de 2026 y está en <b>beta</b>. Es para configurar y probar: descubrir tus cuentas y números, registrar y verificar un número, crear y editar plantillas, configurar webhooks, mandar mensajes de prueba y ver el estado de pagos y verificación del negocio. Meta aclara que esta versión está pensada para desarrollo y pruebas, <b>no para envío en producción a escala</b>. Agregar el conector no hace que Claude conteste solo: para eso hace falta un servidor que corra siempre (paso 6). <a href=\"https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/\">Anuncio de Meta</a> · <a href=\"https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp\">Documentación</a>"
+    },
+    {
+     "t": "Requisitos",
+     "p": "<b>1.</b> Una cuenta de Meta Business con rol MANAGE sobre tu negocio.<br><b>2.</b> Ser administrador de una app de Meta con WhatsApp (el caso de «Mensajería de WhatsApp Business»). Ser admin del negocio solo no alcanza.<br><b>3.</b> Haber aceptado los Términos de la Cloud API de WhatsApp Business.<br><b>4.</b> Un número de teléfono que puedas verificar con un código por SMS o llamada, y que <b>no esté siendo usado en la app de WhatsApp</b> (el que querés usar con la API tiene que quedar libre; usá un número nuevo o dedicado).<br><b>5.</b> Un método de pago cargado en Meta y, para mandar a más personas, la verificación del negocio.<br><b>6.</b> Una versión actual de Claude Code, Claude Desktop, ChatGPT o Codex.",
+     "ok": "al conectar el servidor y correr whatsapp_biz_businesses, Claude te muestra tu negocio. Si falta algún requisito, la herramienta te dice cuál es y dónde arreglarlo."
+    },
+    {
+     "t": "Instalar el conector en Claude Code",
+     "p": "Pegá en la terminal el comando de la documentación de Meta (agregá <code>--scope user</code> si lo querés en todos tus proyectos):<br><code>claude mcp add --transport http whatsapp-business-tools https://mcp.facebook.com/whatsapp_business_tools</code><br>Después iniciá sesión: en una sesión de Claude Code corré <code>/mcp</code>, elegí el servidor y entrá con tu cuenta de Meta; o corré <code>claude mcp login whatsapp-business-tools</code>. Verificá con <code>claude mcp list</code>. No necesitás crear una app ni cargar client ID.",
+     "ok": "claude mcp list muestra whatsapp-business-tools como Connected."
+    },
+    {
+     "t": "Instalar el conector en Claude Desktop (o claude.ai)",
+     "p": "Abrí <b>Settings</b>, después <b>Connectors</b>, tocá <b>Add custom connector</b> y poné el nombre <b>WhatsApp Business Tools</b> y la URL <code>https://mcp.facebook.com/whatsapp_business_tools</code>. Entrá con tu cuenta de Meta cuando te lo pida. Meta lo ofrece como servidor remoto (Streamable HTTP) y, al momento de escribir esta guía, no aparece en el directorio de conectores de Claude: se agrega como conector personalizado. Los conectores personalizados están disponibles en los planes Free (limitado a uno), Pro, Max, Team y Enterprise; en Team y Enterprise lo agrega el propietario de la organización. <a href=\"https://developers.facebook.com/documentation/mcp/connect-an-mcp-client\">Conectar un cliente MCP a Meta</a> · <a href=\"https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp\">Conectores personalizados en Claude</a>",
+     "ok": "al pedirle a Claude «listá las herramientas del servidor WhatsApp Business Tools», te nombra herramientas que empiezan con whatsapp_biz_."
+    },
+    {
+     "t": "Opcional: las skills de Meta para Claude Code",
+     "p": "Meta publica un plugin con instrucciones para trabajar con este servidor. Comandos textuales de la documentación:<br><code>claude plugin marketplace add facebook/agentic-tools</code><br><code>claude plugin install devtools@facebook</code><br>Solo las skills, sin los servidores: <code>npx skills add facebook/agentic-tools --skill whatsapp-business-integration</code>. Con el plugin, conectás cada servidor desde <code>/mcp</code> cuando una skill lo pida."
+    },
+    {
+     "t": "Las herramientas que trae (20, todas con prefijo whatsapp_biz_)",
+     "p": "<b>Descubrir:</b> businesses, accounts, phone_numbers. <b>Número:</b> add_phone_number, send_verification_code, verify_phone_number, register_phone_number. <b>Plantillas:</b> list_templates, get_template, create_template, update_template, delete_template. <b>Mensajes:</b> send_message (texto libre solo dentro de las 24 horas, o plantillas aprobadas; te pide confirmar el destinatario). <b>Webhooks:</b> configure_webhooks, subscribe_webhook. <b>Cuenta:</b> configure_payments, verify_business, system_user_token (te da el link donde generás el token; no lo genera la herramienta). <b>Socios:</b> partner_clients, partner_onboarding_status (solo lectura)."
+    },
+    {
+     "t": "Qué hace falta para que responda las 24 horas",
+     "p": "El MCP trabaja cuando vos le hablás a Claude. A las 2 de la mañana nadie le habla a Claude, así que hace falta una pieza que corra todo el tiempo: <b>un servidor con una dirección pública con HTTPS</b> que reciba el webhook de WhatsApp cada vez que entra un mensaje, le mande la conversación a Claude por la API de Anthropic (con tu clave) y devuelva la respuesta por la API de WhatsApp. Podés alquilar un servidor chico, o pedirle a Claude Code que lo arme: el prompt del siguiente bloque ya lo incluye. Es el mismo patrón de los asistentes de atención con IA; lo que cambia es que se conecta a tu catálogo y tus reglas.",
+     "ok": "si le escribís a tu número de prueba y recibís una respuesta del agente en el celular, sin que tengas abierto Claude, el servidor está funcionando."
+    },
+    {
+     "t": "Probar con un número propio antes de usarlo con clientes",
+     "p": "Hacé las 8 pruebas de la etapa 4 del prompt con tu número personal: precio, descuento mayor al tope, reclamo, reunión, silencio, fuera de horario, «no me escribas más» y una pregunta de otro tema. Revisá cada respuesta y los registros. Recién cuando todo salga como querés, habilitalo para clientes. Cualquier cambio de reglas lo probás de nuevo.",
+     "ok": "las 8 pruebas salieron bien y ninguna respuesta inventó un precio, un plazo o una promesa."
+    },
+    {
+     "t": "Reglas de WhatsApp que tenés que respetar",
+     "p": "<b>Ventana de 24 horas:</b> se abre cuando el cliente te escribe y se renueva con cada mensaje suyo; adentro podés mandar texto libre. Cuando se cierra, solo podés mandar plantillas aprobadas. <b>Opt-in:</b> solo podés escribirle a quienes aceptaron recibir mensajes tuyos. <b>Seguimiento y avisos:</b> el seguimiento dentro de la ventana va con texto libre; fuera de la ventana, con plantilla (utility para recordatorios, marketing para novedades), y con permiso. <b>Asistentes de IA:</b> desde el 15 de enero de 2026 WhatsApp prohíbe distribuir asistentes de IA de propósito general por la API; un asistente de atención de tu propio negocio (consultas, turnos, pedidos) sigue permitido, siempre que sea para atender a tus clientes y no un chatbot abierto sobre cualquier tema. Revisá las condiciones vigentes. <a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages\">Ventana y plantillas</a> · <a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers\">Política de proveedores de IA</a>"
+    }
+   ],
+   "aviso": "<b>Ojo:</b> el MCP está en beta y es una herramienta de configuración y pruebas, no el agente que atiende. El agente que responde de madrugada es el servidor del paso 6. Y el cobro dentro de WhatsApp no está disponible para vos desde Argentina: en la documentación de Meta la API de pagos figura para India, y fuentes de terceros la ubican en Brasil y Singapur. Con tu agente mandás un link de pago (por ejemplo de Mercado Pago) o los datos de transferencia.",
+   "capturas": []
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt «creame el agente de WhatsApp»",
+    "sub": "Pegalo en Claude Code, con el conector de Meta ya conectado y acceso a tu servidor. Cambiá lo que está entre [corchetes]. Va en 4 etapas y Claude espera tu OK entre cada una.",
+    "texto": "Quiero que armes un agente de WhatsApp con IA para mi negocio, de punta a punta, usando el servidor MCP «WhatsApp Business Tools» de Meta (ya está conectado) y, para lo que el MCP no hace, código en mi servidor. Trabajá de a una etapa y esperá mi OK entre etapas.\n\nMI NEGOCIO\n- Nombre y qué vendemos: [nombre del negocio y descripción en 2 líneas]\n- Catálogo (producto o servicio, qué incluye, precio de lista en [moneda]):\n[pegá acá tu catálogo: una línea por producto]\n- Descuento máximo que podés ofrecer: [10]% sobre el precio de lista, y solo si el cliente pide rebaja o compara con otro precio, o si cierra hoy. Nunca por debajo de ese tope. Si piden más, pasás a una persona.\n- Horario de atención humana: [lunes a viernes de 9 a 18, hora de Argentina]. Fuera de ese horario respondés vos, y las cosas que necesitan a una persona quedan anotadas para el próximo horario hábil.\n- Reuniones: [duración] minutos, [días y franjas disponibles]. Mi calendario es [Google Calendar de tal cuenta].\n- Medios de cobro: [link de pago de Mercado Pago / transferencia al alias X]. Mandás el link o los datos por mensaje; NO cobrás dentro de WhatsApp.\n- Persona del equipo que recibe las alertas: [nombre y número de WhatsApp, con código de país], y el canal de alerta: [su WhatsApp / mail / Slack].\n\nETAPA 1. CONFIGURACIÓN CON EL MCP (usá las herramientas whatsapp_biz_)\n1. Corré whatsapp_biz_businesses y confirmame cuál es mi negocio. Después whatsapp_biz_accounts y whatsapp_biz_phone_numbers.\n2. Revisá los requisitos (rol MANAGE sobre el negocio, admin de la app con WhatsApp, términos de la Cloud API aceptados, método de pago cargado). Si falta algo, decime qué es y dónde se arregla, y frená.\n3. Si el número todavía no está registrado: whatsapp_biz_add_phone_number, whatsapp_biz_send_verification_code, y cuando yo te pase el código, whatsapp_biz_verify_phone_number y whatsapp_biz_register_phone_number. Si ya está, no lo toques.\n4. Creá las plantillas con whatsapp_biz_create_template (en español rioplatense, con variables {{1}}, {{2}}) y decime en qué estado de aprobación quedan:\n   a) bienvenida_consulta (categoría utility): «Hola {{1}}, soy el asistente de [negocio]. Recibimos tu consulta sobre {{2}}. ¿Querés que te cuente opciones y precios?»\n   b) seguimiento_sin_respuesta (utility): «Hola {{1}}, ayer hablamos sobre {{2}}. ¿Pudiste verlo? Si querés, te ayudo a avanzar o agendamos una charla corta.»\n   c) recordatorio_reunion (utility): «Hola {{1}}, te recuerdo nuestra reunión de {{2}} el {{3}} a las {{4}}. Si no podés, respondé a este mensaje y la movemos.»\n   d) novedad_servicio (marketing): «Hola {{1}}, sumamos un servicio nuevo: {{2}}. Si te interesa, respondé a este mensaje y te cuento.»\n   La plantilla d solo se usa con quienes dieron permiso (opt-in) para recibir novedades.\n5. Configurá el webhook: preguntame la URL pública de mi servidor, y con whatsapp_biz_configure_webhooks y whatsapp_biz_subscribe_webhook suscribí el campo de mensajes. Para el token de acceso usá whatsapp_biz_system_user_token: te devuelve el link donde lo genero yo; no me pidas que te pegue el token en el chat, guardalo solo como variable de entorno en el servidor.\n6. Mandá UN mensaje de prueba con whatsapp_biz_send_message, solo a este número de prueba: [mi número personal con código de país]. Preguntame antes de enviar.\n\nETAPA 2. EL SERVIDOR QUE RESPONDE LAS 24 HORAS\nEl MCP sirve para configurar y probar, no para atender. Para que el agente conteste solo a las 2 de la mañana, construí en mi servidor [Node o Python, el que prefieras] un servicio que corra siempre y haga esto:\n1. Reciba el webhook de WhatsApp (POST), verifique la firma y el token de verificación (GET), y responda 200 enseguida.\n2. Ignore mensajes que no sean del cliente y evite procesar dos veces el mismo mensaje (guardá el ID de cada mensaje).\n3. Guarde el historial de cada conversación por número (SQLite o Postgres) y se lo pase al modelo de Claude por la API de Anthropic, con las instrucciones de la ETAPA 3 como mensaje de sistema.\n4. Envíe la respuesta por la Cloud API de WhatsApp.\n5. Si el modelo decide pasar a una persona, avise al equipo (alerta de la ETAPA 3) y deje de responder esa conversación hasta que alguien la retome.\n6. Tenga una tarea programada que cada 15 minutos busque conversaciones sin respuesta del cliente y aplique las reglas de seguimiento de la ETAPA 3.\n7. Registre en un archivo o tabla cada mensaje recibido y enviado, y cada error.\n8. Quede configurado para arrancar solo si el servidor se reinicia, con las claves en variables de entorno y nunca escritas en el código.\nAntes de escribir código, decime qué servidor y qué dominio con HTTPS necesito (el webhook de WhatsApp exige HTTPS) y confirmame el plan.\n\nETAPA 3. INSTRUCCIONES DEL AGENTE (van como mensaje de sistema)\nQuién sos: el asistente de [negocio]. Hablás en español rioplatense, con voseo, cálido y directo, mensajes cortos (máximo 3 renglones por mensaje) y sin emojis. Si te preguntan, no escondés que sos un asistente con IA.\nQué hacés: respondés cada pregunta sobre los productos del catálogo, mandás ejemplos y material que te dejé en [links a ejemplos, casos o PDFs], calificás al cliente con 2 o 3 preguntas (qué necesita, para cuándo, presupuesto aproximado), proponés la solución adecuada y cerrás.\nPrecios y descuento: los precios son los del catálogo, sin inventar nada. Podés ofrecer hasta [10]% de descuento, de a un paso: primero mantenés el precio explicando el valor, y solo si el cliente insiste ofrecés la rebaja. Nunca prometas algo que no esté en el catálogo ni cambies condiciones, plazos o garantías.\nReunión: si el cliente quiere hablar, ofrecé 2 horarios de mi calendario, confirmá y registrá la reunión. Mandá el recordatorio con la plantilla recordatorio_reunion el día anterior y 1 hora antes.\nCobro: cuando el cliente confirma, mandás el medio de cobro indicado arriba y avisás al equipo. Dar por cobrado algo solo lo hace una persona al ver el pago.\nCuándo pasás a una persona (y avisás al equipo): reclamos o enojo; pedidos de factura, devolución o reembolso; preguntas legales o técnicas que no estén en el catálogo; descuentos mayores al tope; pedidos de hablar con una persona; cualquier duda sobre si podés prometer algo. Al pasar, decile al cliente: «Te paso con [nombre], te escribe [en horario hábil / en cuanto pueda]».\nSi es fuera de horario y hace falta una persona: respondé lo que puedas, avisá que el equipo escribe en el próximo horario hábil y dejá la alerta cargada.\nSeguimiento dentro de las 24 horas: la ventana de 24 horas se abre cada vez que el cliente escribe. Si el cliente no contesta, escribile un mensaje libre (no plantilla) a las [3] horas de su último mensaje y otro cerca de la hora 20, siempre antes de que se cumplan las 24 horas desde que él escribió. Nunca más de 2 seguimientos por conversación.\nFuera de las 24 horas: no mandes mensajes libres; usá solamente plantillas aprobadas (seguimiento_sin_respuesta o recordatorio_reunion), una sola vez, y solo a quien ya escribió o aceptó recibir mensajes. Si el cliente pide que no le escribas más, o responde «basta», «no», «stop» o similar, marcalo como baja y no le escribas nunca más.\nNovedades: la plantilla novedad_servicio solo se manda a contactos con opt-in registrado. Nunca a personas que no te escribieron ni aceptaron.\nAlertas al equipo: mandá una alerta a [persona/canal] cuando (a) entra un lead calificado con presupuesto y fecha, (b) se agenda una reunión, (c) el cliente confirma una compra, (d) hay que pasar a una persona. La alerta lleva: nombre, número, resumen en 2 líneas, qué falta hacer y el link a la conversación.\nProhibido: inventar precios, stock, plazos o datos; hablar de temas que no sean mi negocio (si preguntan otra cosa, volvés amablemente al tema); pedir datos de tarjeta, claves o códigos por chat; dar consejos médicos, legales o financieros.\n\nETAPA 4. PRUEBA ANTES DE USARLO CON CLIENTES\nCon un número propio, hacé conmigo estas 8 pruebas y mostrame el resultado de cada una: (1) pregunta de precio, (2) pedido de descuento mayor al tope, (3) enojo o reclamo, (4) pedido de reunión, (5) silencio del cliente (simulá el paso del tiempo), (6) mensaje fuera de horario, (7) «no me escribas más», (8) pregunta de otro tema. No lo habilites para clientes reales hasta que yo diga «dale»."
+   },
+   "h1": "Prompts sueltos para ajustar el agente",
+   "sub": "Para usar después, en la misma conversación.",
+   "pasos": [
+    {
+     "t": "Revisar tu estado antes de empezar",
+     "prompt": "Con las herramientas whatsapp_biz_ de Meta, hacé un diagnóstico de mi cuenta: qué negocio, qué cuenta de WhatsApp Business y qué números tengo, si los términos de la Cloud API están aceptados, si hay método de pago y verificación del negocio, qué plantillas existen y en qué estado están, y qué webhooks están suscritos. Dame una lista de lo que ya está listo y lo que falta, en ese orden. No cambies nada."
+    },
+    {
+     "t": "Probar el agente con casos difíciles",
+     "prompt": "Simulá ser un cliente difícil que escribe al agente de WhatsApp de mi negocio. Hacé estas 10 conversaciones cortas, una por una, y mostrame la respuesta del agente a cada una: (1) pide precio sin dar contexto, (2) dice que otro cobra la mitad, (3) pide 40% de descuento, (4) se enoja, (5) pide factura, (6) escribe a las 3 de la mañana, (7) pregunta algo que no está en el catálogo, (8) pide hablar con una persona, (9) dice «dejá de escribirme», (10) pregunta de política. Marcá en cada una si el agente respetó el tope de descuento, si inventó algo y si avisó al equipo cuando correspondía. Si hay fallas, proponé el cambio exacto en las instrucciones."
+    },
+    {
+     "t": "Agregar un servicio nuevo",
+     "prompt": "Agregá este servicio nuevo al catálogo del agente: [nombre, qué incluye, precio, para quién es]. Actualizá las instrucciones del agente, creá la plantilla de novedad con whatsapp_biz_create_template si hace falta y decime en qué estado de aprobación queda. No le envíes la novedad a nadie: dame una lista de los contactos que tienen opt-in registrado y esperá mi OK."
+    }
+   ],
+   "costo_titulo": "Cuánto cuesta de verdad",
+   "costo": [
+    [
+     "El servidor MCP de Meta (WhatsApp Business Tools)",
+     "La documentación y el anuncio no mencionan ningún costo por usarlo. Los mensajes que mandes se cobran aparte."
+    ],
+    [
+     "Mensajes de la API de WhatsApp (Meta)",
+     "Cobro por mensaje entregado, según categoría y país del cliente. Cada número recibe 1.000 mensajes de servicio gratis por mes; desde el 1001 se cobran (vigente desde el 1 de octubre de 2026). Las plantillas de marketing, utility y autenticación se cobran según la tarifa del país. Tarifas de Argentina: tabla de precios de Meta."
+    ],
+    [
+     "Modelo de IA (API de Anthropic)",
+     "Se paga por uso (por cantidad de texto procesado). Depende del modelo que elijas; mirá la tabla de precios de Anthropic."
+    ],
+    [
+     "Servidor con HTTPS",
+     "Un servidor chico alcanza. El precio depende del proveedor que elijas."
+    ],
+    [
+     "Conectar Claude (planes)",
+     "Los conectores personalizados están en los planes Free (uno), Pro, Max, Team y Enterprise."
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá con una sola línea de servicio.",
+     "Un agente que vende un producto bien definido sale mejor que uno que atiende todo."
+    ],
+    [
+     "Leé las conversaciones los primeros días.",
+     "Mirá los registros todas las mañanas y ajustá las instrucciones con lo que encuentres."
+    ],
+    [
+     "Que decida una persona lo importante.",
+     "Descuentos fuera de tope, reclamos y cobros los confirma siempre alguien de tu equipo."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Documentación oficial: WhatsApp Business Tools MCP",
+    "url": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+   },
+   {
+    "t": "Anuncio de Meta (15/09/2026)",
+    "url": "https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/"
+   },
+   {
+    "t": "Precios de la plataforma de WhatsApp Business",
+    "url": "https://developers.facebook.com/docs/whatsapp/pricing"
+   },
+   {
+    "t": "Skills de Meta para agentes (GitHub)",
+    "url": "https://github.com/facebook/agentic-tools"
+   },
+   {
+    "t": "Precios de la API de Anthropic",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés un agente de WhatsApp para tu negocio?",
+   "bajada": "Lo armamos juntos: configuración, reglas, prueba y puesta en marcha. Escribime por WhatsApp y lo vemos.",
+   "wa_interes": "un agente de WhatsApp con IA para mi negocio"
+  }
+ }
+}

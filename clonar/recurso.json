@@ -1,0 +1,209 @@
+{
+ "slug": "clonar",
+ "tipo": "Guía gratis",
+ "titulo": "Cómo clonar el software que pagás todos los meses",
+ "resaltar": "clonar",
+ "bajada": "Skool, Calendly y ManyChat tienen alternativas de código abierto, y para GoHighLevel te muestro cómo armarlo con dos. El paso a paso para encontrarlas en OpenAlternative, instalarlas con Claude y dejarlas a tu medida, sin saber programar.",
+ "puntos": [
+  "Las versiones abiertas de los cuatro programas, con su link",
+  "El prompt para que Claude te las instale",
+  "Cómo personalizarlas y cuándo conviene seguir pagando"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/clonar/portada.jpg",
+ "wa_interes": "instalar un sistema propio en mi negocio para dejar de pagar software",
+ "cta_titulo": "¿Querés que te lo instalemos?",
+ "cta_bajada": "Uso este tipo de herramientas para no pagar de más. Si querés tener un sistema propio en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/clonar",
+  "slug": "clonar",
+  "tema": "Dejar de pagar software",
+  "titulo": "Cómo clonar el software que pagás todos los meses",
+  "resaltar": "clonar",
+  "bajada": "Skool, Calendly y ManyChat tienen alternativas de código abierto, y para GoHighLevel te muestro cómo armarlo con dos. El paso a paso para encontrarlas en OpenAlternative, instalarlas con Claude y dejarlas a tu medida, sin saber programar.",
+  "puntos": [
+   "Las versiones abiertas de los cuatro programas, con su link",
+   "El prompt para que Claude te las instale",
+   "Cómo personalizarlas y cuándo conviene seguir pagando"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Buscar",
+     "t": "Encontrá la versión abierta",
+     "p": "Con OpenAlternative ves qué programas gratis hacen lo mismo que el que pagás."
+    },
+    {
+     "k": "Instalar",
+     "t": "Que Claude lo instale",
+     "p": "Le pasás el código y te lo deja funcionando en tu computadora, explicando cada paso."
+    },
+    {
+     "k": "Personalizar",
+     "t": "Dejalo a tu medida",
+     "p": "Cambiás colores, sacás lo que no usás y agregás lo que falta, con un prompt."
+    }
+   ],
+   "h2": "El camino, <em>paso a paso</em>",
+   "pasos": [
+    {
+     "t": "1. Buscá el programa que querés dejar de pagar",
+     "p": "Entrá a <a href=\"https://openalternative.co\">openalternative.co</a>, tocá la lupa y escribí el nombre del software (por ejemplo Calendly). Si hay página de alternativas, te muestra una lista de programas de código abierto que hacen lo mismo. <b>Ojo:</b> no todos tienen página. Verificamos que Skool (7 alternativas), Calendly (3) y ManyChat (4) sí la tienen; GoHighLevel no (da error 404), y más abajo te contamos cómo resolverlo.",
+     "ok": "tenés abierta la página de alternativas de tu programa y anotaste 2 o 3 candidatas."
+    },
+    {
+     "t": "2. Elegí la versión de código abierto",
+     "p": "Abrí cada candidata y mirá cuatro datos: la <b>licencia</b> (MIT es la más libre; AGPL y GPL exigen más si lo revendés), si dice <b>Self-hosted: Yes</b>, la fecha del <b>último cambio</b> (si pasó más de un año, desconfiá) y las estrellas en GitHub. Más abajo tenés mi recomendación para cada programa.",
+     "ok": "elegiste UNA alternativa y sabés su licencia y si necesita servidor."
+    },
+    {
+     "t": "3. Descargá el código",
+     "p": "En la página de la alternativa tocá el link del repositorio (GitHub). No hace falta que entiendas lo que ves: copiá la dirección, que tiene la forma <code>https://github.com/usuario/proyecto</code>. Claude Code se encarga de descargarlo. Si querés hacerlo a mano, en GitHub tocá el botón verde «Code» y después «Download ZIP».",
+     "ok": "tenés copiado el link del repositorio."
+    },
+    {
+     "t": "4. Pasáselo a Claude Code para que lo instale",
+     "p": "Abrí Claude Code en una carpeta nueva y vacía, pegá el <b>prompt grande</b> de la segunda parte (con tus datos) y dejá que trabaje. Va a revisar los requisitos, instalar lo que falte (pidiéndote permiso), descargar el código, configurarlo y arrancarlo, y te explica cada paso.",
+     "ok": "el programa abre en tu navegador (algo como <code>http://localhost:3000</code>) y pudiste crear tu usuario."
+    },
+    {
+     "t": "5. Personalizalo",
+     "p": "Lo mejor: le decís a Claude lo que no te gusta y lo cambia. Colores, logo, textos, sacar una función que no usás o agregar una que necesitás. Usá los prompts de personalización de la segunda parte, de a un cambio por vez, y pedile que pruebe cada cambio antes de seguir.",
+     "ok": "el programa se ve con tu marca, hace lo que necesitás y sigue funcionando después de reiniciarlo."
+    },
+    {
+     "t": "6. Decidí: ¿en tu compu o en un servidor?",
+     "p": "En tu computadora sirve para vos: probar, aprender y trabajar solo. Si lo van a usar clientes o tu equipo, tiene que estar en un servidor encendido todo el día, con dominio propio y copias de seguridad. Leé el aviso de abajo antes de ofrecérselo a nadie.",
+     "ok": "sabés si es para uso propio o para clientes, y cuánto cuesta cada camino."
+    },
+    {
+     "t": "Skool (comunidad): usá Discourse",
+     "p": "<b>Alternativa:</b> Discourse, la primera de las 7 que lista OpenAlternative. <b>Repo:</b> <a href=\"https://github.com/discourse/discourse\">github.com/discourse/discourse</a> · <b>Licencia:</b> GPL-2.0 · <b>Dificultad:</b> media. Se instala con Docker y necesita un servidor propio, un dominio y un servicio de email para las notificaciones. <b>Ojo:</b> es una comunidad con foros, no tiene cursos como Skool. Si necesitás cursos, mirá LearnHouse (<a href=\"https://github.com/LearnHouse/learnhouse\">github.com/LearnHouse/learnhouse</a>, AGPL-3.0, dificultad alta). <a href=\"https://openalternative.co/alternatives/skool\">Ver las 7 alternativas</a>"
+    },
+    {
+     "t": "Calendly (agenda de reuniones): usá Cal.diy",
+     "p": "<b>Alternativa:</b> Cal.com, en su versión abierta Cal.diy (primera de las 3 en OpenAlternative; las otras son Rallly y Easy!Appointments). <b>Repo:</b> <a href=\"https://github.com/calcom/cal.diy\">github.com/calcom/cal.diy</a> · <b>Licencia:</b> MIT · <b>Dificultad:</b> media. Pide Node.js, Yarn y PostgreSQL (o Docker). <b>Ojo:</b> la propia página de OpenAlternative la recomienda para uso personal, no para producción: no trae equipos, organizaciones ni SSO. <a href=\"https://openalternative.co/alternatives/calendly\">Ver las 3 alternativas</a>"
+    },
+    {
+     "t": "ManyChat (chatbots y mensajes automáticos): usá Typebot",
+     "p": "<b>Alternativa:</b> Typebot, que OpenAlternative lista como alternativa a ManyChat. La primera de la lista es Botpress, pero su repositorio público es el kit de desarrollo y las integraciones de su servicio en la nube, no un programa para instalar vos, así que no lo recomendamos para este fin. <b>Repo:</b> <a href=\"https://github.com/baptisteArno/typebot.io\">github.com/baptisteArno/typebot.io</a> · <b>Licencia:</b> FSL-1.1-Apache-2.0 (lo podés usar gratis en tu negocio, no podés ofrecer un servicio que compita con Typebot, y a los 2 años pasa a Apache 2.0) · <b>Dificultad:</b> media-alta. Docker, base de datos y configurar cada canal (WhatsApp, Instagram). <a href=\"https://openalternative.co/alternatives/manychat\">Ver las 4 alternativas</a> Si lo que necesitás es responder comentarios y mensajes de Instagram, mirá también <a href=\"https://github.com/diwennee/openreply\">OpenReply</a>, que es el que más se parece a ManyChat en eso."
+    },
+    {
+     "t": "GoHighLevel (CRM, embudos y email): no hay página; armalo con Twenty y Mautic",
+     "p": "<b>OpenAlternative no tiene página de alternativas a GoHighLevel</b> (la dirección da error 404), así que no hay lista oficial. Lo que sí hay son dos programas abiertos que cubren partes de lo que hace: <b>Twenty</b> para el CRM (contactos, oportunidades, tareas), <a href=\"https://github.com/twentyhq/twenty\">github.com/twentyhq/twenty</a>, AGPL-3.0 con algunos archivos de licencia comercial, dificultad media (Docker Compose); y <b>Mautic</b> para email, formularios, landing pages y automatizaciones, <a href=\"https://github.com/mautic/mautic\">github.com/mautic/mautic</a>, GPL-3.0, dificultad alta (PHP, Composer y servidor de email). OpenAlternative los lista como alternativas a HubSpot y similares, no a GoHighLevel. <b>No reemplazan todo:</b> GoHighLevel trae además WhatsApp, llamadas, agenda y embudos integrados, y acá tendrías que unir varias piezas. <a href=\"https://openalternative.co/twenty\">Twenty en OpenAlternative</a> · <a href=\"https://openalternative.co/mautic\">Mautic en OpenAlternative</a>"
+    }
+   ],
+   "aviso": "<b>Importante:</b> instalado en tu computadora, el programa sirve para vos y se apaga cuando apagás la compu. Si lo van a usar clientes o tu equipo, necesita un servidor con dominio, HTTPS y copias de seguridad automáticas, y el soporte lo ponés vos (no hay empresa detrás). Además, <b>la licencia importa si lo revendés o lo ofrecés como servicio</b>: MIT te deja hacer casi todo; AGPL y GPL te obligan a publicar tus modificaciones en ciertos casos; la de Typebot (FSL) prohíbe ofrecer un servicio que compita con él. Ante la duda, consultá a un abogado antes de cobrar por esto.",
+   "capturas": [
+    {
+     "img": "img/home.jpg",
+     "capt": "OpenAlternative: escribís el programa que querés dejar de pagar y te muestra las opciones de código abierto."
+    },
+    {
+     "img": "img/calcom.jpg",
+     "capt": "Ejemplo real: la página de alternativas a Calendly pone a Cal.com (la edición abierta es Cal.diy) en el puesto #1."
+    }
+   ]
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt grande: que Claude instale y te lo deje funcionando",
+    "sub": "Pegalo en Claude Code, abierto en una carpeta nueva y vacía. Cambiá lo que está entre [corchetes].",
+    "texto": "Quiero que instales en mi computadora un programa de código abierto que reemplaza a un software que hoy pago todos los meses, y que lo dejes funcionando. Yo no soy programador: explicame cada paso en palabras simples, antes de hacerlo y después de hacerlo.\n\nMis datos:\n- Programa que quiero dejar de pagar: [nombre, por ejemplo Calendly]\n- Alternativa de código abierto elegida: [nombre, por ejemplo Cal.diy]\n- Link del repositorio en GitHub: [https://github.com/...]\n- Mi sistema: [Windows / Mac / Linux]\n- Para qué lo voy a usar: [por ejemplo, que mis clientes reserven llamadas conmigo]\n\nCómo quiero que trabajes:\n1. Primero leé el README del repositorio y su guía oficial de instalación (carpeta docs, o el enlace \"self-hosting\" / \"getting started\"). Seguí esa guía. No inventes pasos ni configuraciones: si algo no está en la guía, decímelo.\n2. Revisá los requisitos del proyecto (versión de Node.js, Docker, Git, PostgreSQL, PHP, memoria RAM, espacio en disco) y comprobá cuáles tengo instalados en mi computadora. Hacé una lista: qué ya tengo, qué falta y qué versión necesita. Si falta algo, explicame qué es, para qué sirve y pedime permiso antes de instalarlo.\n3. Descargá el código con git clone en una carpeta nueva y vacía llamada [nombre-del-proyecto], dentro de mis Documentos. No toques ninguna otra carpeta de mi computadora.\n4. Instalá las dependencias y creá el archivo de configuración (.env o similar) a partir del archivo de ejemplo. Generá contraseñas y claves seguras en lugar de las de ejemplo y guardalas en un archivo de texto aparte llamado CLAVES.txt, fuera de lo que se sube a Git.\n5. Arrancá el programa y decime exactamente qué dirección abrir en el navegador (por ejemplo http://localhost:3000). Si hay errores, leé el mensaje, explicame qué significa y arreglalo. No sigas al paso siguiente hasta que el anterior funcione.\n6. Cuando abra en el navegador, ayudame a crear mi usuario administrador y a hacer una primera prueba real de la función principal.\n7. Dejame escrito un archivo LEEME-MI-PROYECTO.md, en español, con: cómo encender y apagar el programa, dónde están los datos, qué carpeta hay que copiar para tener una copia de seguridad, y cómo actualizarlo.\n8. Antes de terminar, avisame con claridad qué funciones del programa original NO tiene esta versión abierta (por ejemplo funciones de pago o de empresas) y qué limitaciones tiene correrlo solo en mi computadora (se apaga cuando apago la compu, nadie de afuera puede entrar).\n\nReglas: no borres ni muevas archivos míos, no ejecutes comandos que no entiendas, no subas nada a internet y no compartas mis contraseñas. Cada vez que vayas a hacer algo importante, contame en una frase qué vas a hacer y por qué."
+   },
+   "h1": "Prompts para <em>personalizarlo</em>",
+   "sub": "Pegalos de a uno, dentro de la carpeta del proyecto, cuando ya funcione. Cambiá lo que está entre [corchetes].",
+   "pasos": [
+    {
+     "t": "Cambiar colores y marca",
+     "prompt": "En este proyecto quiero cambiar los colores y la marca. Antes de tocar nada, buscá dónde se definen los colores, el logo y el nombre del programa y explicame en simple dónde están. Después hacé estos cambios: color principal [#xxxxxx], color de fondo [#xxxxxx], logo [ruta de mi logo] y nombre [mi marca]. Hacé una copia de seguridad de los archivos que vas a modificar, cambiá solo lo necesario, volvé a arrancar el programa y decime qué pantallas revisar para comprobar que se ve bien. Si algún color está repetido en muchos lugares, avisame antes de cambiarlos todos."
+    },
+    {
+     "t": "Sacar una función que no uso",
+     "prompt": "Quiero sacar de este programa la función [nombre de la función, por ejemplo «pagos con Stripe»] porque no la uso y me confunde. Primero explicame qué parte del programa la maneja y qué otras cosas dependen de ella, para no romper nada. Si es más seguro ocultarla que borrarla, proponémelo y explicame la diferencia. Después hacelo, probá que el resto funcione igual y dejame anotado en el archivo LEEME-MI-PROYECTO.md qué cambiaste, para poder deshacerlo."
+    },
+    {
+     "t": "Agregar una función nueva",
+     "prompt": "Quiero agregar a este programa una función nueva: [describí qué querés que haga y quién la usa, por ejemplo «que cuando alguien reserve una llamada me llegue un aviso por email con sus datos»]. Antes de escribir código, revisá cómo está armado el proyecto y proponeme un plan corto, en palabras simples: qué archivos vas a tocar, cuánto riesgo tiene y si el propio programa ya trae un ajuste o una integración que lo resuelva sin programar. Esperá mi OK. Después implementalo en una rama de Git nueva, probalo con un ejemplo real y explicame cómo usarlo."
+    },
+    {
+     "t": "Decidir si conviene reemplazarlo o seguir pagando",
+     "prompt": "Ayudame a decidir si me conviene reemplazar [nombre del programa que pago, por ejemplo Calendly] por su alternativa de código abierto [nombre, por ejemplo Cal.diy], o seguir pagando. Mis datos: hoy pago [monto] por mes; lo usan [yo solo / mi equipo / mis clientes]; lo uso para [descripción]; mi nivel técnico es [ninguno / básico]; tengo [una computadora / un servidor]. Investigá en el sitio y en el repositorio oficial (README, licencia, docs de instalación y la página de precios del programa que pago) y comparame: 1) funciones que uso y que la versión abierta NO tiene; 2) costo real de la opción abierta durante 12 meses (servidor, dominio, email, y mi tiempo a [valor] por hora); 3) riesgos: seguridad, actualizaciones, copias de seguridad, qué pasa si se rompe; 4) qué licencia tiene y qué implica si lo uso con clientes o lo revendo. Citá de dónde sacaste cada dato y marcá lo que no pudiste verificar. Terminá con una recomendación clara: reemplazar ya, probar una semana en mi computadora primero, o seguir pagando, y por qué."
+    }
+   ],
+   "costo_titulo": "Costos reales",
+   "costo": [
+    [
+     "Los programas de código abierto",
+     "Gratis: no pagás licencia ni mensualidad por el programa."
+    ],
+    [
+     "Usarlo en tu computadora",
+     "Gratis. Solo sirve para vos y se apaga con la compu."
+    ],
+    [
+     "Servidor (VPS) para que lo usen otros",
+     "Hostinger KVM 2 (2 vCPU, 8 GB de RAM, 100 GB): USD 8,79 por mes con la oferta del plan de 24 meses, que se renueva a USD 14,99 por mes. El KVM 1 (4 GB de RAM) sale USD 6,49 y renueva a USD 11,99. Es el plan que OpenAlternative sugiere en sus guías; hay otros proveedores. Precios vistos el 12/12/2026, pueden cambiar: <a href=\"https://www.hostinger.com/vps-hosting\">www.hostinger.com/vps-hosting</a>"
+    ],
+    [
+     "Dominio y email de salida",
+     "Depende del proveedor que elijas; no lo verificamos."
+    ],
+    [
+     "Claude Code",
+     "Necesitás un plan de Claude; el precio lo ves en tu cuenta."
+    ],
+    [
+     "Tu tiempo",
+     "Instalar, mantener y actualizar queda de tu lado: sumalo a la cuenta."
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por UN programa.",
+     "El que más pagás o el más simple (Calendly es un buen primero)."
+    ],
+    [
+     "Probalo en tu compu antes de contratar un servidor.",
+     "Si lo usás una semana y funciona, recién ahí pensá en ponerlo online."
+    ],
+    [
+     "Hacé copias de seguridad.",
+     "Pedile a Claude que te las deje automáticas: los datos de tus clientes son tu responsabilidad."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "OpenAlternative",
+    "url": "https://openalternative.co"
+   },
+   {
+    "t": "Cal.diy (alternativa a Calendly)",
+    "url": "https://github.com/calcom/cal.diy"
+   },
+   {
+    "t": "Discourse (alternativa a Skool)",
+    "url": "https://github.com/discourse/discourse"
+   },
+   {
+    "t": "Typebot (alternativa a ManyChat)",
+    "url": "https://github.com/baptisteArno/typebot.io"
+   },
+   {
+    "t": "Twenty (CRM, para reemplazar parte de GoHighLevel)",
+    "url": "https://github.com/twentyhq/twenty"
+   },
+   {
+    "t": "Mautic (email y automatización)",
+    "url": "https://github.com/mautic/mautic"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés que te lo instalemos?",
+   "bajada": "Uso este tipo de herramientas para no pagar de más. Si querés tener un sistema propio en tu negocio, escribime por WhatsApp y lo vemos juntos.",
+   "wa_interes": "instalar un sistema propio en mi negocio para dejar de pagar software"
+  }
+ }
+}
