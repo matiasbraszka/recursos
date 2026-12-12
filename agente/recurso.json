@@ -1,0 +1,177 @@
+{
+ "slug": "agente",
+ "tipo": "Guía gratis",
+ "titulo": "Tu agente CEO, paso a paso",
+ "resaltar": "CEO",
+ "bajada": "Cómo Alex Finn puso a un agente de IA a manejar un negocio chico, con los mensajes exactos que le escribió, y cómo llevar la misma idea a tu empresa con Grok, Claude o ChatGPT.",
+ "puntos": [
+  "Los 3 mensajes textuales que usó, en inglés y en español",
+  "El prompt para que un agente se ocupe de una parte de tu empresa",
+  "Qué conectar, cuánto cuesta y qué no tiene que hacer sin tu permiso"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/agente/portada.jpg",
+ "wa_interes": "poner un agente de IA a trabajar en mi negocio",
+ "cta_titulo": "¿Querés un agente trabajando en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp, contame qué tarea te quita más tiempo y vemos si la puede hacer un agente.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/agente",
+  "slug": "agente",
+  "tema": "agentes de IA",
+  "titulo": "Tu agente CEO, paso a paso",
+  "resaltar": "CEO",
+  "bajada": "Cómo Alex Finn puso a un agente de IA a manejar un negocio chico, con los mensajes exactos que le escribió, y cómo llevar la misma idea a tu empresa con Grok, Claude o ChatGPT.",
+  "puntos": [
+   "Los 3 mensajes textuales que usó, en inglés y en español",
+   "El prompt para que un agente se ocupe de una parte de tu empresa",
+   "Qué conectar, cuánto cuesta y qué no tiene que hacer sin tu permiso"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Camino 1",
+     "t": "Un negocio nuevo",
+     "p": "El agente propone la idea, arma la web y la mantiene. Es lo que hizo Alex Finn."
+    },
+    {
+     "k": "Camino 2",
+     "t": "Tu empresa actual",
+     "p": "El agente se ocupa de un área: seguimiento, informes, contenido o atención."
+    },
+    {
+     "k": "En los dos",
+     "t": "Vos seguís decidiendo",
+     "p": "Antes de escribirle a alguien, cobrar o gastar, te pide permiso."
+    }
+   ],
+   "h2": "El método, <em>en 6 pasos</em>",
+   "pasos": [
+    {
+     "t": "Creá un agente solo para esto",
+     "p": "Abrí un chat, proyecto o bot nuevo, dedicado a este negocio y a nada más. Ponele nombre y rol: es el CEO. En Grok es un bot nuevo; en Claude o ChatGPT, un proyecto. Usá el <b>prompt 1</b>.",
+     "ok": "el agente te contestó con su nombre y su rol."
+    },
+    {
+     "t": "Pedile la idea, no la inventes",
+     "p": "Contale qué le interesa a tu audiencia y pedile problemas simples para resolver (<b>prompt 2</b>). A Alex le salió un directorio de usos de agentes de IA, porque era lo que su público preguntaba siempre. Buscá algo que un agente pueda mantener solo: un directorio, un ranking, una guía que se actualiza.",
+     "ok": "elegiste UNA idea y podés explicarla en una frase."
+    },
+    {
+     "t": "Decile que la construya ya",
+     "p": "No te trabes con el nombre ni el diseño. Respondé sus preguntas, elegí y pedile la primera versión. En la demostración de Alex estuvo en unos dos minutos, con partes de relleno: el propio agente avisó que el email de contacto era falso y que había que revisar sus opiniones. <b>Revisá todo antes de mostrarlo.</b>",
+     "ok": "la web abre con un link y leíste cada texto."
+    },
+    {
+     "t": "Conectale las herramientas",
+     "p": "<b>GitHub</b> guarda el código, <b>Vercel</b> publica la web, <b>Resend</b> manda el newsletter y <b>Stripe</b> cobra. <b>Ojo con Stripe:</b> al 12/12/2026 no figura para abrir cuenta en Argentina, Colombia ni Chile; sí en México y España. Si no está en tu país, usá el medio de pago que ya tengas, por ejemplo un link de Mercado Pago. Cada conexión, con los permisos mínimos.",
+     "ok": "el agente puede cambiar la web y mandarte a vos un email de prueba."
+    },
+    {
+     "t": "Dale la lista de todo lo que mantiene",
+     "p": "Este es el mensaje que lo vuelve autónomo (<b>prompt 3</b>). Con esa lista, el agente de Alex armó sus rutinas: cada mañana suma novedades, busca errores, lee qué dicen en X y hace una mejora de SEO; cada lunes le manda un informe. Antes de enviar algo a otras personas o cobrar, le consulta.",
+     "ok": "te mostró las rutinas con día y hora, y qué cosas te va a consultar."
+    },
+    {
+     "t": "Llevale gente",
+     "p": "Es la parte que el agente no resuelve solo. Alex tiene alrededor de medio millón de seguidores en X y publicó el sitio ahí, así que no arrancó de cero. Empezá a publicar desde ahora sobre el tema del negocio y mencionalo cada tanto.",
+     "ok": "tenés un lugar donde publicás todas las semanas."
+    }
+   ],
+   "aviso": "<b>Qué esperar:</b> los 1.100 dólares de Alex Finn fueron dos sponsors, uno de 500 y otro de 600, y los contó él en su video. No es un ingreso garantizado ni lo habitual para alguien que arranca sin audiencia. Tomalo como un método para construir y mantener algo con poco trabajo, no como una promesa.",
+   "capturas": [
+    {
+     "img": "img/web.jpg",
+     "capt": "agentusecases.ai, el directorio que armó y mantiene el agente de Alex Finn"
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Los mensajes <em>para copiar</em>",
+   "sub": "Los tres primeros son los de Alex Finn: arriba el original, abajo la versión en español. Los otros son míos, para usar el método en una empresa que ya existe. Lo que está entre [corchetes] lo cambiás vos.",
+   "pasos": [
+    {
+     "t": "Darle el rol (Alex Finn)",
+     "prompt": "Your name is Timothy and I want you to be the CEO of a new agentic business I want to build\n\n--- En español ---\nTu nombre es [nombre] y quiero que seas el CEO de un nuevo negocio manejado por agentes que quiero construir."
+    },
+    {
+     "t": "Pedirle la idea (Alex Finn)",
+     "prompt": "I want you to design, build, and run an autonomous business for me. Let's first come up with the idea. I want this to solve a very simple problem my audience might have. I'm into AI, AI agents, tech, video games, and vibe coding. What are some very simple challenges we can solve?\n\n--- En español ---\nQuiero que diseñes, construyas y manejes un negocio autónomo para mí. Primero pensemos la idea. Quiero que resuelva un problema muy simple que pueda tener mi audiencia. Me interesan [tus temas]. ¿Qué problemas muy simples podemos resolver?"
+    },
+    {
+     "t": "La lista de lo que mantiene (Alex Finn)",
+     "prompt": "You are going to be the autonomous CEO for this micro business. Here is everything I want you to work on and maintain for me:\n\n> monetizing when appropriate\n> optimizing SEO\n> optimizing for chat bots\n> starting and maintaining a newsletter\n> watching for feedback on X\n> continuously testing and improving the site\n> watching for bugs\n> updating you on progress\n> keeping sponsors happy\n\n--- En español ---\nVas a ser el CEO autónomo de este micronegocio. Esto es todo lo que quiero que trabajes y mantengas por mí:\n\n> monetizar cuando corresponda\n> optimizar el SEO\n> optimizar para los chatbots (que ChatGPT y Claude lo recomienden)\n> crear y mantener un newsletter\n> estar atento a los comentarios en X\n> probar y mejorar el sitio todo el tiempo\n> buscar errores\n> mantenerme al tanto del avance\n> tener contentos a los sponsors"
+    },
+    {
+     "t": "Los límites (agregalo siempre)",
+     "prompt": "Antes de hacer cualquiera de estas cosas, mostrame el texto o el detalle exacto y esperá mi OK:\n- mandar un email, mensaje o publicación a otra persona\n- cobrar, pagar, contratar o cambiar un precio\n- borrar datos o dar de baja algo\n- publicar un dato sobre una persona o una empresa que no hayas verificado\n\nNo inventes números, testimonios ni clientes. Si algo es de relleno, marcalo como PENDIENTE. Nunca muestres ni publiques claves o contraseñas. Si una tarea falla dos veces, frená y avisame."
+    },
+    {
+     "t": "Para tu empresa: elegir por dónde empezar",
+     "prompt": "Quiero que un agente de IA se ocupe de una parte de mi empresa. Vendemos [qué vendés] a [a quién] y somos [cantidad] personas. Las herramientas que usamos son: [WhatsApp, Excel, CRM, email, etc.].\n\nHaceme preguntas, de a una, para entender qué tareas repetimos todas las semanas. Después armá una tabla con cada tarea: cuánto tiempo lleva, qué tan repetitiva es, qué pasa si sale mal y si un agente puede hacerla con las herramientas que tenemos. Recomendame UNA para empezar: repetitiva, frecuente y con bajo riesgo si hay un error."
+    },
+    {
+     "t": "Para tu empresa: poner al agente a cargo",
+     "prompt": "Sos responsable de [área, por ejemplo el seguimiento de presupuestos] en mi empresa.\n\nObjetivo: [resultado que quiero, con un número]\nDónde está la información: [planilla, carpeta, sistema]\nCada día a las [hora]: [qué revisa y qué prepara]\nCada lunes: un informe de 5 líneas con qué hiciste, qué cambió, qué se trabó y qué necesitás que yo decida.\nAvisame en el momento solo si: [situaciones urgentes]\n\nLas primeras dos semanas trabajá en modo borrador: preparás todo, pero no enviás ni cambiás nada sin mi OK. Al final de cada semana decime en qué te corregí y qué regla nueva sacás de eso.\n\nAntes de empezar, repetime con tus palabras qué vas a hacer, qué no, y qué te falta para arrancar."
+    }
+   ],
+   "costo_titulo": "Cuánto cuesta",
+   "costo": [
+    [
+     "Grok, Claude o ChatGPT",
+     "tu plan; las tareas programadas suelen pedir uno pago"
+    ],
+    [
+     "GitHub",
+     "gratis para empezar"
+    ],
+    [
+     "Vercel",
+     "plan gratis; Pro desde 20 USD por mes"
+    ],
+    [
+     "Resend",
+     "gratis hasta 3.000 emails por mes y 100 por día"
+    ],
+    [
+     "Stripe",
+     "comisión por cobro; revisá si está en tu país"
+    ],
+    [
+     "Un dominio",
+     "pago anual, opcional al principio"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá con una sola tarea.",
+     "Cuando funcione dos semanas seguidas, sumá la segunda."
+    ],
+    [
+     "Leé lo que publica.",
+     "Un agente puede afirmar algo falso con mucha seguridad, y el que firma sos vos."
+    ],
+    [
+     "Antes de cobrar, revisá las condiciones.",
+     "Fijate en los términos de Vercel si el plan gratis sirve para un sitio comercial, y consultá cómo facturar en tu país."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Ver el video original de Alex Finn",
+    "url": "https://x.com/AlexFinn/status/2110181971280433613",
+    "nota": "El video dura 20 minutos y está en inglés."
+   },
+   {
+    "t": "Ver el sitio que armó el agente",
+    "url": "https://agentusecases.ai"
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés un agente trabajando en tu negocio?",
+   "bajada": "Escribime por WhatsApp, contame qué tarea te quita más tiempo y vemos si la puede hacer un agente.",
+   "wa_interes": "poner un agente de IA a trabajar en mi negocio"
+  }
+ }
+}

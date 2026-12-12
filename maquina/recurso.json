@@ -3,11 +3,11 @@
  "tipo": "Guía gratis · PDF",
  "titulo": "La máquina por dentro",
  "resaltar": "por dentro",
- "bajada": "Lo que hace mi IA en una noche, paso por paso, con los prompts que uso para que puedas armar la tuya.",
+ "bajada": "Lo que hace mi IA en una noche, paso por paso, con la carpeta de estilos, la skill espía y los prompts para que armes la tuya.",
  "puntos": [
-  "Cómo encontrar los reels que reventaron en tu rubro (la regla de las 3 veces la mediana)",
-  "Cómo desarmar un reel ganador y adaptar el guion a tu marca sin copiar",
-  "Los 5 prompts para Claude Code, listos para copiar"
+  "La carpeta para Claude Code: 8 estilos de edición y las skills para guionar, producir y publicar",
+  "La skill espía: los creadores más grandes de tu tema en otros idiomas y sus videos más comentados",
+  "Los prompts para Claude Code, listos para copiar"
  ],
  "archivo": "E:/lead-magnets/propios/maquina/la-maquina-de-contenido.pdf",
  "boton": "Descargar la guía gratis",
@@ -21,35 +21,40 @@
   "tema": "contenido con IA",
   "titulo": "La máquina por dentro",
   "resaltar": "por dentro",
-  "bajada": "Lo que hace mi IA en una noche, paso por paso, con los prompts que uso para que puedas armar la tuya.",
+  "bajada": "Lo que hace mi IA en una noche, paso por paso, con la carpeta de estilos, la skill espía y los prompts para que armes la tuya.",
   "puntos": [
-   "Cómo encontrar los reels que reventaron en tu rubro (la regla de las 3 veces la mediana)",
-   "Cómo desarmar un reel ganador y adaptar el guion a tu marca sin copiar",
-   "Los 5 prompts para Claude Code, listos para copiar"
+   "La carpeta para Claude Code: 8 estilos de edición y las skills para guionar, producir y publicar",
+   "La skill espía: los creadores más grandes de tu tema en otros idiomas y sus videos más comentados",
+   "Los prompts para Claude Code, listos para copiar"
   ],
   "p1": {
    "opciones": [
     {
-     "k": "Pasos 1 y 2",
+     "k": "Pasos 2 y 3",
      "t": "Ideas que ya funcionaron",
      "p": "Una lista de los reels que reventaron en tu rubro, no de las cuentas más grandes."
     },
     {
-     "k": "Pasos 3 y 4",
+     "k": "Pasos 4 y 5",
      "t": "Guiones con tu marca",
      "p": "La estructura del reel ganador, contada con tus ejemplos y tu forma de hablar."
     },
     {
-     "k": "Pasos 5 y 6",
+     "k": "Pasos 6 y 7",
      "t": "Videos listos para aprobar",
      "p": "Tu voz, escenas, subtítulos y portada, y vos solo apretás «aprobar»."
     }
    ],
-   "h2": "Los 6 pasos de la máquina",
+   "h2": "Los 7 pasos de la máquina",
    "pasos": [
     {
+     "t": "Instalá la carpeta",
+     "p": "Descargala desde el botón de esta página, descomprimila y abrila con Claude Code. Pegá el <b>prompt 1</b>: Claude instala lo que falte, pidiéndote permiso, y te hace las preguntas para conocer tu marca, tu forma de hablar y tus colores. Se hace una sola vez.",
+     "ok": "los archivos <code>marca/cerebro.md</code> y <code>marca/visual.md</code> tienen tus datos."
+    },
+    {
      "t": "Mira reels de tu rubro",
-     "p": "Con una cuenta de Instagram aparte, solo para investigar, seguís a 20 a 40 creadores de tu tema y guardás los reels que te gustan. Cada noche la máquina abre esa cuenta, lee tus guardados y revisa los últimos reels de cada referente."
+     "p": "Con una cuenta de Instagram aparte, solo para investigar, seguís a 20 a 40 creadores de tu tema y guardás los reels que te gustan. Cada noche la máquina abre esa cuenta, lee tus guardados y revisa los últimos reels de cada referente. <b>El atajo:</b> si querés ideas que todavía no se vieron en español, usá la skill espía (prompt 2). Busca a los creadores grandes de tu tema en inglés, portugués, francés y alemán y ordena sus Shorts de YouTube por comentarios, sin usar ninguna cuenta."
     },
     {
      "t": "Se queda con los que reventaron",
@@ -71,7 +76,7 @@
     },
     {
      "t": "Lo programa y lo publica",
-     "p": "Escribe la descripción, arma la portada y te lo deja para revisar. Una noche de punta a punta: a las 03:00 lee guardados y referentes, 03:25 elige los que reventaron, 03:40 los transcribe y desarma, 04:10 escribe los guiones, 08:30 vos los aprobás desde el celular (5 minutos), 08:35 voz, escenas, subtítulos, render y portada, 10:00 revisás el video y queda programado.",
+     "p": "Escribe la descripción, arma la portada y te lo deja para revisar. Una noche de punta a punta: a las 03:00 lee guardados y referentes, 03:25 elige los que reventaron, 03:40 los transcribe y desarma, 04:10 escribe los guiones, 08:30 vos los aprobás desde el celular (5 minutos), 08:35 voz, escenas, subtítulos, render y portada, 10:00 revisás el video y queda programado. <b>Con Claude:</b> conectá Metricool (prompt 9) y te lo deja programado en tus redes. Su plan gratis permite 1 marca y 20 publicaciones por mes; para una por día hace falta un plan pago.",
      "ok": "miraste el video terminado y apretaste «aprobar» (segundo freno). Se publica solo en Instagram, y si querés en TikTok y YouTube."
     }
    ],
@@ -79,9 +84,17 @@
    "capturas": []
   },
   "p2": {
-   "h1": "Los 5 prompts para <em>Claude Code</em>",
+   "h1": "Los 9 prompts para <em>Claude Code</em>",
    "sub": "No hace falta saber programar: le explicás a Claude Code lo que querés en castellano, él escribe los scripts y los corre. Un prompt por paso; lo que está entre [corchetes] lo cambiás vos.",
    "pasos": [
+    {
+     "t": "Instalar la carpeta",
+     "prompt": "Leé CLAUDE.md. Revisá qué programas me faltan (Python, yt-dlp, Node.js, ffmpeg, faster-whisper), explicame para qué sirve cada uno e instalalos pidiéndome permiso. Después haceme las preguntas para completar marca/cerebro.md y marca/visual.md."
+    },
+    {
+     "t": "Espiar tu nicho en otros idiomas",
+     "prompt": "Usá la skill espia-de-nicho. Mi tema es [tu tema] y le hablo a [tu público]. Buscá en inglés, portugués, francés y alemán, mostrame a qué creadores elegiste y después dame las 10 ideas con más comentarios en relación con sus vistas. De las 3 mejores, fijate si ya se hicieron en español."
+    },
     {
      "t": "Mirar reels de tu rubro",
      "prompt": "Armame un script en Python que abra mi cuenta de Instagram de investigación (ya logueada en un Chrome aparte), lea mis reels guardados y los últimos 20 reels de cada cuenta de esta lista: [cuentas]. De cada reel guardá en un JSON: link, creador, fecha, vistas, likes, comentarios y el texto de la descripción. Que vaya despacio, con pausas al azar, como una persona. Que no comente, no siga ni dé likes."
@@ -101,13 +114,21 @@
     {
      "t": "Voz, escenas y subtítulos",
      "prompt": "Con el guion aprobado: generá la voz con ElevenLabs (mi voz, en español), transcribila con Whisper para tener los tiempos por palabra y armá el video vertical 1080×1920 a 30 fps con Python y ffmpeg. Una escena por tramo con mi paleta [colores] y mis tipografías [fuentes]. Subtítulos de 2–4 palabras, nunca por debajo de 1500 px. Música a −24 dB y volumen final en −14 LUFS. Antes de entregarlo, sacá una hoja de cuadros del resultado y revisala vos."
+    },
+    {
+     "t": "Todo junto, con la carpeta",
+     "prompt": "De la lista de ideas, tomá la número [número]. Usá la skill guion-con-mi-voz y mostrame el guion. Cuando te lo apruebe, usá la skill producir-reel con el estilo [talking-head / motion-graphics / animado / 3d / pantalla-dividida / tutorial-ventana / recorte-sobre-fondos / cine]. Mostrame el video terminado antes de seguir."
+    },
+    {
+     "t": "Publicar en tus redes",
+     "prompt": "Usá la skill publicar. Si todavía no está conectado Metricool, guiame para conectarlo. Después dejá programado el video de videos/[nombre]/final.mp4 en Instagram, TikTok y YouTube para el [día] a las [hora]. Mostrame los textos de cada red antes de programar."
     }
    ],
    "costo_titulo": "Lo que vas a necesitar",
    "costo": [
     [
      "Claude Code",
-     "con tu suscripción de Claude"
+     "con un plan pago de Claude"
     ],
     [
      "Cuenta de Instagram aparte",
@@ -132,6 +153,10 @@
     [
      "PC prendida de noche",
      "o una rutina en la nube"
+    ],
+    [
+     "Metricool",
+     "gratis hasta 20 publicaciones por mes, 1 marca"
     ]
    ],
    "tips": [
@@ -144,8 +169,8 @@
      "La interfaz de Instagram tapa la parte de abajo y el reel pierde la mitad del mensaje."
     ],
     [
-     "Arrancá por el paso 1 esta semana.",
-     "Con los dos primeros pasos ya tenés una lista de ideas que funcionaron en tu rubro."
+     "Arrancá por los tres primeros pasos.",
+     "Ya con eso tenés una lista de ideas que funcionaron en tu rubro."
     ]
    ]
   },
@@ -153,6 +178,13 @@
    "titulo": "¿Querés esta máquina funcionando en tu negocio?",
    "bajada": "Escribime por WhatsApp y vemos cómo armarla con tu marca, tu voz y tus temas.",
    "wa_interes": "instalar la máquina de contenido en mi negocio o marca personal"
-  }
+  },
+  "descargas": [
+   {
+    "t": "Descargar la carpeta completa",
+    "nota": "Trae los 8 estilos de edición, la skill espía y las de guion, producción, subtítulos, audio y publicación. Descomprimila, abrila con Claude Code y seguí el archivo LEEME.",
+    "url": "maquina-de-contenido.zip"
+   }
+  ]
  }
 }
