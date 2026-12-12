@@ -1,0 +1,168 @@
+{
+ "slug": "futuro",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "El flujo de preguntas",
+ "resaltar": "",
+ "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
+ "puntos": [],
+ "archivo": "E:\\lead-magnets\\propios\\futuro\\futuro.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\lead-magnets\\propios\\futuro\\portada.jpg",
+ "cta_titulo": "¿Querés tomar mejores decisiones con IA?",
+ "cta_bajada": "Contame qué decisión te está trabando y vemos cómo la IA te puede ayudar en tu negocio.",
+ "wa_interes": "usar la IA para decidir mejor en mi negocio",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/propios/futuro",
+  "slug": "futuro",
+  "tema": "El flujo de preguntas",
+  "titulo": "El flujo de preguntas",
+  "titulo_html": "El flujo <em>de preguntas</em>",
+  "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
+  "p1": {
+   "opciones": [
+    {
+     "t": "Lo que dedujo de vos",
+     "p": "Cosas que nunca le contaste y sacó de cómo le escribís."
+    },
+    {
+     "t": "Dónde se te va el negocio",
+     "p": "Las decisiones que aplazás, lo que dejás a medias y lo que te frena."
+    },
+    {
+     "t": "Un plan de 30 días",
+     "p": "El flujo termina en una sola prioridad, no en una lista eterna."
+    }
+   ],
+   "h2": "Primero, prendé <em>la memoria</em>",
+   "pasos": [
+    {
+     "t": "Abrí Configuración",
+     "p": "En ChatGPT, tocá tu foto de perfil y entrá a Configuración."
+    },
+    {
+     "t": "Entrá a Personalización",
+     "p": "Ahí adentro está la parte de Memoria."
+    },
+    {
+     "t": "Prendé las dos opciones",
+     "p": "La de recuerdos guardados y la del historial de chats. Si ves una sola, prendé esa."
+    },
+    {
+     "t": "Abrí un chat nuevo y normal",
+     "p": "No uses un chat temporal: esos no miran la memoria.",
+     "ok": "le preguntás «¿qué recordás de mí?» y te contesta con cosas tuyas."
+    }
+   ],
+   "aviso": "¿La prendiste recién o casi no lo usás? Todavía no tiene de dónde sacar respuestas. Empezá por el pedido «Si te dice que no te conoce», que está al final y arranca de cero.",
+   "capturas": [
+    {
+     "img": "futuros.jpg",
+     "capt": "El que podrías tener y el que viene si nada cambia."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Copiá y <em>pegá</em>",
+   "sub": "Todos en el mismo chat y en este orden. Los tres primeros son los del reel.",
+   "pasos": [
+    {
+     "t": "Lo que dedujiste de mí",
+     "etiqueta": "DEL REEL",
+     "prompt": "Con todo lo que hablamos, decime cinco cosas que dedujiste de mí y que nunca te dije, sin suavizarlo."
+    },
+    {
+     "t": "Mis patrones",
+     "etiqueta": "DEL REEL",
+     "prompt": "¿Qué patrones ves en cómo manejo mi negocio y decido? ¿Y en qué me estoy engañando?"
+    },
+    {
+     "t": "Mis dos futuros",
+     "etiqueta": "DEL REEL",
+     "prompt": "Predecí mis próximos cinco años si nada cambia. Y otra vez, si arreglo lo que más me frena."
+    },
+    {
+     "t": "Separá lo que sabés de lo que suponés",
+     "etiqueta": "ANTES DE SEGUIR",
+     "prompt": "Revisá todo lo que me dijiste recién. Armá dos listas: lo que sale de algo que te conté, citando qué fue, y lo que estás suponiendo. Si algo lo inventaste para quedar bien, sacalo."
+    },
+    {
+     "t": "La decisión que vengo esquivando",
+     "etiqueta": "DECISIONES",
+     "prompt": "¿Qué decisión de mi negocio vuelve a aparecer en nuestras charlas sin que la tome? Decime qué gano esquivándola, cuánto me cuesta cada mes que pasa y qué dato me falta para decidir esta semana."
+    },
+    {
+     "t": "Mi forma de decidir",
+     "etiqueta": "DECISIONES",
+     "prompt": "Elegí tres decisiones de trabajo que te haya consultado. En cada una decime si decidí con datos, por miedo o por entusiasmo, y qué pregunta me habría convenido hacerme antes."
+    },
+    {
+     "t": "En qué se me va el tiempo",
+     "etiqueta": "TIEMPO Y PLATA",
+     "prompt": "Por las tareas que te pido, ¿en qué estoy poniendo mi tiempo? Separalas en tres grupos: lo que trae ventas, lo que podría hacer otra persona y lo que no haría falta hacer. Decime cuál soltarías primero."
+    },
+    {
+     "t": "Lo que dejo a medias",
+     "etiqueta": "TIEMPO Y PLATA",
+     "prompt": "Hacé la lista de los proyectos que empecé con vos y nunca terminé. ¿Qué tienen en común? Elegí uno solo que valga la pena retomar y decime por qué los otros hay que cerrarlos."
+    },
+    {
+     "t": "Lo que hago bien y no cobro",
+     "etiqueta": "TIEMPO Y PLATA",
+     "prompt": "¿Qué sé hacer que a mí me parece fácil y otros pagarían por resolver? Dame tres ejemplos que salgan de lo que hablamos y, para cada uno, cómo lo ofrecería en una frase."
+    },
+    {
+     "t": "Si fueras mi competencia",
+     "etiqueta": "PUNTOS CIEGOS",
+     "prompt": "Ponete en el lugar de alguien que compite conmigo y conoce todo lo que te conté. ¿Por dónde me ganaría en los próximos seis meses? Dame tres movimientos concretos y qué tendría que hacer yo para frenar cada uno."
+    },
+    {
+     "t": "La charla pendiente",
+     "etiqueta": "PUNTOS CIEGOS",
+     "prompt": "¿Qué conversación de trabajo estoy evitando, con un socio, un cliente o alguien de mi equipo? Ayudame a empezarla: escribime las primeras tres frases, directas y sin atacar."
+    },
+    {
+     "t": "Una sola prioridad",
+     "etiqueta": "EL CIERRE",
+     "prompt": "Con todo lo de este chat, elegí la única cosa que, si la arreglo en 30 días, más cambia mi negocio. Armame el plan: qué hago cada semana, cómo mido que avanzo y qué tengo que dejar de hacer para que entre. Que el primer paso me lleve menos de una hora."
+    }
+   ],
+   "atajo_titulo": "Si te dice que no te conoce",
+   "atajo": "No tenés historial mío, así que conoceme ahora. Haceme diez preguntas sobre mi negocio y cómo decido, de a una, esperando mi respuesta antes de seguir. Cuando termines, decime cinco cosas que dedujiste de mí y que no te dije, sin suavizarlo, y la única que más me está frenando.",
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Una cuenta de ChatGPT con la memoria prendida",
+     "Gratis"
+    ],
+    [
+     "Tiempo, sin nadie al lado",
+     "30 min"
+    ]
+   ],
+   "tips": [
+    [
+     "Son deducciones de una IA,",
+     "no un diagnóstico. Lo que no te cierre, descartalo."
+    ],
+    [
+     "Pedile pruebas.",
+     "Si una respuesta te suena genérica, contestale: «¿en qué te basás?»."
+    ],
+    [
+     "Repetilo en tres meses",
+     "y compará las respuestas con las de hoy."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés tomar mejores decisiones con IA?",
+   "bajada": "Contame qué decisión te está trabando y vemos cómo la IA te puede ayudar en tu negocio.",
+   "wa_interes": "usar la IA para decidir mejor en mi negocio"
+  },
+  "portada": {
+   "titulo_html": "El flujo <em>de preguntas</em>",
+   "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
+   "tipo": "GUÍA GRATIS · PDF"
+  }
+ }
+}
