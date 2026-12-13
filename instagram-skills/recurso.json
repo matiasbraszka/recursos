@@ -1,38 +1,38 @@
 {
  "slug": "instagram-skills",
  "tipo": "Guía gratis · PDF",
- "titulo": "Las 13 skills de Claude para Instagram",
+ "titulo": "Conectá Claude a tu Instagram",
  "resaltar": "Instagram",
- "bajada": "La guía para instalar todas las skills, gratis, y cómo usarlas en tu cuenta en el orden que rinde.",
+ "bajada": "La conexión paso a paso, las 13 skills para instalar y los prompts para que te lleve la cuenta.",
  "puntos": [
-  "El repositorio gratis y las 3 formas de instalarlo",
-  "Qué hace cada una de las 13 skills y el archivo de tu voz",
-  "En qué orden usarlas la primera semana"
+  "Cómo conectar Claude a tu cuenta en 5 minutos, gratis",
+  "Las 13 skills: qué hace cada una y cómo instalarlas",
+  "Los prompts para publicar, programar y responder comentarios"
  ],
  "archivo": "E:\\lead-magnets\\propios\\ig\\instagram-skills.pdf",
  "boton": "Descargar la guía gratis",
  "portada": "E:\\lead-magnets\\propios\\ig\\portada.jpg",
- "cta_titulo": "¿Querés tu Instagram en automático?",
+ "cta_titulo": "¿Querés que te lo deje armado?",
  "cta_bajada": "Yo llevo mis cuentas con sistemas así. Si querés armarlo en la tuya, con tu voz y tu rubro, escribime por WhatsApp y lo vemos juntos.",
  "wa_interes": "armar mi Instagram con Claude en automático",
  "contenido": {
   "carpeta": "E:/lead-magnets/web/instagram-skills",
   "slug": "instagram-skills",
   "tema": "Instagram con Claude",
-  "titulo": "Las 13 skills de Claude para Instagram",
+  "titulo": "Conectá Claude a tu Instagram",
   "resaltar": "Instagram",
-  "bajada": "La guía para instalar todas las skills, gratis, y cómo usarlas en tu cuenta en el orden que rinde.",
+  "bajada": "La conexión paso a paso, las 13 skills para instalar y los prompts para que te lleve la cuenta.",
   "puntos": [
-   "El repositorio gratis y las 3 formas de instalarlo",
-   "Qué hace cada una de las 13 skills y el archivo de tu voz",
-   "En qué orden usarlas la primera semana"
+   "Cómo conectar Claude a tu cuenta en 5 minutos, gratis",
+   "Las 13 skills: qué hace cada una y cómo instalarlas",
+   "Los prompts para publicar, programar y responder comentarios"
   ],
   "p1": {
    "opciones": [
     {
-     "k": "Día 1",
-     "t": "Un perfil que convierte",
-     "p": "Con nota de 1 a 100 y reescrito en orden de importancia."
+     "k": "Hoy",
+     "t": "Claude conectado a tu cuenta",
+     "p": "Publica, programa, lee tus números y responde tus comentarios desde el chat."
     },
     {
      "k": "Día 2",
@@ -45,8 +45,17 @@
      "p": "Reels, carruseles, descripciones y respuestas escritos con tu voz, sin olor a IA."
     }
    ],
-   "h2": "De la instalación a tu <em>primera semana</em>",
+   "h2": "De la conexión a tu <em>primera semana</em>",
    "pasos": [
+    {
+     "t": "Conectá Claude a tu Instagram",
+     "p": "Claude no entra solo a Instagram: necesita un conector, que usa la API oficial de Meta.<br><b>1)</b> Pasá tu cuenta a profesional (creador o empresa), es gratis.<br><b>2)</b> Creá una cuenta en <b>Upload-Post</b> y conectá tu Instagram.<br><b>3)</b> En Claude entrá a Personalizar → Conectores, buscá Upload-Post y tocá Conectar. Si no aparece, agregalo como conector personalizado con el link que está en los prompts.<br><b>4)</b> En el chat, tocá el + y prendé el conector.",
+     "ok": "le preguntás por tu última publicación y te contesta con los datos reales."
+    },
+    {
+     "t": "Elegí el conector que te sirve",
+     "p": "<b>Upload-Post</b> publica, programa, lee tus números y también responde comentarios y mensajes; el plan gratis trae 10 publicaciones por mes. <b>Metricool</b> publica, programa y lee tus números, con 20 publicaciones programadas por mes en el plan gratis, pero desde Claude no responde comentarios. Con uno alcanza."
+    },
     {
      "t": "Instalá las 13 skills",
      "p": "Es un repositorio gratis y abierto (licencia MIT) para que Claude te lleve la cuenta: reels, carruseles, historias, descripciones, comentarios, mensajes y análisis. Elegí una de las 3 formas de instalarlo (están más abajo, listas para copiar). Con Claude Code las aprovechás completas; sin Claude Code también funcionan, pegando el SKILL.md de cada una en un chat.",
@@ -68,23 +77,31 @@
     },
     {
      "t": "Día 3 · La semana",
-     "p": "<b>/ig-plan</b> con esas ideas: qué subir cada día, en qué formato, cuándo y con qué cuentas interactuar."
+     "p": "<b>/ig-plan</b> con esas ideas: qué subir cada día, en qué formato, cuándo y con qué cuentas interactuar. Con el conector prendido, pedile que te la deje programada."
     },
     {
      "t": "Días 4 a 7 · Producir y responder",
-     "p": "<b>/ig-reel</b> (3 ganchos de 26 fórmulas con puntaje, guion, texto en pantalla y tiempos) y <b>/ig-carousel</b> (la portada que hace deslizar, el texto de cada lámina y los archivos 1080×1350). Antes de publicar, <b>/ig-caption</b> (te muestra los 125 caracteres que se ven antes del «más») y <b>/ig-human</b> (saca lo que suena a IA). Para responder, <b>/ig-reply</b> (tus comentarios, ordenados por prioridad) y <b>/ig-dm</b> (la entrega por palabra clave, el primer mensaje y dos seguimientos)."
+     "p": "<b>/ig-reel</b> (3 ganchos de 26 fórmulas con puntaje, guion, texto en pantalla y tiempos) y <b>/ig-carousel</b> (la portada que hace deslizar, el texto de cada lámina y los archivos 1080×1350). Antes de publicar, <b>/ig-caption</b> (te muestra los 125 caracteres que se ven antes del «más») y <b>/ig-human</b> (saca lo que suena a IA). Para responder, <b>/ig-reply</b> (tus comentarios, ordenados por prioridad) y <b>/ig-dm</b> (la entrega por palabra clave, el primer mensaje y dos seguimientos). Cuando te guste cómo quedó, decile que lo publique o que lo responda."
     },
     {
      "t": "Las 4 que sumás después",
      "p": "<b>/ig-story</b>: la secuencia diaria de historias y qué sticker usar para cada objetivo. <b>/ig-comment</b>: comentarios en publicaciones de otros, según el tipo de post, nunca genéricos.<b>/ig-repurpose</b>: un video, podcast o newsletter convertido en una semana de reels y carruseles. <b>/ig-audit</b>: análisis de lo que ya publicaste, qué funcionó de verdad y por qué."
     }
    ],
-   "aviso": "<b>Ojo:</b> las skills están escritas en inglés, pero le hablás en castellano y te responde en castellano. Y sin tu voice.md todo va a sonar a IA: armalo antes de producir."
+   "aviso": "<b>Ojo con tres cosas:</b> pedile siempre que te muestre el texto antes de publicar o responder, porque lo que manda sale en el momento. Para comentar en cuentas de otros, <b>/ig-comment</b> te escribe el comentario y lo pegás vos: Instagram no permite automatizarlo. Y sin tu voice.md todo va a sonar a IA, así que armalo antes de producir. Las skills están en inglés, pero le hablás en castellano y te responde en castellano."
   },
   "p2": {
-   "h1": "Los comandos, <em>listos para copiar</em>",
-   "sub": "Elegí una sola forma de instalar (1, 2 o 3) y después usá los prompts. Lo que está entre [corchetes] lo cambiás vos.",
+   "h1": "Todo, <em>listo para copiar</em>",
+   "sub": "Primero la conexión, después las skills (elegí una sola forma de instalarlas) y al final los prompts. Lo que está entre [corchetes] lo cambiás vos.",
    "pasos": [
+    {
+     "t": "El link del conector (si no lo encontrás en la lista)",
+     "prompt": "https://mcp.upload-post.com/mcp"
+    },
+    {
+     "t": "Probar la conexión",
+     "prompt": "Mirá mi cuenta de Instagram conectada y decime cuál fue mi publicación con más alcance del último mes y por qué creés que funcionó. No publiques ni respondas nada."
+    },
     {
      "t": "Instalar · la más fácil: pegale esto a Claude",
      "prompt": "https://github.com/Jakeschincariol/instagram-agent-skill\n\nInstalá esta skill y confirmá que /ig-reel funciona."
@@ -102,6 +119,14 @@
      "prompt": "escribí mi voice.md a partir de estos"
     },
     {
+     "t": "Responder los comentarios",
+     "prompt": "/ig-reply Leé los comentarios nuevos de mi última publicación de Instagram. Ordenalos por prioridad y escribime una respuesta para cada uno con mi voz.\nMostrame la lista y esperá mi OK antes de responder."
+    },
+    {
+     "t": "Dejar la semana programada",
+     "prompt": "/ig-plan Mi rubro es [tu rubro] y quiero publicar [3] veces por semana. Armame la semana: qué va cada día, en qué formato y a qué hora.\nCuando te dé el OK y te pase los archivos, dejá todo programado en mi Instagram."
+    },
+    {
      "t": "Para arrancar hoy",
      "prompt": "/ig-viral Mi rubro es [tu rubro]. Estas son 10 cuentas que sigo: [@cuenta1 ...].\nDecime qué formatos y ganchos les están funcionando y armá mi archivo de ideas."
     }
@@ -113,8 +138,16 @@
      "Gratis"
     ],
     [
+     "Upload-Post",
+     "Gratis hasta 10 publicaciones por mes"
+    ],
+    [
+     "Metricool (la otra opción)",
+     "Gratis hasta 20 programadas por mes"
+    ],
+    [
      "Claude",
-     "Usa tu plan"
+     "Usa tu plan; el gratis permite un conector personalizado"
     ]
    ],
    "tips": [
@@ -137,10 +170,18 @@
     "t": "Descargar las 13 skills (GitHub)",
     "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
     "nota": "Repositorio gratis y abierto (licencia MIT), con casi 13 mil estrellas."
+   },
+   {
+    "t": "Crear la cuenta en Upload-Post",
+    "url": "https://app.upload-post.com"
+   },
+   {
+    "t": "Ver la opción Metricool",
+    "url": "https://metricool.com/connect-claude-to-instagram/"
    }
   ],
   "cta": {
-   "titulo": "¿Querés tu Instagram en automático?",
+   "titulo": "¿Querés que te lo deje armado?",
    "bajada": "Yo llevo mis cuentas con sistemas así. Si querés armarlo en la tuya, con tu voz y tu rubro, escribime por WhatsApp y lo vemos juntos.",
    "wa_interes": "armar mi Instagram con Claude en automático"
   }
