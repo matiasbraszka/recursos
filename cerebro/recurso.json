@@ -50,7 +50,7 @@
     {
      "t": "Bajá la carpeta",
      "p": "Descargá la plantilla y descomprimila. Adentro hay una carpeta para la empresa, una por área y un archivo por tarea. Son archivos de texto: los abrís con cualquier editor.",
-     "ok": "ves la carpeta cerebro con empresa, ventas, finanzas y operaciones."
+     "ok": "ves la carpeta cerebro con empresa, ventas, finanzas y entregas."
     },
     {
      "t": "Escribí la empresa",
@@ -138,7 +138,7 @@
   "descargas": [
    {
     "t": "Descargar la plantilla de carpetas",
-    "nota": "Un ZIP con 14 archivos de texto: la empresa, cinco tareas para completar, un ejemplo resuelto y los cuatro prompts.",
+    "nota": "Un ZIP con 15 archivos de texto: la empresa, seis tareas para completar, un ejemplo resuelto y los cuatro prompts.",
     "url": "cerebro-de-tu-empresa.zip"
    },
    {
