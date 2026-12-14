@@ -1,0 +1,226 @@
+{
+ "slug": "claude-code-configurado",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Code configurado con las 15 recomendaciones de su creador",
+ "resaltar": "las 15 recomendaciones de su creador",
+ "bajada": "Un prompt que pegás una sola vez: te hace 5 preguntas sobre tu negocio y deja armadas las reglas, los permisos, los comandos y los agentes que recomienda Boris Cherny, el ingeniero que creó Claude Code.",
+ "puntos": [
+  "El prompt completo, listo para copiar y pegar",
+  "Las 15 recomendaciones explicadas en simple, con la frase original de cada una",
+  "Cómo instalarlo y comprobar que quedó bien"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/claude-code-configurado/portada.jpg",
+ "wa_interes": "configurar Claude Code en mi negocio",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp, contame qué tarea te quita más tiempo y vemos cómo armarla con Claude.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/claude-code-configurado",
+  "slug": "claude-code-configurado",
+  "tema": "Claude Code",
+  "titulo": "Claude Code configurado con las 15 recomendaciones de su creador",
+  "resaltar": "las 15 recomendaciones de su creador",
+  "bajada": "Un prompt que pegás una sola vez: te hace 5 preguntas sobre tu negocio y deja armadas las reglas, los permisos, los comandos y los agentes que recomienda Boris Cherny, el ingeniero que creó Claude Code.",
+  "puntos": [
+   "El prompt completo, listo para copiar y pegar",
+   "Las 15 recomendaciones explicadas en simple, con la frase original de cada una",
+   "Cómo instalarlo y comprobar que quedó bien"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Las reglas",
+     "t": "Claude sabe cómo trabajás",
+     "p": "Un archivo CLAUDE.md con tu contexto, tus límites y una lista de errores que no se repiten."
+    },
+    {
+     "k": "Los comandos",
+     "t": "Tus tareas con una palabra",
+     "p": "/verificar, /examen, /cierre y uno más por cada tarea que hacés todos los días."
+    },
+    {
+     "k": "El equipo",
+     "t": "Alguien que revisa antes",
+     "p": "Un agente revisor y uno investigador, los dos de solo lectura."
+    }
+   ],
+   "h2": "Cómo instalarlo, <em>en 4 pasos</em>",
+   "pasos": [
+    {
+     "t": "Abrí Claude Code en la carpeta de tu proyecto",
+     "p": "Puede ser un proyecto de programación o la carpeta donde tenés los archivos de tu negocio. Si nunca lo instalaste, abajo tenés la página oficial.",
+     "ok": "Claude Code te muestra el nombre de esa carpeta."
+    },
+    {
+     "t": "Pegá el prompt entero",
+     "p": "Copialo con el botón y mandalo sin cambiarle nada. Primero mira qué tenés armado y no pisa nada de eso.",
+     "ok": "te hace las 5 preguntas en un solo mensaje."
+    },
+    {
+     "t": "Contestá con ejemplos reales",
+     "p": "Qué hacés, qué repetís, cómo se sabe que algo quedó bien, qué no puede hacer sin permiso y qué herramientas usás. Después te muestra qué va a crear: si te cierra, escribí «dale».",
+     "ok": "empieza a crear los archivos."
+    },
+    {
+     "t": "Aceptá los permisos y revisá la tabla",
+     "p": "Al escribir en la carpeta <b>.claude</b> te va a pedir permiso en pantalla: es una protección normal, aceptalo. Al final te deja una tabla con las 15 recomendaciones y dónde quedó cada una.",
+     "ok": "cerrás Claude Code, lo volvés a abrir y al escribir / aparecen tus comandos nuevos."
+    }
+   ],
+   "aviso": "<b>Un dato al día:</b> en enero de 2026 Boris decía que casi siempre arrancaba en modo plan. En junio de 2026 contó que con los modelos nuevos ya no lo necesita. Por eso el prompt pide plan solo cuando la tarea es grande o se puede entender de dos maneras."
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El prompt <em>completo</em>",
+    "sub": "Pegalo una sola vez por proyecto. Lo probamos con una agencia chica de ejemplo antes de publicarlo.",
+    "texto": "Vas a dejar configurado mi Claude Code con las 15 recomendaciones de Boris Cherny, el ingeniero que lo creó. Trabajá en la carpeta donde estás parado. No me expliques la teoría: configurá, comprobá y mostrame cómo quedó. Hablame en español simple, sin tecnicismos; si usás uno, explicalo en la misma frase.\n\n=== 1. ANTES DE TOCAR NADA ===\n\nMirá qué hay en esta carpeta: CLAUDE.md, la carpeta .claude (settings.json, skills, agents), .mcp.json y si usa git. Lo que ya exista no lo pises: sumale lo que falta y después mostrame qué cambiaste.\n\nHaceme estas 5 preguntas juntas, en un solo mensaje, y esperá mi respuesta:\n1. ¿Qué es este proyecto o negocio y qué querés lograr con Claude?\n2. ¿Qué tareas hacés más de una vez por día?\n3. ¿Cómo te das cuenta de que un trabajo quedó bien?\n4. ¿Qué no tengo que hacer nunca sin tu permiso?\n5. ¿Qué herramientas usás todos los días (correo, Drive, CRM, planillas, base de datos)?\nSi una respuesta es vaga, pedime un ejemplo real. Después mostrame en 10 líneas qué vas a crear y esperá mi «dale». Avisame que, al escribir en la carpeta .claude, Claude Code me va a pedir permiso en pantalla y que lo tengo que aceptar.\n\n=== 2. EL ARCHIVO CLAUDE.md ===\n\nEscribí CLAUDE.md en la raíz, de 80 líneas como máximo, con estas cuatro partes:\n\nCONTEXTO: qué es el proyecto, qué quiero lograr y cómo se sabe que algo quedó bien. Sale de mis respuestas, no inventes nada.\n\nCÓMO TRABAJAMOS: estas reglas, adaptadas a mi caso:\n- Planificar: si la tarea es grande o se puede entender de dos maneras, primero acordamos el plan y después la hacés completa. Si es chica, hacela directo. Si algo se tuerce, frená y volvé a planificar en vez de insistir.\n- Segunda opinión: antes de ejecutar un plan grande, pasáselo al agente «revisor» para que le busque los errores.\n- Comprobar: nunca digas «listo» sin haberlo comprobado. Corré la prueba, abrí el archivo o mirá el resultado, y mostrame la evidencia.\n- Aprender: cada vez que te corrija, agregá la regla en LECCIONES para no repetir el error.\n- Delegar: las búsquedas largas y las tareas aisladas van a subagentes, así esta conversación queda limpia.\n- Rigor: si una solución sale mediocre, no la emparches. Descartala y hacela de nuevo con todo lo que aprendiste.\n- El qué, no el cómo: yo te digo el resultado que quiero y vos elegís el camino. Si me falta un dato importante, preguntalo antes de empezar.\n- Repetidas: si te pido lo mismo por segunda vez en un día, proponeme guardarlo como comando.\n\nLÍMITES: lo que respondí en la pregunta 4, más borrar, publicar, pagar o escribirle a un tercero. Siempre con mi permiso.\n\nLECCIONES: arranca vacía, con una línea por error y la fecha.\n\n=== 3. PERMISOS ===\n\nEn .claude/settings.json dejá aprobado de antemano solo lo que es seguro: leer, buscar y mirar el estado del proyecto. Lo que borra, publica o gasta va en la lista «ask», para que me preguntes siempre (editar los archivos del proyecto no va ahí). La lectura de archivos con claves (.env y parecidos) va en la lista «deny», bloqueada. No uses el modo que saltea todos los permisos. Sumá la línea \"outputStyle\": \"Explanatory\", para que me cuentes el porqué de lo que hacés. Usá solo opciones que existan en la documentación oficial de Claude Code, no inventes ninguna.\n\n=== 4. COMANDOS PROPIOS ===\n\nCreá cada uno en .claude/skills/<nombre>/SKILL.md, con su nombre y una descripción de cuándo se usa:\n- /verificar: comprueba el último trabajo de punta a punta según mi respuesta 3 y me muestra la evidencia.\n- /examen: me hace hasta 5 preguntas difíciles sobre lo que estamos por entregar y no lo da por bueno hasta que las contestemos.\n- /cierre: al final de la sesión busca lo duplicado o lo que sobra, me lo propone para limpiar y anota las lecciones del día en CLAUDE.md.\n- Uno más por cada tarea que nombré en la pregunta 2, con sus pasos.\n\n=== 5. AGENTES ===\n\nCreá dos en .claude/agents/, los dos de solo lectura (herramientas Read, Glob y Grep; el investigador suma WebSearch y WebFetch):\n- revisor: lee un plan o un trabajo como si fuera un experto exigente y devuelve solo los problemas reales, del más grave al más leve.\n- investigador: busca en archivos o en la web y vuelve con la conclusión en pocas líneas.\n\n=== 6. HERRAMIENTAS Y TRABAJO EN PARALELO ===\n\nDe las herramientas de mi respuesta 5, decime cuáles se pueden conectar a Claude Code y el paso para cada una. Primero fijate si está en los conectores de mi cuenta de Claude (claude.ai, Configuración, Conectores), que también funcionan en Claude Code; si no, buscala en la documentación oficial. Si no encontrás el paso, decímelo: no inventes nombres de programas. No conectes ninguna por tu cuenta ni me pidas claves por el chat.\n\nSi la carpeta usa git, mostrame cómo abrir de 3 a 5 sesiones a la vez con «claude --worktree nombre», para que no se pisen. Si no usa git, decime cómo separar el trabajo en carpetas.\n\n=== 7. COMPROBÁ Y ENTREGÁ ===\n\nVerificá que los archivos existan, que settings.json sea válido y que CLAUDE.md no pase las 80 líneas. Después mostrame una tabla con las 15 recomendaciones: cuál es, en qué archivo quedó y cómo la uso. Las 15 son: planificar, comprobar, memoria viva, trabajar en paralelo, subagentes, comandos propios, rigor, permisos seguros, herramientas conectadas, segunda opinión del plan, examen antes de entregar, limpieza al cerrar, decir el qué y no el cómo, pedidos detallados y explicar el porqué.\n\nPara los pedidos detallados, recordame que puedo dictar por voz en vez de escribir. Si algo no lo pudiste dejar hecho, decímelo con todas las letras. Terminá con un solo pedido de ejemplo, sacado de mis tareas, para que lo pruebe ahora."
+   },
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude Code",
+     "con un plan pago de Claude"
+    ],
+    [
+     "Una carpeta",
+     "con tu proyecto o tus archivos"
+    ],
+    [
+     "Git",
+     "opcional, para trabajar en paralelo"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por /verificar.",
+     "Es el consejo que Boris señala como el más importante."
+    ],
+    [
+     "Corregilo y pedile que lo anote.",
+     "Así LECCIONES crece con tus casos reales."
+    ],
+    [
+     "Una vez por proyecto.",
+     "Si cambiás de carpeta, pegalo de nuevo ahí: las respuestas van a ser otras."
+    ]
+   ]
+  },
+  "consejos_nombre": "Las 15 recomendaciones",
+  "consejos_t": "Las 15 recomendaciones, <em>una por una</em>",
+  "consejos_sub": "Salen de dos hilos que Boris Cherny publicó en X en enero de 2026. Las del segundo las juntó de su equipo. Abajo de cada una está su frase original, en inglés.",
+  "consejos": [
+   {
+    "t": "Planificá antes de ejecutar",
+    "p": "Para una tarea grande, primero acordás el plan y después lo dejás hacerla entera.",
+    "cita": "A good plan is really important!",
+    "fecha": "02/01/2026"
+   },
+   {
+    "t": "Dale cómo comprobar su trabajo",
+    "p": "Es el que él marca como el más importante: si Claude puede revisar lo que hizo, el resultado mejora mucho.",
+    "cita": "Give Claude a way to verify its work.",
+    "fecha": "02/01/2026"
+   },
+   {
+    "t": "Convertí CLAUDE.md en memoria viva",
+    "p": "Cada corrección termina anotada en ese archivo, para no repetirla.",
+    "cita": "Update your CLAUDE.md so you don't make that mistake again.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Trabajá en paralelo",
+    "p": "De 3 a 5 sesiones a la vez, cada una en su copia del proyecto. Es el consejo número uno de su equipo.",
+    "cita": "It's the single biggest productivity unlock.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Delegá en subagentes",
+    "p": "Las tareas aisladas van a otro agente y tu conversación queda limpia.",
+    "cita": "Offload individual tasks to subagents.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Guardá lo repetido como comando",
+    "p": "Si lo hacés más de una vez por día, se vuelve un comando tuyo.",
+    "cita": "If you do something more than once a day, turn it into a skill or command.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Exigí rigor, no parches",
+    "p": "Ante una solución mediocre, que la descarte y la haga bien con lo que ya sabe.",
+    "cita": "Knowing everything you know now, scrap this and implement the elegant solution.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Aprobá de antemano solo lo seguro",
+    "p": "Él no saltea los permisos: deja aprobado lo que sabe que no rompe nada.",
+    "cita": "I use /permissions to pre-allow common bash commands that I know are safe.",
+    "fecha": "02/01/2026"
+   },
+   {
+    "t": "Conectale tus herramientas",
+    "p": "Claude busca en Slack, consulta datos y lee errores por él.",
+    "cita": "Claude Code uses all my tools for me.",
+    "fecha": "02/01/2026"
+   },
+   {
+    "t": "Pedí una segunda opinión del plan",
+    "p": "Un Claude escribe el plan y otro lo revisa como si fuera un experto.",
+    "cita": "They spin up a second Claude to review it as a staff engineer.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Hacé que te tome examen",
+    "p": "Antes de entregar, que Claude te cuestione o te demuestre que funciona.",
+    "cita": "Prove to me this works.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Limpiá al cerrar cada sesión",
+    "p": "Un comando que al final busca lo duplicado y lo elimina.",
+    "cita": "Run it at the end of every session to find and kill duplicated code.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Decile el qué, no el cómo",
+    "p": "Le pasan el problema y lo dejan resolver.",
+    "cita": "Don't micromanage how.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Escribí pedidos detallados, o dictalos",
+    "p": "Cuanto más específico el pedido, mejor el resultado. Con la voz das más detalle.",
+    "cita": "The more specific you are, the better the output.",
+    "fecha": "31/01/2026"
+   },
+   {
+    "t": "Pedile que te explique el porqué",
+    "p": "Con el estilo «Explanatory» aprendés mientras trabaja.",
+    "cita": "Have Claude explain the why behind its changes.",
+    "fecha": "31/01/2026"
+   }
+  ],
+  "descargas": [
+   {
+    "t": "Instalar Claude Code",
+    "url": "https://code.claude.com/docs/en/quickstart",
+    "nota": "Página oficial de Anthropic."
+   },
+   {
+    "t": "Leer el hilo de Boris Cherny (02/01/2026)",
+    "url": "https://x.com/bcherny/status/2007179832300581177"
+   },
+   {
+    "t": "Leer el hilo de su equipo (31/01/2026)",
+    "url": "https://x.com/bcherny/status/2017742741636321619",
+    "nota": "Los dos están en inglés."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés esto funcionando en tu negocio?",
+   "bajada": "Escribime por WhatsApp, contame qué tarea te quita más tiempo y vemos cómo armarla con Claude.",
+   "wa_interes": "configurar Claude Code en mi negocio"
+  }
+ }
+}

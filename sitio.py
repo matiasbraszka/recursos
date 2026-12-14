@@ -189,6 +189,9 @@ def contenido(c: dict, d: Path, extra: list = None) -> tuple:
     if pc:
         blq.append(("prompt", "El prompt completo", f'<h2>{pc.get("t", "El prompt completo")}</h2>'
                     + (f'<p class="sub">{pc["sub"]}</p>' if pc.get("sub") else "") + caja("Prompt completo", pc["texto"])))
+    if c.get("consejos"):  # lista con la frase original: [{"t", "p", "cita", "fecha"}]
+        it = "".join(f'<div class="pa"><span class="k">{i + 1}</span><h3>{x["t"]}</h3><p>{x["p"]}</p><p class="ok" lang="en">«{e(x["cita"])}» · {x["fecha"]}</p></div>' for i, x in enumerate(c["consejos"]))
+        blq.append(("consejos", c.get("consejos_nombre", "Los consejos"), f'<h2>{c.get("consejos_t", "Los consejos")}</h2><p class="sub">{c.get("consejos_sub", "")}</p><div class="linea">{it}</div>'))
     if b.get("pasos"):
         uno = "".join(caja(f'{i + 1} · {_sin_tags(p["t"])}', p["prompt"]) for i, p in enumerate(b["pasos"]))
         blq.append(("de-a-uno", "De a uno" if pc else "Los prompts", f'<h2>{b.get("h1", "Copiá y pegá")}</h2>'
