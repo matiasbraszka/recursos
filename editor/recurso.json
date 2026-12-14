@@ -3,11 +3,12 @@
  "tipo": "Guía gratis · PDF + skills",
  "titulo": "Claude Code edita tus videos",
  "resaltar": "edita tus videos",
- "bajada": "El paso a paso que uso para editar mis reels con Claude Code: la carpeta, las 5 skills y los prompts, listos para copiar.",
+ "bajada": "El paso a paso que uso para editar mis videos con Claude Code: tu branding, las 5 skills, los prompts y tu propio motor de edición, listos para copiar.",
  "puntos": [
   "Cómo instalar Claude Code de escritorio y ordenar la carpeta de trabajo",
   "Las 5 skills (subtítulos, animaciones, escenas, audio y análisis de referencias) y un prompt para instalarlas todas",
-  "Cómo definir tu estilo con 5 videos y el prompt final para editar cada reel"
+  "Cómo crear tu branding y definir tu estilo con 5 videos",
+  "El prompt para editar cada video y el que guarda tu estilo como motor de edición"
  ],
  "archivo": "E:/lead-magnets/propios/editor/claude-code-edita-tus-videos.pdf",
  "boton": "Descargar la guía gratis",
@@ -21,11 +22,12 @@
   "tema": "edición de video",
   "titulo": "Claude Code edita tus videos",
   "resaltar": "edita tus videos",
-  "bajada": "El paso a paso que uso para editar mis reels con Claude Code: la carpeta, las 5 skills y los prompts, listos para copiar.",
+  "bajada": "El paso a paso que uso para editar mis videos con Claude Code: tu branding, las 5 skills, los prompts y tu propio motor de edición, listos para copiar.",
   "puntos": [
    "Cómo instalar Claude Code de escritorio y ordenar la carpeta de trabajo",
    "Las 5 skills (subtítulos, animaciones, escenas, audio y análisis de referencias) y un prompt para instalarlas todas",
-   "Cómo definir tu estilo con 5 videos y el prompt final para editar cada reel"
+   "Cómo crear tu branding y definir tu estilo con 5 videos",
+   "El prompt para editar cada video y el que guarda tu estilo como motor de edición"
   ],
   "p1": {
    "opciones": [
@@ -35,17 +37,17 @@
      "p": "Claude Code de escritorio y una carpeta ordenada donde no se mezcla nada."
     },
     {
-     "k": "Pasos 3 y 4",
+     "k": "Pasos 3 a 5",
      "t": "Un editor con tu estilo",
-     "p": "Cinco skills instaladas y un estilo.md con tus reglas, con números concretos."
+     "p": "Cinco skills instaladas, tu branding y un estilo.md con tus reglas, con números concretos."
     },
     {
-     "k": "Paso 5",
-     "t": "Cada reel con un prompt",
-     "p": "Subís los brutos, pegás el prompt final y revisás el resultado antes de exportar."
+     "k": "Pasos 6 y 7",
+     "t": "Tu motor de edición",
+     "p": "Editás con un prompt, das feedback y, cuando te gusta, queda guardado para todos los que vienen."
     }
    ],
-   "h2": "Los 5 pasos, en este orden",
+   "h2": "Los 7 pasos, en este orden",
    "pasos": [
     {
      "t": "Instalá Claude Code de escritorio, no el del navegador",
@@ -62,14 +64,24 @@
      "ok": "Claude te confirma con una lista que las 5 skills quedaron disponibles."
     },
     {
+     "t": "Creá tu branding",
+     "p": "Colores, tipografías y un logo que de verdad te representen. Son unos 20 minutos y se hace una sola vez: Claude te pregunta, te muestra tres caminos y vos elegís. Queda guardado en <b>referencias/marca.md</b> y todos tus videos salen con esa misma cara. Si ya tenés tu marca, pasale el manual y pedile que arme ese archivo.",
+     "ok": "abriste referencias/marca.html y lo que ves te representa."
+    },
+    {
      "t": "Definí tu estilo con 5 videos",
      "p": "Claude no sabe qué es «lindo» para vos. Le mostrás cinco videos (tuyos si ya tenés una estética; si no, de cuentas que te gusten y del mismo tipo de video que vas a hacer) y él escribe las reglas en <b>referencias/estilo.md</b>: cada cuánto corta, cómo son los subtítulos, qué animaciones y qué música. Cinco alcanza: con menos copia de más a un solo video; con más de ocho, el estilo se vuelve un promedio sin gracia.",
      "ok": "leíste el resumen de 10 líneas y te representa. Si algo no («no quiero tantos zooms»), pedile que corrija el estilo.md."
     },
     {
      "t": "Subí los brutos y pegá el prompt final",
-     "p": "Copiá las tomas en <b>material grabado/&lt;nombre-del-video&gt;/</b> y pegá el prompt final. Para revisar: mirá el video entero una vez, con sonido, como en el celular; pedí cambios concretos («el subtítulo del segundo 12 tapa el gráfico»); y lo que corrijas dos veces, que lo agregue al estilo.md.",
+     "p": "Copiá las tomas en <b>material grabado/&lt;nombre-del-video&gt;/</b> y pegá el prompt final. El secreto está en el feedback: decile qué te gusta, qué no y qué cambiarías. Para revisar: mirá el video entero una vez, con sonido, como en el celular; pedí cambios concretos («el subtítulo del segundo 12 tapa el gráfico»); y lo que corrijas dos veces, que lo agregue al estilo.md.",
      "ok": "el video terminado está en resultados/&lt;nombre-del-video&gt;/final.mp4 y lo aprobaste mirándolo en el celular."
+    },
+    {
+     "t": "Guardá tu motor de edición",
+     "p": "Cuando un video te guste de verdad, no empieces de cero con el siguiente. Pegá el prompt «Guardar tu motor de edición» y Claude convierte esa edición en piezas que se reutilizan, con tus correcciones adentro. Los próximos reels o videos de YouTube salen fieles a ese estilo.",
+     "ok": "le pedís «editá este video con mi motor» y sale con tu estilo sin explicarle nada."
     }
    ],
    "aviso": "<b>Ojo:</b> el error más común es pedirle «editalo lindo». Antes de editar, definí el estilo con cinco videos: ese estilo.md es lo que hace que cada video salga más rápido que el anterior.",
@@ -77,11 +89,15 @@
   },
   "p2": {
    "h1": "Los prompts y las skills, <em>textuales</em>",
-   "sub": "Los tres prompts en el orden en que se usan y las tres skills del paquete completas, por si preferís crearlas a mano en .claude/skills/&lt;nombre&gt;/SKILL.md.",
+   "sub": "Los cinco prompts en el orden en que se usan y las tres skills del paquete completas, por si preferís crearlas a mano en .claude/skills/&lt;nombre&gt;/SKILL.md.",
    "pasos": [
     {
      "t": "Instalar todo de una vez",
      "prompt": "Quiero usar esta carpeta para editar reels. Hacé esto en orden y avisame si algo falla:\n1. Revisá si tengo ffmpeg, Python 3.10+ y Node.js 22+. Instalá lo que falte\n   (en Windows con winget, en Mac con brew) y faster-whisper con pip.\n2. Descomprimí skills-editor.zip y copiá subtitulos-reels, audio-sfx e\n   instagram-analyzer a .claude/skills/ dentro de esta carpeta.\n3. Instalá las skills oficiales: npx skills add remotion-dev/skills\n   y npx skills add heygen-com/hyperframes\n4. Confirmá con una lista que las 5 skills quedaron disponibles."
+    },
+    {
+     "t": "Crear tu branding",
+     "prompt": "Quiero crear mi branding para usarlo en todos mis videos.\n1. Antes de diseñar, haceme de a una las preguntas que necesites: a qué\n   me dedico, a quién le hablo, qué quiero transmitir y qué marcas me gustan.\n2. Con mis respuestas, proponeme 3 direcciones distintas. Cada una con\n   paleta (4 colores con su código), 2 tipografías de Google Fonts y un\n   ejemplo de cómo se vería un texto en pantalla.\n3. Cuando elija una, guardala en referencias/marca.md y armá\n   referencias/marca.html: una página con los colores, las tipografías,\n   el logo y ejemplos de uso.\n4. Si todavía no tengo logo, proponeme 3 opciones simples en SVG.\nDesde ahora, todo lo que edites tiene que respetar marca.md."
     },
     {
      "t": "Definir el estilo",
@@ -90,6 +106,10 @@
     {
      "t": "Prompt final: editar un reel",
      "prompt": "Editá el reel de material grabado/[nombre-del-video] siguiendo\nreferencias/estilo.md. Formato 1080x1920, 30 fps.\n1. Transcribí todo y quedate con la mejor toma de cada frase.\n   Cortá silencios, repeticiones y errores.\n2. Que los primeros 3 segundos sean el gancho: arrancá con la frase\n   más fuerte, sin silencio al principio.\n3. Subtítulos con subtitulos-reels.\n4. Animaciones y textos en pantalla con remotion o hyperframes, solo\n   donde refuercen lo que digo (datos, pasos, nombres de herramientas).\n5. Audio con audio-sfx: voz limpia, música de fondo, efectos en cortes.\n6. Antes de exportar, mostrame una hoja de cuadros y la lista de\n   cortes para que la apruebe.\nGuardá el resultado en resultados/[nombre-del-video]/final.mp4"
+    },
+    {
+     "t": "Guardar tu motor de edición",
+     "prompt": "Este video quedó como quiero. Convertilo en mi motor de edición para que\nlos próximos salgan con el mismo estilo:\n1. Guardá en motor/ todo lo que se repite, como piezas que se puedan\n   reutilizar: subtítulos, títulos, transiciones, animaciones y sonido.\n2. Escribí motor/MOTOR.md: qué hace cada pieza, cuándo se usa y qué es\n   lo único que cambia de un video a otro (el texto, las tomas, los datos).\n3. Sumá las correcciones que te hice como reglas, para no repetirlas.\n4. Creá la skill .claude/skills/mi-motor/SKILL.md, para que cuando te pida\n   «editá este video con mi motor» sigas MOTOR.md, marca.md y estilo.md.\nProbalo rehaciendo los primeros 10 segundos de este mismo video."
     },
     {
      "t": "Skill subtitulos-reels (SKILL.md)",
