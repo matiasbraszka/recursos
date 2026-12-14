@@ -1,8 +1,8 @@
 {
  "slug": "futuro",
  "tipo": "Guía gratis · PDF",
- "titulo": "El flujo de preguntas",
- "resaltar": "",
+ "titulo": "ChatGPT te muestra tus dos futuros y tu plan de 30 días",
+ "resaltar": "tus dos futuros",
  "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
  "puntos": [],
  "archivo": "E:\\lead-magnets\\propios\\futuro\\futuro.pdf",
@@ -14,9 +14,9 @@
  "contenido": {
   "carpeta": "E:/lead-magnets/propios/futuro",
   "slug": "futuro",
-  "tema": "El flujo de preguntas",
-  "titulo": "El flujo de preguntas",
-  "titulo_html": "El flujo <em>de preguntas</em>",
+  "tema": "Tus dos futuros con ChatGPT",
+  "titulo": "ChatGPT te muestra tus dos futuros y tu plan de 30 días",
+  "titulo_html": "ChatGPT te muestra <em>tus dos futuros</em>",
   "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
   "p1": {
    "opciones": [
@@ -163,6 +163,7 @@
    "titulo_html": "El flujo <em>de preguntas</em>",
    "bajada": "Lo que tenés que preguntarle a ChatGPT para ver tus dos futuros y decidir mejor en tu negocio.",
    "tipo": "GUÍA GRATIS · PDF"
-  }
+  },
+  "resaltar": "tus dos futuros"
  }
 }
