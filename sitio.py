@@ -147,6 +147,8 @@ FOOTER = ('<footer><img src="/assets/mb-marca-noche.png" alt="Matías Braszka">R
 
 
 def _cta(r, link) -> str:
+    # El CTA va en texto liso: si el recurso trae <em> u otra marca, se saca (Matías 14/12: salía escrito "<em>")
+    r = {**r, **{k: re.sub(r"</?\w+>", "", r[k]) for k in ("cta_titulo", "cta_bajada", "cta_boton") if r.get(k)}}
     return (f'<section class="cta"><p>{e(r.get("cta_titulo", "¿Querés este sistema funcionando en tu negocio?"))}'
             f'<span>{e(r.get("cta_bajada", "Escribime por WhatsApp y lo vemos juntos."))}</span></p>'
             f'<a class="btn prim" href="{e(link)}" target="_blank" rel="noopener">{e(r.get("cta_boton", "Escribime por WhatsApp"))}</a></section>')
