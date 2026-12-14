@@ -1,9 +1,9 @@
 {
  "slug": "escritura-humana",
  "tipo": "Guía gratuita",
- "titulo": "Escritura humana",
- "resaltar": "humana",
- "bajada": "Los dos prompts exactos para que Claude escriba como vos — más el skill listo para copiar y pegar.",
+ "titulo": "Claude escribe como vos, sin sonar a IA",
+ "resaltar": "como vos",
+ "bajada": "Los dos prompts exactos para que Claude deje de sonar a inteligencia artificial, y el skill listo para copiar y pegar.",
  "puntos": [
   "El prompt que lee Wikipedia y lista cada patrón de escritura de IA",
   "El prompt que convierte esos patrones en un skill permanente",
