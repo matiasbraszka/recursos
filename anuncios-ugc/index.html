@@ -88,6 +88,7 @@ if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.quer
 var slug=location.pathname.split('/').filter(Boolean)[0];if(!slug)return;
 var ua=navigator.userAgent||'',ref=document.referrer||'',r=(new URLSearchParams(location.search).get('r')||'').toLowerCase();
 if(/bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|headless/i.test(ua))return;
+var t=new URLSearchParams(location.search).get('t')||'';if(/^[\w-]{6,64}$/.test(t)){fetch('https://cgdwieoxjoexzlfbxrfc.supabase.co/functions/v1/ig-automatizaciones?s=1&c='+t,{mode:'no-cors',keepalive:true}).catch(function(){});history.replaceState(null,'',location.pathname);}
 var f=/^(ig|tt|yt|fb|x|li|wa)$/.test(r)?r:/Instagram/i.test(ua)||/instagram\.com/i.test(ref)?'ig':/musical_ly|BytedanceWebview|TikTok/i.test(ua)||/tiktok\.com/i.test(ref)?'tt':
 /youtube\.com|youtu\.be/i.test(ref)?'yt':/FBAN|FBAV|FB_IAB/i.test(ua)||/facebook\.com|fb\.me/i.test(ref)?'fb':/(^|\/\/)(t\.co|x\.com|twitter\.com)/i.test(ref)?'x':
 /linkedin/i.test(ua+ref)?'li':/WhatsApp/i.test(ua)||/whatsapp/i.test(ref)?'wa':(ref&&ref.indexOf(location.host)<0)?'otro':'directo';
