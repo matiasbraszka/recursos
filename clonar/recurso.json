@@ -59,7 +59,7 @@
     },
     {
      "t": "3. Descargá el código",
-     "p": "En la página de la alternativa tocá el link del repositorio (GitHub). No hace falta que entiendas lo que ves: copiá la dirección, que tiene la forma <code>https://github.com/usuario/proyecto</code>. Claude Code se encarga de descargarlo. Si querés hacerlo a mano, en GitHub tocá el botón verde «Code» y después «Download ZIP».",
+     "p": "En la página de la alternativa tocá el link del repositorio (GitHub). No hace falta que entiendas lo que ves: copiá la dirección, que tiene la forma <code>https://github.com/usuario/proyecto</code>. Claude Code se encarga de descargarlo. Si querés hacerlo a mano, en GitHub tocá el botón verde \"Code\" y después \"Download ZIP\".",
      "ok": "tenés copiado el link del repositorio."
     },
     {
@@ -121,11 +121,11 @@
     },
     {
      "t": "Sacar una función que no uso",
-     "prompt": "Quiero sacar de este programa la función [nombre de la función, por ejemplo «pagos con Stripe»] porque no la uso y me confunde. Primero explicame qué parte del programa la maneja y qué otras cosas dependen de ella, para no romper nada. Si es más seguro ocultarla que borrarla, proponémelo y explicame la diferencia. Después hacelo, probá que el resto funcione igual y dejame anotado en el archivo LEEME-MI-PROYECTO.md qué cambiaste, para poder deshacerlo."
+     "prompt": "Quiero sacar de este programa la función [nombre de la función, por ejemplo \"pagos con Stripe\"] porque no la uso y me confunde. Primero explicame qué parte del programa la maneja y qué otras cosas dependen de ella, para no romper nada. Si es más seguro ocultarla que borrarla, proponémelo y explicame la diferencia. Después hacelo, probá que el resto funcione igual y dejame anotado en el archivo LEEME-MI-PROYECTO.md qué cambiaste, para poder deshacerlo."
     },
     {
      "t": "Agregar una función nueva",
-     "prompt": "Quiero agregar a este programa una función nueva: [describí qué querés que haga y quién la usa, por ejemplo «que cuando alguien reserve una llamada me llegue un aviso por email con sus datos»]. Antes de escribir código, revisá cómo está armado el proyecto y proponeme un plan corto, en palabras simples: qué archivos vas a tocar, cuánto riesgo tiene y si el propio programa ya trae un ajuste o una integración que lo resuelva sin programar. Esperá mi OK. Después implementalo en una rama de Git nueva, probalo con un ejemplo real y explicame cómo usarlo."
+     "prompt": "Quiero agregar a este programa una función nueva: [describí qué querés que haga y quién la usa, por ejemplo \"que cuando alguien reserve una llamada me llegue un aviso por email con sus datos\"]. Antes de escribir código, revisá cómo está armado el proyecto y proponeme un plan corto, en palabras simples: qué archivos vas a tocar, cuánto riesgo tiene y si el propio programa ya trae un ajuste o una integración que lo resuelva sin programar. Esperá mi OK. Después implementalo en una rama de Git nueva, probalo con un ejemplo real y explicame cómo usarlo."
     },
     {
      "t": "Decidir si conviene reemplazarlo o seguir pagando",

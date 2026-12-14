@@ -62,7 +62,7 @@
     },
     {
      "t": "Comprobá que funciona",
-     "p": "En un chat nuevo escribí: «MuAPI, ¿qué modelos de video tenés disponibles?»",
+     "p": "En un chat nuevo escribí: \"MuAPI, ¿qué modelos de video tenés disponibles?\"",
      "ok": "MuAPI aparece como conectado y te responde."
     },
     {
@@ -70,7 +70,7 @@
      "p": "Con MuAPI conectado le pedís a Claude cualquier modelo por su nombre: va directo a la API del modelo, sin plataforma en el medio. <b>Seedance 2.5</b>: la mejor calidad de video hasta la fecha y también el más caro; usalo para la versión final. <b>Happy Horse 1.1</b> (el del reel): barato y muy bueno para UGC con voz; un video de 5 s en 720p salió US$ 0,70. <b>ChatGPT Image</b>: la modelo, el auto y el producto en la mano, a US$ 0,09 por imagen. También están Kling y Veo 3. Pagás por uso, sin suscripción."
     }
    ],
-   "aviso": "<b>Ojo:</b> la clave va dentro del link, así que tratalo como una contraseña y no lo compartas. Si pegás el link sin la clave, Claude lo muestra «conectado», pero cada pedido falla.",
+   "aviso": "<b>Ojo:</b> la clave va dentro del link, así que tratalo como una contraseña y no lo compartas. Si pegás el link sin la clave, Claude lo muestra \"conectado\", pero cada pedido falla.",
    "capturas": [
     {
      "img": "img/cap-conectado.jpg",
@@ -84,7 +84,7 @@
   },
   "p2": {
    "h1": "El anuncio en <em>5 mensajes</em>",
-   "sub": "Todo en el mismo chat de Claude, en este orden. Cambiá lo que está entre corchetes. Primero, los 5 mensajes cortos; después, las versiones completas en inglés de cada uno (los modelos de imagen y video los siguen mejor; a Claude le hablás en castellano, por ejemplo: «Con MuAPI, generá esta imagen con gpt-image-2, en 2K y calidad alta, formato horizontal: [pegás el prompt]»); al final, el atajo.",
+   "sub": "Todo en el mismo chat de Claude, en este orden. Cambiá lo que está entre corchetes. Primero, los 5 mensajes cortos; después, las versiones completas en inglés de cada uno (los modelos de imagen y video los siguen mejor; a Claude le hablás en castellano, por ejemplo: \"Con MuAPI, generá esta imagen con gpt-image-2, en 2K y calidad alta, formato horizontal: [pegás el prompt]\"); al final, el atajo.",
    "pasos": [
     {
      "t": "La modelo",
@@ -100,7 +100,7 @@
     },
     {
      "t": "El video que habla",
-     "prompt": "Con esta imagen, generame un anuncio UGC de 5 segundos, vertical 9:16, con [Happy Horse 1.1 / Seedance 2.5]. Que mire a cámara y diga: «[Chicas, me llegó el parlante y no saben cómo suena]»."
+     "prompt": "Con esta imagen, generame un anuncio UGC de 5 segundos, vertical 9:16, con [Happy Horse 1.1 / Seedance 2.5]. Que mire a cámara y diga: \"[Chicas, me llegó el parlante y no saben cómo suena]\"."
     },
     {
      "t": "Variaciones para test A/B",
@@ -163,7 +163,7 @@
    "prompt_completo": {
     "t": "El prompt maestro: <em>todo de una</em>",
     "sub": "Si no querés ir paso por paso, pegale esto a Claude con el conector de MuAPI prendido y la foto de tu producto adjunta. Cambiá lo que está entre corchetes. Le pide que frene en cada paso: corregir una imagen cuesta US$ 0,09; rehacer un video, US$ 0,70.",
-    "texto": "«Quiero un anuncio UGC para [mi producto: nombre y qué es], para [mi cliente ideal]. Te adjunto la foto real del producto. Hacelo todo con MuAPI:\n1. Con gpt-image-2 (2K, calidad alta), creá una hoja de personaje de [una mujer de 26 años, latina, pelo castaño largo, musculosa blanca y jean]: tres poses de cuerpo entero arriba y tres primeros planos abajo, fondo gris de estudio.\n2. Con esa hoja como referencia, hacé a la misma persona grabándose una selfie vertical con el celular en [un auto estacionado, de tarde], como si arrancara una historia.\n3. Con esa imagen y la foto del producto como referencias, hacé que sostenga el producto al lado de la cara, mirando a cámara, con la caja o la etiqueta bien legible y el diseño idéntico a la foto.\n4. Con Happy Horse 1.1 (imagen a video, 720p, 5 segundos, 9:16, con audio), animá esa imagen: que diga en español latino «[mi frase de una línea]», con movimiento de cámara en mano y labios sincronizados.\n5. Después sacame 3 variaciones con otras personas y lugares ([un hombre en el gimnasio, una abuela en su cocina, un estudiante con gorra]) sosteniendo el mismo producto.\nEscribí los prompts de imagen y video en inglés. Mostrame cada imagen antes de seguir con la próxima, decime cuánto cuesta cada paso antes de generarlo y no hagas el video hasta que te apruebe la imagen del paso 3.»"
+    "texto": "\"Quiero un anuncio UGC para [mi producto: nombre y qué es], para [mi cliente ideal]. Te adjunto la foto real del producto. Hacelo todo con MuAPI:\n1. Con gpt-image-2 (2K, calidad alta), creá una hoja de personaje de [una mujer de 26 años, latina, pelo castaño largo, musculosa blanca y jean]: tres poses de cuerpo entero arriba y tres primeros planos abajo, fondo gris de estudio.\n2. Con esa hoja como referencia, hacé a la misma persona grabándose una selfie vertical con el celular en [un auto estacionado, de tarde], como si arrancara una historia.\n3. Con esa imagen y la foto del producto como referencias, hacé que sostenga el producto al lado de la cara, mirando a cámara, con la caja o la etiqueta bien legible y el diseño idéntico a la foto.\n4. Con Happy Horse 1.1 (imagen a video, 720p, 5 segundos, 9:16, con audio), animá esa imagen: que diga en español latino \"[mi frase de una línea]\", con movimiento de cámara en mano y labios sincronizados.\n5. Después sacame 3 variaciones con otras personas y lugares ([un hombre en el gimnasio, una abuela en su cocina, un estudiante con gorra]) sosteniendo el mismo producto.\nEscribí los prompts de imagen y video en inglés. Mostrame cada imagen antes de seguir con la próxima, decime cuánto cuesta cada paso antes de generarlo y no hagas el video hasta que te apruebe la imagen del paso 3.\""
    }
   },
   "descargas": [

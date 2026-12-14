@@ -63,7 +63,7 @@
     },
     {
      "t": "Editás el video con las 5 reglas del ritmo viral",
-     "p": "Usá las descripciones de escenas para editar (CapCut, Premiere o lo que uses) y seguí estas reglas, que salieron de analizar Reels virales (100K+ vistas) cuadro por cuadro:<br><b>1. Algo pasa cada 0,3 segundos.</b> Texto que aparece, escena que cambia, zoom, movimiento. Si la pantalla se queda quieta más de medio segundo, el scroll sigue de largo.<br><b>2. Los primeros 2 segundos deciden todo.</b> El gancho tiene que nombrar el beneficio o la curiosidad antes de que el dedo llegue al scroll. Sin introducciones, sin «Hola, hoy vamos a hablar de…».<br><b>3. Variedad visual constante.</b> Nunca dos escenas seguidas con el mismo encuadre. Alternás entre: avatar hablando, texto grande, tarjetas con ícono, capturas de pantalla, animaciones.<br><b>4. Música que acompaña, no que compite.</b> La música sube en el gancho (para atrapar) y baja cuando hablás (para que se entienda). Los efectos de sonido marcan los cambios visuales.<br><b>5. Subtítulos arriba, cara libre.</b> Los textos van en el tercio superior del video. Nunca sobre la cara del que habla. Nunca cortados por los bordes. Letra grande, legible sin esfuerzo.",
+     "p": "Usá las descripciones de escenas para editar (CapCut, Premiere o lo que uses) y seguí estas reglas, que salieron de analizar Reels virales (100K+ vistas) cuadro por cuadro:<br><b>1. Algo pasa cada 0,3 segundos.</b> Texto que aparece, escena que cambia, zoom, movimiento. Si la pantalla se queda quieta más de medio segundo, el scroll sigue de largo.<br><b>2. Los primeros 2 segundos deciden todo.</b> El gancho tiene que nombrar el beneficio o la curiosidad antes de que el dedo llegue al scroll. Sin introducciones, sin \"Hola, hoy vamos a hablar de…\".<br><b>3. Variedad visual constante.</b> Nunca dos escenas seguidas con el mismo encuadre. Alternás entre: avatar hablando, texto grande, tarjetas con ícono, capturas de pantalla, animaciones.<br><b>4. Música que acompaña, no que compite.</b> La música sube en el gancho (para atrapar) y baja cuando hablás (para que se entienda). Los efectos de sonido marcan los cambios visuales.<br><b>5. Subtítulos arriba, cara libre.</b> Los textos van en el tercio superior del video. Nunca sobre la cara del que habla. Nunca cortados por los bordes. Letra grande, legible sin esfuerzo.",
      "ok": "tenés un Reel de 30 a 60 segundos, listo para subir."
     }
    ],
@@ -77,7 +77,7 @@
     "texto": "Sos mi editor de Reels. Voy a darte una idea en una línea y necesito que:\n\n1. Escribas el guion con esta estructura: gancho (0–3 s), cuerpo (3–40 s), cierre con CTA (últimos 5–8 s). Que cada oración sea corta y directa.\n\n2. Marques los cambios visuales cada 0,3 segundos: qué se ve en pantalla, dónde entra texto, dónde hay corte, dónde cambia la escena.\n\n3. Describas las escenas que necesito: fondo, personaje, textos, elementos. Todo lo que un editor necesita para armarlo sin preguntar.\n\nMi nicho es: [tu nicho]\nMi audiencia: [a quién le hablás]\nMi estilo visual: [describí cómo se ven tus Reels]\n\nLa idea del Reel es:\n[tu línea acá]"
    },
    "h1": "3 ejemplos: de una línea <em>a un Reel</em>",
-   "sub": "Una línea entra, un Reel sale. Estas son las líneas que se pusieron en «[tu línea acá]» y lo que salió de cada una.",
+   "sub": "Una línea entra, un Reel sale. Estas son las líneas que se pusieron en \"[tu línea acá]\" y lo que salió de cada una.",
    "pasos": [
     {
      "t": "42 segundos, 14 cambios de escena",
@@ -114,7 +114,7 @@
    "tips": [
     [
      "Guardalo como Proyecto.",
-     "Si querés que Claude se acuerde de tu estilo, guardá el prompt como un «Proyecto» y subí ejemplos de tus Reels anteriores como referencia."
+     "Si querés que Claude se acuerde de tu estilo, guardá el prompt como un \"Proyecto\" y subí ejemplos de tus Reels anteriores como referencia."
     ],
     [
      "Revisá el guion antes de la voz.",

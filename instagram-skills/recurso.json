@@ -81,7 +81,7 @@
     },
     {
      "t": "Días 4 a 7 · Producir y responder",
-     "p": "<b>/ig-reel</b> (3 ganchos de 26 fórmulas con puntaje, guion, texto en pantalla y tiempos) y <b>/ig-carousel</b> (la portada que hace deslizar, el texto de cada lámina y los archivos 1080×1350). Antes de publicar, <b>/ig-caption</b> (te muestra los 125 caracteres que se ven antes del «más») y <b>/ig-human</b> (saca lo que suena a IA). Para responder, <b>/ig-reply</b> (tus comentarios, ordenados por prioridad) y <b>/ig-dm</b> (la entrega por palabra clave, el primer mensaje y dos seguimientos). Cuando te guste cómo quedó, decile que lo publique o que lo responda."
+     "p": "<b>/ig-reel</b> (3 ganchos de 26 fórmulas con puntaje, guion, texto en pantalla y tiempos) y <b>/ig-carousel</b> (la portada que hace deslizar, el texto de cada lámina y los archivos 1080×1350). Antes de publicar, <b>/ig-caption</b> (te muestra los 125 caracteres que se ven antes del \"más\") y <b>/ig-human</b> (saca lo que suena a IA). Para responder, <b>/ig-reply</b> (tus comentarios, ordenados por prioridad) y <b>/ig-dm</b> (la entrega por palabra clave, el primer mensaje y dos seguimientos). Cuando te guste cómo quedó, decile que lo publique o que lo responda."
     },
     {
      "t": "Las 4 que sumás después",

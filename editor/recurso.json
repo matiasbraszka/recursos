@@ -70,21 +70,21 @@
     },
     {
      "t": "Definí tu estilo con 5 videos",
-     "p": "Claude no sabe qué es «lindo» para vos. Le mostrás cinco videos (tuyos si ya tenés una estética; si no, de cuentas que te gusten y del mismo tipo de video que vas a hacer) y él escribe las reglas en <b>referencias/estilo.md</b>: cada cuánto corta, cómo son los subtítulos, qué animaciones y qué música. Cinco alcanza: con menos copia de más a un solo video; con más de ocho, el estilo se vuelve un promedio sin gracia.",
-     "ok": "leíste el resumen de 10 líneas y te representa. Si algo no («no quiero tantos zooms»), pedile que corrija el estilo.md."
+     "p": "Claude no sabe qué es \"lindo\" para vos. Le mostrás cinco videos (tuyos si ya tenés una estética; si no, de cuentas que te gusten y del mismo tipo de video que vas a hacer) y él escribe las reglas en <b>referencias/estilo.md</b>: cada cuánto corta, cómo son los subtítulos, qué animaciones y qué música. Cinco alcanza: con menos copia de más a un solo video; con más de ocho, el estilo se vuelve un promedio sin gracia.",
+     "ok": "leíste el resumen de 10 líneas y te representa. Si algo no (\"no quiero tantos zooms\"), pedile que corrija el estilo.md."
     },
     {
      "t": "Subí los brutos y pegá el prompt final",
-     "p": "Copiá las tomas en <b>material grabado/&lt;nombre-del-video&gt;/</b> y pegá el prompt final. El secreto está en el feedback: decile qué te gusta, qué no y qué cambiarías. Para revisar: mirá el video entero una vez, con sonido, como en el celular; pedí cambios concretos («el subtítulo del segundo 12 tapa el gráfico»); y lo que corrijas dos veces, que lo agregue al estilo.md.",
+     "p": "Copiá las tomas en <b>material grabado/&lt;nombre-del-video&gt;/</b> y pegá el prompt final. El secreto está en el feedback: decile qué te gusta, qué no y qué cambiarías. Para revisar: mirá el video entero una vez, con sonido, como en el celular; pedí cambios concretos (\"el subtítulo del segundo 12 tapa el gráfico\"); y lo que corrijas dos veces, que lo agregue al estilo.md.",
      "ok": "el video terminado está en resultados/&lt;nombre-del-video&gt;/final.mp4 y lo aprobaste mirándolo en el celular."
     },
     {
      "t": "Guardá tu motor de edición",
-     "p": "Cuando un video te guste de verdad, no empieces de cero con el siguiente. Pegá el prompt «Guardar tu motor de edición» y Claude convierte esa edición en piezas que se reutilizan, con tus correcciones adentro. Los próximos reels o videos de YouTube salen fieles a ese estilo.",
-     "ok": "le pedís «editá este video con mi motor» y sale con tu estilo sin explicarle nada."
+     "p": "Cuando un video te guste de verdad, no empieces de cero con el siguiente. Pegá el prompt \"Guardar tu motor de edición\" y Claude convierte esa edición en piezas que se reutilizan, con tus correcciones adentro. Los próximos reels o videos de YouTube salen fieles a ese estilo.",
+     "ok": "le pedís \"editá este video con mi motor\" y sale con tu estilo sin explicarle nada."
     }
    ],
-   "aviso": "<b>Ojo:</b> el error más común es pedirle «editalo lindo». Antes de editar, definí el estilo con cinco videos: ese estilo.md es lo que hace que cada video salga más rápido que el anterior.",
+   "aviso": "<b>Ojo:</b> el error más común es pedirle \"editalo lindo\". Antes de editar, definí el estilo con cinco videos: ese estilo.md es lo que hace que cada video salga más rápido que el anterior.",
    "capturas": []
   },
   "p2": {
@@ -109,7 +109,7 @@
     },
     {
      "t": "Guardar tu motor de edición",
-     "prompt": "Este video quedó como quiero. Convertilo en mi motor de edición para que\nlos próximos salgan con el mismo estilo:\n1. Guardá en motor/ todo lo que se repite, como piezas que se puedan\n   reutilizar: subtítulos, títulos, transiciones, animaciones y sonido.\n2. Escribí motor/MOTOR.md: qué hace cada pieza, cuándo se usa y qué es\n   lo único que cambia de un video a otro (el texto, las tomas, los datos).\n3. Sumá las correcciones que te hice como reglas, para no repetirlas.\n4. Creá la skill .claude/skills/mi-motor/SKILL.md, para que cuando te pida\n   «editá este video con mi motor» sigas MOTOR.md, marca.md y estilo.md.\nProbalo rehaciendo los primeros 10 segundos de este mismo video."
+     "prompt": "Este video quedó como quiero. Convertilo en mi motor de edición para que\nlos próximos salgan con el mismo estilo:\n1. Guardá en motor/ todo lo que se repite, como piezas que se puedan\n   reutilizar: subtítulos, títulos, transiciones, animaciones y sonido.\n2. Escribí motor/MOTOR.md: qué hace cada pieza, cuándo se usa y qué es\n   lo único que cambia de un video a otro (el texto, las tomas, los datos).\n3. Sumá las correcciones que te hice como reglas, para no repetirlas.\n4. Creá la skill .claude/skills/mi-motor/SKILL.md, para que cuando te pida\n   \"editá este video con mi motor\" sigas MOTOR.md, marca.md y estilo.md.\nProbalo rehaciendo los primeros 10 segundos de este mismo video."
     },
     {
      "t": "Skill subtitulos-reels (SKILL.md)",
@@ -121,7 +121,7 @@
     },
     {
      "t": "Skill instagram-analyzer (SKILL.md)",
-     "prompt": "---\nname: instagram-analyzer\ndescription: Desarma reels de referencia (de Instagram, TikTok o archivos sueltos) segundo a segundo - gancho, ritmo de cortes, subtítulos, animaciones, música - y guarda el estilo en referencias/estilo.md para que la edición lo copie. Usar cuando digan \"analizá estos reels\", \"definí mi estilo\", \"mirá estas referencias\".\n---\n\n# Analizar reels de referencia\n\n## Qué necesitás\n- `ffmpeg` y Python con `faster-whisper`.\n- Los videos de referencia en `referencias/` (descargados por vos), o los links públicos: si está `yt-dlp` instalado\n  (`pip install yt-dlp`), bajalos con `yt-dlp -o \"referencias/%(id)s.%(ext)s\" <link>`. Si un link pide login, pedile\n  a la persona que lo descargue y lo deje en la carpeta.\n\n## Pasos (por cada video)\n1. **Datos**: duración, resolución, fps (`ffprobe`).\n2. **Cortes**: `ffmpeg -i v.mp4 -vf \"select='gt(scene,0.3)',showinfo\" -f null -` → lista de segundos donde cambia el plano.\n   Calculá el promedio de segundos por plano.\n3. **Hoja de cuadros**: 1 cuadro por segundo en una grilla (`fps=1,scale=270:-1,tile=6x5`). Miralas.\n4. **Transcripción** con tiempos por palabra.\n5. **Desarmar**, anotando en `referencias/analisis/<video>.md`:\n   - gancho (0–3 s): qué se dice, qué se ve, qué pasa en pantalla;\n   - estructura: gancho → desarrollo → giro → cierre/CTA, con los segundos;\n   - subtítulos: fuente, tamaño, color, cuántas palabras, dónde van, cómo entran;\n   - animaciones y gráficos: qué aparece, cada cuánto;\n   - zooms, cortes, transiciones;\n   - música y efectos;\n   - qué lo hace funcionar en una frase.\n\n## Estilo común\nCuando hay 3 a 5 videos analizados, buscá lo que se repite y escribí `referencias/estilo.md` con reglas concretas y\nnúmeros (ej.: «un corte cada 1,8 s», «subtítulos de 2 palabras, amarillo en la palabra activa, a 1250 px»,\n«zoom de 110 % en cada frase importante»). Eso es lo que leen las otras skills al editar.\n"
+     "prompt": "---\nname: instagram-analyzer\ndescription: Desarma reels de referencia (de Instagram, TikTok o archivos sueltos) segundo a segundo - gancho, ritmo de cortes, subtítulos, animaciones, música - y guarda el estilo en referencias/estilo.md para que la edición lo copie. Usar cuando digan \"analizá estos reels\", \"definí mi estilo\", \"mirá estas referencias\".\n---\n\n# Analizar reels de referencia\n\n## Qué necesitás\n- `ffmpeg` y Python con `faster-whisper`.\n- Los videos de referencia en `referencias/` (descargados por vos), o los links públicos: si está `yt-dlp` instalado\n  (`pip install yt-dlp`), bajalos con `yt-dlp -o \"referencias/%(id)s.%(ext)s\" <link>`. Si un link pide login, pedile\n  a la persona que lo descargue y lo deje en la carpeta.\n\n## Pasos (por cada video)\n1. **Datos**: duración, resolución, fps (`ffprobe`).\n2. **Cortes**: `ffmpeg -i v.mp4 -vf \"select='gt(scene,0.3)',showinfo\" -f null -` → lista de segundos donde cambia el plano.\n   Calculá el promedio de segundos por plano.\n3. **Hoja de cuadros**: 1 cuadro por segundo en una grilla (`fps=1,scale=270:-1,tile=6x5`). Miralas.\n4. **Transcripción** con tiempos por palabra.\n5. **Desarmar**, anotando en `referencias/analisis/<video>.md`:\n   - gancho (0–3 s): qué se dice, qué se ve, qué pasa en pantalla;\n   - estructura: gancho → desarrollo → giro → cierre/CTA, con los segundos;\n   - subtítulos: fuente, tamaño, color, cuántas palabras, dónde van, cómo entran;\n   - animaciones y gráficos: qué aparece, cada cuánto;\n   - zooms, cortes, transiciones;\n   - música y efectos;\n   - qué lo hace funcionar en una frase.\n\n## Estilo común\nCuando hay 3 a 5 videos analizados, buscá lo que se repite y escribí `referencias/estilo.md` con reglas concretas y\nnúmeros (ej.: \"un corte cada 1,8 s\", \"subtítulos de 2 palabras, amarillo en la palabra activa, a 1250 px\",\n\"zoom de 110 % en cada frase importante\"). Eso es lo que leen las otras skills al editar.\n"
     }
    ],
    "costo_titulo": "Lo que necesitás",

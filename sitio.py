@@ -115,6 +115,12 @@ body:JSON.stringify({p_slug:slug,p_fuente:f,p_visitante:id,p_ref:ref.slice(0,200
 }catch(e){}})();</script>""" % (SB_URL, SB_PUBLICA)
 
 
+def comillas(pag: str) -> str:
+    """Matías 14/12: nunca «», siempre comillas comunes. Dentro de <script> van escapadas; en el resto, como entidad."""
+    return "".join(x.replace("«", '\\"').replace("»", '\\"') if x.startswith("<script") else x.replace("«", "&quot;").replace("»", "&quot;")
+                   for x in re.split(r"(<script.*?</script>)", pag, flags=re.S))
+
+
 def _cor(t: str) -> str:
     return re.sub(r"\[([^\]]+)\]", r'<span class="cor">[\1]</span>', e(t))
 
@@ -293,7 +299,7 @@ def panel() -> None:
            + '<div class="tipo">Panel de recursos</div><h1>Todos los <em>recursos</em></h1>'
            + f'<p class="bajada">{desc}</p>{candado}</section><div id="panel"></div></main>' + FOOTER
            + PANEL_JS % json.dumps(_cifrar(adentro, CLAVE_PANEL)) + "</body></html>")
-    (RAIZ / "index.html").write_text(pag, "utf-8")
+    (RAIZ / "index.html").write_text(comillas(pag), "utf-8")
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>{BASE}/{r['slug']}/</loc></url>" for r in rs) + "</urlset>", "utf-8")
     (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", "utf-8")

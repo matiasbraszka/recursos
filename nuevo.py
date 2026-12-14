@@ -48,7 +48,7 @@ def main(ruta: str) -> None:
             from PIL import Image
             Image.open(portada).convert("RGB").save(d / "portada.jpg", quality=88)
     (d / "recurso.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), "utf-8")
-    (d / "index.html").write_text(sitio.pagina_recurso(r, recurso, wa_link(r)), "utf-8")
+    (d / "index.html").write_text(sitio.comillas(sitio.pagina_recurso(r, recurso, wa_link(r))), "utf-8")
     sitio.panel()
     print(f"{BASE}/{r['slug']}/")
 

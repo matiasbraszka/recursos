@@ -50,10 +50,10 @@
     {
      "t": "Abrí un chat nuevo y normal",
      "p": "No uses un chat temporal: esos no miran la memoria.",
-     "ok": "le preguntás «¿qué recordás de mí?» y te contesta con cosas tuyas."
+     "ok": "le preguntás \"¿qué recordás de mí?\" y te contesta con cosas tuyas."
     }
    ],
-   "aviso": "¿La prendiste recién o casi no lo usás? Todavía no tiene de dónde sacar respuestas. Empezá por el pedido «Si te dice que no te conoce», que está al final y arranca de cero.",
+   "aviso": "¿La prendiste recién o casi no lo usás? Todavía no tiene de dónde sacar respuestas. Empezá por el pedido \"Si te dice que no te conoce\", que está al final y arranca de cero.",
    "capturas": [
     {
      "img": "futuros.jpg",
@@ -146,7 +146,7 @@
     ],
     [
      "Pedile pruebas.",
-     "Si una respuesta te suena genérica, contestale: «¿en qué te basás?»."
+     "Si una respuesta te suena genérica, contestale: \"¿en qué te basás?\"."
     ],
     [
      "Repetilo en tres meses",

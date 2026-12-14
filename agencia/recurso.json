@@ -69,7 +69,7 @@
     },
     {
      "t": "Control · Reality Checker",
-     "p": "testing/testing-reality-checker.md. El que no se deja convencer: arranca siempre en «falta trabajo» y solo aprueba si le mostrás pruebas de que funciona. <b>Cuándo usarlo:</b> antes de publicar cualquier cosa. Es tu control de calidad."
+     "p": "testing/testing-reality-checker.md. El que no se deja convencer: arranca siempre en \"falta trabajo\" y solo aprueba si le mostrás pruebas de que funciona. <b>Cuándo usarlo:</b> antes de publicar cualquier cosa. Es tu control de calidad."
     },
     {
      "t": "Lanzamiento · Reddit Community Builder",
@@ -80,7 +80,7 @@
      "p": "paid-media/paid-media-creative-strategist.md. Escribe los textos de tus anuncios en Meta y Google y arma las pruebas para saber cuál funciona mejor. <b>Cuándo usarlo:</b> cuando vas a invertir en publicidad y no querés adivinar."
     }
    ],
-   "aviso": "<b>Regla de oro:</b> el objetivo que le das al orquestador tiene que ser concreto y medible. «Haceme una web» no sirve. «Una landing para mi servicio de X, con formulario que me llegue por mail, publicada y probada en celular» sí."
+   "aviso": "<b>Regla de oro:</b> el objetivo que le das al orquestador tiene que ser concreto y medible. \"Haceme una web\" no sirve. \"Una landing para mi servicio de X, con formulario que me llegue por mail, publicada y probada en celular\" sí."
   },
   "p2": {
    "prompt_completo": {

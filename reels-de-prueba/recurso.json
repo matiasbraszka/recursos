@@ -67,7 +67,7 @@
     },
     {
      "t": "Publicá y elegí el ganador",
-     "p": "Al publicar en Instagram, activá <b>«Reel de prueba»</b> (Trial). A las 24-72 h mirá retención y reproducciones de cada versión y anotalo en la planilla. La que gana la compartís con tus seguidores y la variable ganadora pasa a la receta de edición.",
+     "p": "Al publicar en Instagram, activá <b>\"Reel de prueba\"</b> (Trial). A las 24-72 h mirá retención y reproducciones de cada versión y anotalo en la planilla. La que gana la compartís con tus seguidores y la variable ganadora pasa a la receta de edición.",
      "ok": "tenés el ganador y tu skill de edición actualizada con lo que ganó."
     }
    ],
@@ -80,15 +80,15 @@
    "pasos": [
     {
      "t": "Crear la skill de edición",
-     "prompt": "Creá una skill llamada «editar-reel». Entrada: un video vertical de la\ncarpeta Reels/Crudos. Salida: el reel editado en Reels/Editados.\nTodo con código (Python + ffmpeg), sin herramientas de generar video.\nPasos:\n1. Transcribí el audio con tiempos por palabra (Whisper local).\n2. Cortá silencios y muletillas largas (pausas de más de 0,4 s).\n3. Gancho: los primeros 3 segundos tienen que ser la frase más fuerte;\n   si está más adelante, subila al principio.\n4. Subtítulos grandes, 2 a 4 palabras por vez, por arriba del 75 %\n   de la altura (que no los tape la interfaz de Instagram).\n5. Zoom suave cada vez que hay una idea nueva.\n6. Música de fondo baja y volumen parejo (-14 LUFS).\nMostrame una hoja con cuadros cada 2 s para revisar antes de exportar."
+     "prompt": "Creá una skill llamada \"editar-reel\". Entrada: un video vertical de la\ncarpeta Reels/Crudos. Salida: el reel editado en Reels/Editados.\nTodo con código (Python + ffmpeg), sin herramientas de generar video.\nPasos:\n1. Transcribí el audio con tiempos por palabra (Whisper local).\n2. Cortá silencios y muletillas largas (pausas de más de 0,4 s).\n3. Gancho: los primeros 3 segundos tienen que ser la frase más fuerte;\n   si está más adelante, subila al principio.\n4. Subtítulos grandes, 2 a 4 palabras por vez, por arriba del 75 %\n   de la altura (que no los tape la interfaz de Instagram).\n5. Zoom suave cada vez que hay una idea nueva.\n6. Música de fondo baja y volumen parejo (-14 LUFS).\nMostrame una hoja con cuadros cada 2 s para revisar antes de exportar."
     },
     {
      "t": "Crear la skill de reels de prueba",
-     "prompt": "Creá una skill llamada «reels-de-prueba». Entrada: un reel editado\ncon la skill «editar-reel». Salida: 30 versiones en Reels/Prueba/[fecha].\nCombiná estas variables (sin repetir combinación):\n- 10 ganchos distintos: reescribí la primera frase de 10 maneras\n  (pregunta, dato, contradicción, resultado, error común...) y mostralo\n  como texto grande en pantalla los primeros 2 segundos.\n- 3 estilos de subtítulo (color, tamaño, posición).\n- Orden: original, o empezar por el resultado.\nNombrá cada archivo con su combinación (gancho-03_estilo-b_resultado)\ny armá una planilla con las 30 versiones para anotar resultados."
+     "prompt": "Creá una skill llamada \"reels-de-prueba\". Entrada: un reel editado\ncon la skill \"editar-reel\". Salida: 30 versiones en Reels/Prueba/[fecha].\nCombiná estas variables (sin repetir combinación):\n- 10 ganchos distintos: reescribí la primera frase de 10 maneras\n  (pregunta, dato, contradicción, resultado, error común...) y mostralo\n  como texto grande en pantalla los primeros 2 segundos.\n- 3 estilos de subtítulo (color, tamaño, posición).\n- Orden: original, o empezar por el resultado.\nNombrá cada archivo con su combinación (gancho-03_estilo-b_resultado)\ny armá una planilla con las 30 versiones para anotar resultados."
     },
     {
      "t": "Leer los resultados",
-     "prompt": "Te paso la planilla de las 30 versiones con sus métricas. Decime qué gancho,\nestilo y orden funcionan mejor, y actualizá la skill «editar-reel» para que\nlos próximos reels salgan con lo que ganó."
+     "prompt": "Te paso la planilla de las 30 versiones con sus métricas. Decime qué gancho,\nestilo y orden funcionan mejor, y actualizá la skill \"editar-reel\" para que\nlos próximos reels salgan con lo que ganó."
     }
    ],
    "tips": [
