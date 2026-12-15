@@ -1,0 +1,127 @@
+{
+ "slug": "reels-de-la-semana",
+ "tipo": "Guía gratis",
+ "titulo": "Claude te arma los reels de la semana con tu Instagram",
+ "resaltar": "los reels de la semana",
+ "bajada": "Conectás Claude a tu Instagram con Ootto, pegás un megaprompt y te devuelve la semana armada: ideas según lo que funciona en tu nicho, guiones con tu forma de hablar y los reels listos para programar.",
+ "puntos": [
+  "El megaprompt completo, listo para copiar y pegar",
+  "Cómo conectar Ootto a Claude, paso a paso",
+  "Qué cuesta y qué revisar antes de darle acceso a tu cuenta"
+ ],
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/lead-magnets/web/reels-de-la-semana/portada.jpg",
+ "wa_interes": "armar mi sistema de contenido con Claude",
+ "cta_titulo": "¿Querés esto funcionando en tu marca?",
+ "cta_bajada": "Escribime por WhatsApp, contame qué vendés y vemos cómo armar tu sistema de contenido con Claude.",
+ "contenido": {
+  "carpeta": "E:/lead-magnets/web/reels-de-la-semana",
+  "slug": "reels-de-la-semana",
+  "tema": "Claude + Instagram",
+  "titulo": "Claude te arma los reels de la semana con tu Instagram",
+  "resaltar": "los reels de la semana",
+  "bajada": "Conectás Claude a tu Instagram con Ootto, pegás un megaprompt y te devuelve la semana armada: ideas según lo que funciona en tu nicho, guiones con tu forma de hablar y los reels listos para programar.",
+  "puntos": [
+   "El megaprompt completo, listo para copiar y pegar",
+   "Cómo conectar Ootto a Claude, paso a paso",
+   "Qué cuesta y qué revisar antes de darle acceso a tu cuenta"
+  ],
+  "p1": {
+   "opciones": [
+    {
+     "k": "Las ideas",
+     "t": "Lo que funciona en tu nicho",
+     "p": "Claude mira tu perfil y lo que está andando esta semana, y te trae 10 ideas adaptadas a tu negocio."
+    },
+    {
+     "k": "Los guiones",
+     "t": "Con tu forma de hablar",
+     "p": "Gancho, guion para decir en voz alta, qué se ve en pantalla y la descripción del posteo."
+    },
+    {
+     "k": "Los reels",
+     "t": "Listos para programar",
+     "p": "Ootto los produce con motion graphics, voz y música; vos aprobás cada uno antes de que se programe."
+    }
+   ],
+   "h2": "Cómo conectarlo, <em>en 5 pasos</em>",
+   "pasos": [
+    {
+     "t": "Creá tu cuenta en Ootto",
+     "p": "Entrá a <b>ootto.ai</b> y registrate. Para producir reels hace falta uno de sus planes pagos (el más chico es por semana).",
+     "ok": "ya entrás a tu panel de Ootto."
+    },
+    {
+     "t": "Agregá el conector en Claude",
+     "p": "En Claude entrá a <b>Personalizar › Conectores</b>, tocá <b>Agregar conector personalizado</b>, ponele de nombre <b>Ootto</b> y pegá esta dirección: <b>https://mcp.ootto.ai/mcp</b>.",
+     "ok": "Ootto aparece en tu lista de conectores."
+    },
+    {
+     "t": "Conectá y vinculá tu Instagram",
+     "p": "Tocá <b>Conectar</b>, iniciá sesión en Ootto y vinculá tu cuenta de Instagram. Instagram te muestra los permisos que pide: leé cada uno antes de aceptar.",
+     "ok": "en Claude el conector figura como conectado."
+    },
+    {
+     "t": "Pegá el megaprompt",
+     "p": "Abrí un chat nuevo, fijate que Ootto esté activado en el menú de herramientas y pegá el megaprompt de abajo. Antes, completá lo que está entre corchetes.",
+     "ok": "Claude te devuelve el resumen de tu perfil en 5 líneas."
+    },
+    {
+     "t": "Aprobá paso a paso",
+     "p": "Primero te muestra las ideas, después la tabla de la semana, después cada guion y cada reel. Nada se programa sin tu OK.",
+     "ok": "tenés la semana programada y 3 ideas guardadas para la próxima."
+    }
+   ],
+   "aviso": "<b>Antes de conectar:</b> Ootto es una herramienta de terceros, no de Instagram ni de Anthropic, y pide permiso para publicar y responder mensajes en tu cuenta. Empezá con el plan más chico, revisá cada reel antes de aprobarlo y, si dejás de usarlo, quitale el acceso desde la configuración de Instagram."
+  },
+  "p2": {
+   "prompt_completo": {
+    "t": "El megaprompt <em>completo</em>",
+    "sub": "Completá los corchetes con tus datos y pegalo en un chat nuevo con Ootto activado.",
+    "texto": "Sos mi productor de contenido para Instagram. Vas a armar los reels de mi semana usando el conector Ootto, que ya está conectado a mi cuenta. Trabajá en este orden y no saltees pasos.\n\n1. CONOCERME\nLeé mi perfil con Ootto: la bio, mis últimas publicaciones y las métricas que tengas disponibles.\nDecime en 5 líneas:\n- de qué trata mi cuenta y a quién le hablo;\n- mis 3 publicaciones con mejor resultado y por qué creés que funcionaron;\n- el tono con el que hablo (cómo saludo, palabras que repito, si tuteo o voseo).\nSi te falta algo para entender mi negocio, preguntame antes de seguir. Datos que te doy yo:\n- Qué vendo: [tu producto o servicio]\n- A quién se lo vendo: [tu cliente ideal]\n- Qué quiero que pase con estos reels: [más seguidores / más mensajes / más ventas]\n\n2. INVESTIGAR\nBuscá qué está funcionando en mi nicho esta semana: temas, formatos y ganchos de reels recientes con muchas más vistas que el promedio de su cuenta.\nTraeme una lista de 10 ideas. Para cada una: el tema, el gancho de los primeros 3 segundos y por qué creés que va a funcionar conmigo.\nNo copies videos de otros: tomá la idea y adaptala a mi negocio, con mis ejemplos.\n\n3. PLANIFICAR LA SEMANA\nDe esas 10, elegí [5] para publicar de lunes a [viernes] y armame una tabla con: día, horario sugerido, tema, gancho y objetivo (alcance, confianza o venta).\nMezclá los objetivos: que no sean todos para vender.\nEsperá mi OK antes de producir. Si cambio algo, rehacé solo esa fila.\n\n4. ESCRIBIR LOS GUIONES\nPor cada reel aprobado escribí:\n- el gancho (máximo 12 palabras);\n- el guion completo para decir en voz alta, de 30 a 45 segundos, con frases cortas;\n- qué se ve en pantalla en cada parte (textos, motion graphics, capturas);\n- el cierre con una sola acción (comentar una palabra, guardar o mandarme un mensaje);\n- la descripción para el posteo, con 3 a 5 hashtags.\nHablá como hablo yo, no como un anuncio.\n\n5. PRODUCIR\nCuando apruebe un guion, armá el reel con Ootto: motion graphics, subtítulos, voz y música acordes a mi marca. Usá mis colores: [tus colores] y mi tipografía si la conocés.\nMostrame cada reel terminado y esperá mi OK. Si pido cambios, cambiá solo eso.\n\n6. PROGRAMAR\nCon cada reel aprobado, programalo en el día y horario de la tabla. Nunca publiques ni programes nada que no haya aprobado.\n\nAl final dejame un resumen: qué quedó programado y cuándo, y 3 ideas guardadas para la semana que viene."
+   },
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude",
+     "Pro o superior (con el gratis no alcanza para armar reels completos)"
+    ],
+    [
+     "Ootto",
+     "plan pago, desde US$10 por semana"
+    ],
+    [
+     "Instagram",
+     "cuenta profesional (empresa o creador)"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá con 3 reels.",
+     "Cambiá [5] por 3 la primera semana y ajustá el tono antes de producir más."
+    ],
+    [
+     "Corregile el tono temprano.",
+     "Si un guion no suena a vos, decíselo con un ejemplo de cómo lo dirías."
+    ],
+    [
+     "Grabá vos el que más te guste.",
+     "El reel con tu cara suele rendir más que el animado: usá el guion igual."
+    ]
+   ]
+  },
+  "descargas": [
+   {
+    "t": "Ir a Ootto",
+    "url": "https://www.ootto.ai/",
+    "nota": "Sitio oficial del conector (en inglés)."
+   }
+  ],
+  "cta": {
+   "titulo": "¿Querés esto funcionando en tu marca?",
+   "bajada": "Escribime por WhatsApp, contame qué vendés y vemos cómo armar tu sistema de contenido con Claude.",
+   "wa_interes": "armar mi sistema de contenido con Claude"
+  }
+ }
+}
