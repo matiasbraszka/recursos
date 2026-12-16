@@ -1,0 +1,179 @@
+{
+ "slug": "google-colab-gpu",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "Google Colab: la GPU NVIDIA de 96 GB incluida en tu plan de Gemini",
+ "resaltar": "96 GB",
+ "bajada": "Cómo encenderla, conectarla a Claude y pedirle trabajos pesados en palabras simples, paso a paso.",
+ "puntos": [
+  "Los 8 pasos, de abrir Colab a darle la primera orden",
+  "Los comandos para conectar Claude Code, Codex y Gemini",
+  "6 pedidos para copiar y pegar, y cuánto gasta cada placa"
+ ],
+ "archivo": "E:\\reels\\EST-0133\\lead-magnet\\google-colab-gpu.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0133\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés usar IA así en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué conviene automatizar primero.",
+ "wa_interes": "usar Claude con Google Colab en mi negocio",
+ "contenido": {
+  "slug": "google-colab-gpu",
+  "carpeta": "E:/reels/EST-0133/lead-magnet",
+  "tema": "Google Colab 96 GB",
+  "titulo": "Google Colab: la GPU NVIDIA de 96 GB incluida en tu plan de Gemini",
+  "resaltar": "96 GB",
+  "titulo_html": "Google Colab: la GPU NVIDIA de 96 GB <em>incluida en tu plan de Gemini</em>",
+  "bajada": "Cómo encenderla, conectarla a Claude y pedirle trabajos pesados en palabras simples, paso a paso.",
+  "puntos": [
+   "Los 8 pasos, de abrir Colab a darle la primera orden",
+   "Los comandos para conectar Claude Code, Codex y Gemini",
+   "6 pedidos para copiar y pegar, y cuánto gasta cada placa"
+  ],
+  "portada": {
+   "titulo_html": "Google Colab 96 GB",
+   "bajada": "La GPU NVIDIA incluida en tu plan de Gemini, desde Claude"
+  },
+  "p1": {
+   "h2": "De cero a <em>funcionando</em>",
+   "opciones": [
+    {
+     "t": "Una computadora potente en la nube",
+     "p": "Elegís la placa desde el navegador. Van de 16 a 96 GB."
+    },
+    {
+     "t": "Manejada por tu IA",
+     "p": "Claude escribe y ejecuta todo. Vos pedís en palabras simples."
+    },
+    {
+     "t": "Sin pagar otro plan",
+     "p": "Google AI Pro incluye 200 unidades de uso por mes."
+    }
+   ],
+   "capturas": [
+    {
+     "img": "file:///E:/reels/EST-0133/px/img/real-colab.png",
+     "capt": "Google Colab. El aviso de arriba confirma que ya forma parte de los planes Google AI."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revisá tu plan",
+     "p": "Necesitás Google AI Pro pago. En la prueba gratis no viene incluido."
+    },
+    {
+     "t": "Abrí Colab",
+     "p": "Entrá a colab.new con la misma cuenta del plan. Se abre un notebook: es la hoja donde se ejecuta todo."
+    },
+    {
+     "t": "Elegí la placa",
+     "p": "Entorno de ejecución, Cambiar tipo de entorno de ejecución, y marcá la GPU. La de 96 GB figura como G4."
+    },
+    {
+     "t": "Comprobá que anda",
+     "p": "Pegá !nvidia-smi en una celda y tocá el botón de reproducir.",
+     "ok": "aparece el nombre de la placa y su memoria. Después apagá esta prueba (paso 8)"
+    },
+    {
+     "t": "Instalá uv en tu computadora",
+     "p": "Es el programa que abre el conector. Con Python instalado, escribí en la terminal: pip install uv"
+    },
+    {
+     "t": "Sumá el conector a tu IA",
+     "p": "Copiá el comando de la página siguiente y reiniciá el programa."
+    },
+    {
+     "t": "Conectalos",
+     "p": "Pedile: \"Conectate a mi Google Colab\". Se abre un notebook nuevo: aceptá la conexión antes del minuto y elegí la placa ahí también.",
+     "ok": "tu IA dice que está conectada"
+    },
+    {
+     "t": "Apagala al terminar",
+     "p": "Entorno de ejecución, Desconectar y eliminar. Prendida sigue gastando, aunque no la uses."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Conectá <em>tu IA</em>",
+   "sub": "Usá solo el de tu programa. El conector es el oficial de Google.",
+   "pasos": [
+    {
+     "t": "Claude Code",
+     "etiqueta": "EN LA TERMINAL",
+     "prompt": "claude mcp add colab-mcp -- uvx git+https://github.com/googlecolab/colab-mcp"
+    },
+    {
+     "t": "Codex",
+     "etiqueta": "EN LA TERMINAL",
+     "prompt": "codex mcp add colab-mcp -- uvx git+https://github.com/googlecolab/colab-mcp"
+    },
+    {
+     "t": "Gemini CLI: pegalo en el archivo settings.json",
+     "etiqueta": "CONFIGURACIÓN",
+     "prompt": "{\"mcpServers\": {\"colab-mcp\": {\"command\": \"uvx\", \"args\": [\"git+https://github.com/googlecolab/colab-mcp\"], \"timeout\": 30000}}}"
+    },
+    {
+     "t": "Primera prueba",
+     "prompt": "Conectate a mi Google Colab. Decime qué placa tengo, cuánta memoria tiene libre y cuánto espacio hay en el disco. No instales nada todavía."
+    },
+    {
+     "t": "Un modelo de IA privado",
+     "prompt": "En mi Google Colab, instalá un modelo de IA abierto que entre en la memoria de la placa que tengo y que responda bien en español. Antes de descargarlo, decime cuál elegiste, cuánto pesa y por qué. Después dejame una celda donde yo escriba la pregunta y vea la respuesta."
+    },
+    {
+     "t": "Una animación 3D",
+     "prompt": "En mi Google Colab, instalá Blender y creá una animación de 5 segundos de [tu producto u objeto] girando sobre un fondo [color]. Primero mostrame una sola imagen de prueba. Cuando te la apruebe, exportá el video completo usando la GPU y guardalo en mi Google Drive."
+    },
+    {
+     "t": "Exportar un video largo",
+     "prompt": "En mi Google Colab, conectá mi Google Drive y buscá el video [nombre del archivo]. Cortá los silencios de más de un segundo, agregale subtítulos en español y exportalo en 1080p. Si la placa lo permite, usala para exportar. Probá primero con los 30 segundos iniciales y mostrámelos."
+    },
+    {
+     "t": "Pasar audios largos a texto",
+     "prompt": "En mi Google Colab, conectá mi Google Drive y pasá a texto todos los audios de la carpeta [nombre de la carpeta]. Usá un modelo abierto que funcione bien en español. Dejame un documento por audio, con los minutos marcados y un resumen de 5 puntos al principio."
+    },
+    {
+     "t": "Antes de apagar",
+     "prompt": "Fijate qué archivos creamos en esta sesión de Google Colab y copiá a mi Google Drive los que sirven. Cuando termines, pasame la lista con la ubicación de cada uno y avisame que ya puedo apagar la placa."
+    }
+   ],
+   "costo_titulo": "Cuánto gasta cada placa (por hora)",
+   "costo": [
+    [
+     "T4 · 16 GB",
+     "1,5 a 2 unidades"
+    ],
+    [
+     "L4 · 24 GB",
+     "3 a 5 unidades"
+    ],
+    [
+     "A100 · 40 u 80 GB",
+     "10 a 15 unidades"
+    ],
+    [
+     "G4 · 96 GB",
+     "9 a 11 unidades"
+    ]
+   ],
+   "tips": [
+    [
+     "Cuánto te rinde.",
+     "Con 200 unidades tenés cerca de 20 horas de la placa de 96 GB, o unas 100 de la T4. Son valores aproximados, no oficiales: Google los ajusta."
+    ],
+    [
+     "Si no te aparece la G4.",
+     "Probá más tarde o usá otra: Google no reserva una placa fija. Si se terminan las unidades, volvés al uso gratis."
+    ],
+    [
+     "Si usás Codex.",
+     "No figura en la lista oficial del conector. Si no te conecta, probá con Claude Code o Gemini CLI."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés usar IA así en tu negocio?",
+   "bajada": "Escribime por WhatsApp y vemos qué conviene automatizar primero.",
+   "wa_interes": "usar Claude con Google Colab en mi negocio"
+  }
+ },
+ "fecha": "2026-12-16"
+}
