@@ -1,0 +1,165 @@
+{
+ "slug": "openultron",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "OpenUltron: instalá tu asistente de voz gratis en Windows",
+ "resaltar": "gratis",
+ "bajada": "Claude Code lo instala. Vos pegás un pedido, cargás una API key gratis y le hablás.",
+ "puntos": [
+  "El pedido completo para que Claude Code lo instale",
+  "Cómo sacar la API key gratis y usarlo sin internet",
+  "Cómo pasarlo a español: de fábrica viene en inglés"
+ ],
+ "archivo": "E:\\reels\\EST-0130\\lead-magnet\\openultron.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0130\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés usar IA así en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué conviene automatizar primero.",
+ "wa_interes": "tener un asistente de voz con IA en mi negocio",
+ "contenido": {
+  "slug": "openultron",
+  "carpeta": "E:/reels/EST-0130/lead-magnet",
+  "tema": "OpenUltron",
+  "titulo": "OpenUltron: instalá tu asistente de voz gratis en Windows",
+  "resaltar": "gratis",
+  "titulo_html": "OpenUltron: instalá tu asistente de voz <em>gratis en Windows</em>",
+  "bajada": "Claude Code lo instala. Vos pegás un pedido, cargás una API key gratis y le hablás.",
+  "puntos": [
+   "El pedido completo para que Claude Code lo instale",
+   "Cómo sacar la API key gratis y usarlo sin internet",
+   "Cómo pasarlo a español: de fábrica viene en inglés"
+  ],
+  "portada": {
+   "titulo_html": "Instalá OpenUltron",
+   "bajada": "Gratis, paso a paso"
+  },
+  "p1": {
+   "h2": "De cero a <em>hablarle</em>",
+   "opciones": [
+    {
+     "t": "Maneja tu computadora",
+     "p": "Abre apps, controla la música y lee tu pantalla."
+    },
+    {
+     "t": "Reconoce tu voz",
+     "p": "La aprende la primera vez e ignora a los demás."
+    },
+    {
+     "t": "Anda sin internet",
+     "p": "Con un modelo en tu PC. Tarda 2 o 3 segundos."
+    }
+   ],
+   "capturas": [
+    {
+     "img": "file:///E:/reels/EST-0130/img/real-repo.png",
+     "capt": "El repositorio oficial. Hay otros con nombre parecido: usá solo este."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revisá tu computadora",
+     "p": "Windows 10 u 11, micrófono y espacio en el disco: solo el modelo local pesa unos 2 GB. No hace falta placa de video."
+    },
+    {
+     "t": "Abrí Claude Code",
+     "p": "En la app de Claude para escritorio está en la pestaña Code. Elegí una carpeta vacía."
+    },
+    {
+     "t": "Sacá tu API key gratis",
+     "p": "Entrá a build.nvidia.com, creá una cuenta, buscá Nemotron, abrí un modelo y tocá Get API Key.",
+     "ok": "tenés una clave que empieza con nvapi-"
+    },
+    {
+     "t": "Pegá el pedido de instalación",
+     "p": "Está en la página siguiente. Claude Code te va pidiendo permiso: leé y aceptá."
+    },
+    {
+     "t": "Cargá la clave",
+     "p": "Se abre el Bloc de notas. Pegala después de NVIDIA_API_KEY= y guardá. Nunca la pegues en un chat."
+    },
+    {
+     "t": "Enseñale tu voz",
+     "p": "La primera vez te pide leer tres frases cortas. Ese registro queda en tu PC."
+    },
+    {
+     "t": "Pasalo a español",
+     "p": "Pegá el pedido \"Pasalo a español\", más abajo."
+    },
+    {
+     "t": "Hablale",
+     "p": "Probá con \"Ultron, abrí Chrome\", \"Ultron, bajá el volumen\" o \"Ultron, ¿qué hay en mi pantalla?\".",
+     "ok": "te contesta en voz alta"
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Copiá <em>y pegá</em>",
+   "sub": "Pegá cada pedido en Claude Code, en la misma carpeta de la instalación.",
+   "prompt_completo": {
+    "t": "Instalación completa",
+    "sub": "Pegalo entero en Claude Code.",
+    "texto": "Instalá OpenUltron en esta computadora con Windows. Usá solo el repositorio oficial:\nhttps://github.com/codeWithNitish01/OpenUltron\n\nSeguí su guía para agentes, docs/getting-started/voice-assistant.md, en este orden:\n\n1. Revisá si tengo Git, Python 3.11 a 3.13, uv, Node.js 22 o más nuevo y Ollama. Decime qué falta y, con mi OK, instalalo con winget. No borres ni reemplaces versiones que ya tenga.\n2. Cloná el repositorio en mi carpeta de usuario e instalá las dependencias sin la parte de Rust.\n3. Descargá en Ollama el modelo qwen3.5:2b. Es el que contesta cuando no hay internet.\n4. Creá el archivo cloud-keys.env en la carpeta .openjarvis de mi usuario con estas tres líneas:\nULTRON_PROVIDER=nvidia\nNVIDIA_API_KEY=\nOMNIROUTE_LOCAL_FALLBACK=qwen3.5:2b\nAbrímelo en el Bloc de notas para que yo pegue la clave. No me la pidas en el chat.\n5. Cuando te diga \"listo\", corré \"uv run ultron doctor\", abrí \"Start Ultron.cmd\" y dejame un acceso directo en el escritorio.\n\nReglas: explicame cada paso en una línea, sin palabras técnicas. Si algo falla, leé desktop.log y server.log en la carpeta .openjarvis, decime la causa y resolvela. No toques otros programas."
+   },
+   "pasos": [
+    {
+     "t": "Pasalo a español",
+     "prompt": "Configurá mi OpenUltron para que me escuche y me conteste en español. Guardá una copia de cada archivo antes de tocarlo.\n\n1. En cloud-keys.env agregá:\nULTRON_DESKTOP_STT=small\nULTRON_VOICE=es-MX-JorgeNeural\nULTRON_HINDI_VOICE=es-MX-JorgeNeural\n2. En src/ultron/ultron_desktop.py aparece dos veces language=\"en\". Dejá igual el de burst_text, que detecta la palabra \"Ultron\". En el otro, el que transcribe lo que digo después, poné language=\"es\".\n3. En ese archivo, al final del texto SYSTEM de la clase Brain, agregá: Always answer in Spanish.\n4. En src/ultron/server/ultron_brain.py sumá \"sí\", \"si\", \"dale\" y \"confirmo\" a _YES, solo como respuesta completa. No cambies _YES_AND.\n5. Cerrá OpenUltron, abrilo de nuevo y hagamos una prueba."
+    },
+    {
+     "t": "Conectá tu calendario y tu Gmail",
+     "prompt": "Ayudame a conectar mi Google Calendar y mi Gmail a OpenUltron. Guiame para sacar la dirección secreta iCal del calendario y una contraseña de aplicación de Gmail. Abrime cloud-keys.env para que yo las pegue en GOOGLE_CALENDAR_ICS, GMAIL_ADDRESS y GMAIL_APP_PASSWORD. No me las pidas en el chat."
+    },
+    {
+     "t": "Hablale desde el celular",
+     "prompt": "Quiero hablarle a mi OpenUltron desde Telegram. Guiame para crear el bot con @BotFather, abrime cloud-keys.env para que yo pegue el token en TELEGRAM_BOT_TOKEN y limitalo a mi propio chat."
+    },
+    {
+     "t": "Si algo no anda",
+     "prompt": "Mi OpenUltron tiene este problema: [contá qué pasa]. Leé desktop.log y server.log en la carpeta .openjarvis y la sección Troubleshooting del README. Decime la causa y arreglalo."
+    }
+   ],
+   "costo_titulo": "Qué sale de tu computadora",
+   "costo": [
+    [
+     "Tu voz",
+     "Nada: se procesa en tu PC"
+    ],
+    [
+     "Lo que ve en la pantalla",
+     "Nada: lo lee el modelo local"
+    ],
+    [
+     "El texto de tu pregunta",
+     "Va a NVIDIA"
+    ],
+    [
+     "El texto de la respuesta",
+     "Va a Microsoft, que lo pasa a voz"
+    ],
+    [
+     "Mandar un mail o apagar la PC",
+     "Espera tu confirmación"
+    ]
+   ],
+   "tips": [
+    [
+     "Qué es gratis.",
+     "OpenUltron, la API key de NVIDIA y el modelo local. Claude Code necesita un plan pago de Claude. Sin ese plan, podés instalarlo a mano con los pasos del repositorio."
+    ],
+    [
+     "Si no te escucha.",
+     "Cerrá la ventana del navegador: mientras su micrófono está prendido, la esfera del escritorio se pausa. Para confirmar una acción también podés decir \"ok\"."
+    ],
+    [
+     "Créditos.",
+     "OpenUltron es de codeWithNitish01 y usa OpenJarvis, de Stanford. Es un proyecto nuevo, sin relación con Marvel. Foto de tapa: Pat Loika, Wikimedia Commons, CC BY 2.0, recortada y editada."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés usar IA así en tu negocio?",
+   "bajada": "Escribime por WhatsApp y vemos qué conviene automatizar primero.",
+   "wa_interes": "tener un asistente de voz con IA en mi negocio"
+  }
+ },
+ "fecha": "2026-12-16"
+}
