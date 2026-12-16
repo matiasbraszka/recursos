@@ -78,7 +78,7 @@
     },
     {
      "t": "Sumá el conector a tu IA",
-     "p": "Copiá el comando de la página siguiente y reiniciá el programa."
+     "p": "Copiá el comando de \"Conectá tu IA\", más abajo, y reiniciá el programa."
     },
     {
      "t": "Conectalos",
@@ -124,15 +124,15 @@
     },
     {
      "t": "Exportar un video largo",
-     "prompt": "En mi Google Colab, conectá mi Google Drive y buscá el video [nombre del archivo]. Cortá los silencios de más de un segundo, agregale subtítulos en español y exportalo en 1080p. Si la placa lo permite, usala para exportar. Probá primero con los 30 segundos iniciales y mostrámelos."
+     "prompt": "En mi Google Colab, conectá mi Google Drive y buscá el video [nombre del archivo]. Cortá los silencios de más de un segundo, agregale subtítulos en español y exportalo en 1080p. Probá primero con los 30 segundos iniciales y mostrámelos."
     },
     {
      "t": "Pasar audios largos a texto",
-     "prompt": "En mi Google Colab, conectá mi Google Drive y pasá a texto todos los audios de la carpeta [nombre de la carpeta]. Usá un modelo abierto que funcione bien en español. Dejame un documento por audio, con los minutos marcados y un resumen de 5 puntos al principio."
+     "prompt": "En mi Google Colab, pasá a texto todos los audios de la carpeta [nombre] de mi Google Drive. Usá un modelo abierto que funcione bien en español. Dejame un documento por audio, con los minutos marcados y un resumen al principio."
     },
     {
      "t": "Antes de apagar",
-     "prompt": "Fijate qué archivos creamos en esta sesión de Google Colab y copiá a mi Google Drive los que sirven. Cuando termines, pasame la lista con la ubicación de cada uno y avisame que ya puedo apagar la placa."
+     "prompt": "Copiá a mi Google Drive los archivos que creamos en esta sesión y pasame la lista con la ubicación de cada uno. Cuando termines, avisame que ya puedo apagar la placa."
     }
    ],
    "costo_titulo": "Cuánto gasta cada placa (por hora)",
@@ -175,5 +175,13 @@
    "wa_interes": "usar Claude con Google Colab en mi negocio"
   }
  },
- "fecha": "2026-12-16"
+ "fecha": "2026-12-16",
+ "revisada": "2026-12-16",
+ "novedad": {
+  "fuentes": [
+   "https://research.google.com/colaboratory/faq.html",
+   "https://github.com/googlecolab/colab-mcp"
+  ],
+  "hasta": "2027-02-14"
+ }
 }
