@@ -70,7 +70,7 @@
     },
     {
      "t": "Pegá el pedido de instalación",
-     "p": "Está en la página siguiente. Claude Code te va pidiendo permiso: leé y aceptá."
+     "p": "Está más abajo, en \"Instalación completa\". Claude Code te va pidiendo permiso: leé y aceptá."
     },
     {
      "t": "Cargá la clave",
@@ -161,5 +161,13 @@
    "wa_interes": "tener un asistente de voz con IA en mi negocio"
   }
  },
- "fecha": "2026-12-16"
+ "fecha": "2026-12-16",
+ "revisada": "2026-12-16",
+ "novedad": {
+  "fuentes": [
+   "https://github.com/codeWithNitish01/OpenUltron",
+   "https://build.nvidia.com"
+  ],
+  "hasta": "2027-02-14"
+ }
 }
