@@ -160,5 +160,13 @@
    "bajada": "Yo uso agentes de IA todos los días para mi operación: contenido, ventas y seguimiento. Si querés armarlo en tu negocio, escribime por WhatsApp y lo vemos juntos.",
    "wa_interes": "armar un asistente de IA para mi negocio"
   }
- }
+ },
+ "fecha": "2026-12-11",
+ "novedad": {
+  "fuentes": [
+   "https://claude.com/product/claude-duet"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-11"
 }

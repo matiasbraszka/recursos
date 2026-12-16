@@ -234,6 +234,24 @@ def _descargas(r: dict, recurso: str, c: dict) -> str:
     return f'<h2>Lo que vas a <em>usar</em></h2><div class="botones">{bts}</div>{notas}'
 
 
+MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+
+
+def fecha_larga(iso: str) -> str:
+    a, m, d = iso.split("-")
+    return f"{int(d)} de {MESES[int(m) - 1]} de {a}"
+
+
+def _fechas(r: dict) -> str:
+    """Toda guía dice cuándo se subió; las de novedad, además, cuándo se revisó (Matías, 16/12/2026)."""
+    if not r.get("fecha"):
+        return ""
+    rev = r.get("revisada")
+    t = f"Publicada el {fecha_larga(r['fecha'])}" + (f" · Revisada el {fecha_larga(rev)}" if rev and rev > r["fecha"] else "")
+    nota = " · Es una novedad y puede cambiar" if r.get("novedad") else ""
+    return f'<p style="margin:10px 0 14px;font-size:13px;line-height:1.45;color:#8a94a0">{t}{nota}</p>'
+
+
 def pagina_recurso(r: dict, recurso: str, cta_link: str) -> str:
     d = RAIZ / r["slug"]
     url = f'{BASE}/{r["slug"]}/'
@@ -246,13 +264,13 @@ def pagina_recurso(r: dict, recurso: str, cta_link: str) -> str:
     indice, cuerpo = contenido(c, d, extra_blq) if c else ("", "")
     minutos = max(2, round(len(_sin_tags(cuerpo).split()) / 200))
     ld = {"@context": "https://schema.org", "@type": "HowTo" if c else "Article", "name": r["titulo"], "description": r["bajada"],
-          "image": f"{url}portada.jpg", "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}}
+          "image": f"{url}portada.jpg", **({"datePublished": r["fecha"], "dateModified": r.get("revisada") or r["fecha"]} if r.get("fecha") else {}), "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}}
     if c and c.get("p1", {}).get("pasos"):
         ld["step"] = [{"@type": "HowToStep", "name": _sin_tags(p["t"]), "text": _sin_tags(p.get("p", ""))} for p in c["p1"]["pasos"]]
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     # mini portada: se entiende que la guía arranca acá mismo (sin botones de descarga ni de "ver la guía")
     portada = (f'<section class="mini"><div class="tipo">{e(r.get("tipo", "Guía gratis")).replace(" · PDF", "")} · {minutos} min de lectura</div>'
-               f'<h1>{titulo_html}</h1><p class="bajada">{e(r["bajada"])}</p>'
+               f'<h1>{titulo_html}</h1>{_fechas(r)}<p class="bajada">{e(r["bajada"])}</p>'
                + ('<ul class="puntos">' + "".join(f"<li>{e(p)}</li>" for p in r.get("puntos", [])) + "</ul>")
                + (indice if c else f'<div class="botones"><a class="btn prim" href="{e(recurso)}" target="_blank" rel="noopener">{e(r.get("boton", "Abrir el recurso"))}</a></div>')
                + "</section>")

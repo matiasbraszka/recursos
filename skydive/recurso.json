@@ -144,5 +144,14 @@
    "titulo_html": "Activá Skydive<br>y manejá tu Mac<br><em>con la voz</em>",
    "bajada": "Requisitos, activación paso a paso y 6 órdenes para probar hoy."
   }
- }
+ },
+ "fecha": "2026-12-16",
+ "novedad": {
+  "fuentes": [
+   "https://openai.com/index/meet-skydive/",
+   "https://help.openai.com/articles/20001745"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-16"
 }

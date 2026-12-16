@@ -192,5 +192,14 @@
    "bajada": "Escribime por WhatsApp y vemos qué tareas darle y cómo conectarlo en tu operación.",
    "wa_interes": "poner un agente de IA a trabajar en mi negocio"
   }
- }
+ },
+ "fecha": "2026-12-10",
+ "novedad": {
+  "fuentes": [
+   "https://claude.com/product/claude-duet",
+   "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-10"
 }

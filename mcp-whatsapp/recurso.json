@@ -179,5 +179,13 @@
    "bajada": "Lo armamos juntos: configuración, reglas, prueba y puesta en marcha. Escribime por WhatsApp y lo vemos.",
    "wa_interes": "un agente de WhatsApp con IA para mi negocio"
   }
- }
+ },
+ "fecha": "2026-12-12",
+ "novedad": {
+  "fuentes": [
+   "https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-12"
 }

@@ -118,5 +118,13 @@
    "bajada": "Uso este tipo de sistemas todos los días para trabajar sin frenar. Si querés armarlo en tu equipo o tu negocio, escribime por WhatsApp y lo vemos juntos.",
    "wa_interes": "armar mi entorno de IA sin límites para trabajar"
   }
- }
+ },
+ "fecha": "2026-12-11",
+ "novedad": {
+  "fuentes": [
+   "https://raw.githubusercontent.com/tashfeenahmed/freellmapi/main/README.md"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-11"
 }

@@ -16,7 +16,7 @@ recurso.json:
   "cta_bajada": "Escribime por DM y vemos cómo armarlo en tu operación." }
 Imprime la URL pública.
 """
-import html, json, shutil, sys
+import datetime, html, json, shutil, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
@@ -35,6 +35,10 @@ def main(ruta: str) -> None:
     sys.path.insert(0, str(RAIZ)); import sitio  # noqa: E402 (python -I no agrega la carpeta del script)
     r = json.loads(Path(ruta).read_text("utf-8"))
     d = RAIZ / r["slug"]; d.mkdir(exist_ok=True)
+    previo = json.loads((d / "recurso.json").read_text("utf-8")) if (d / "recurso.json").exists() else {}
+    for k in ("fecha", "revisada", "novedad"):  # republicar no borra la fecha de subida ni la saca de la rotación de novedades
+        if previo.get(k) and not r.get(k): r[k] = previo[k]
+    r.setdefault("fecha", datetime.date.today().isoformat())
     if r.get("archivo"):
         src = Path(r["archivo"])
         if src.exists(): shutil.copy(src, d / src.name)
