@@ -1,0 +1,148 @@
+{
+ "slug": "skydive",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "Cómo activar Skydive y manejar tu Mac con la voz",
+ "resaltar": "manejar tu Mac con la voz",
+ "bajada": "Skydive es la función nueva de ChatGPT que mira tu pantalla, mueve el mouse y escribe por vos. Acá tenés quién puede usarla, cómo se activa y qué pedirle el primer día.",
+ "puntos": [
+  "Cómo saber si tu plan y tu país la tienen",
+  "La activación paso a paso, con los permisos de la Mac",
+  "6 órdenes listas para probar hoy"
+ ],
+ "archivo": "E:\\reels\\EST-0142\\lead-magnet\\skydive.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0142\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés que la IA te saque trabajo del negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas tuyas se pueden automatizar, tengas Mac o Windows.",
+ "wa_interes": "automatizar tareas de mi negocio con IA",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0142/lead-magnet",
+  "slug": "skydive",
+  "tema": "activar Skydive",
+  "titulo": "Cómo activar Skydive y manejar tu Mac con la voz",
+  "resaltar": "manejar tu Mac con la voz",
+  "titulo_html": "Activá Skydive y <em>manejá tu Mac</em> <span style=\"color:#66A3E0\">con la voz</span>",
+  "bajada": "Skydive es la función nueva de ChatGPT que mira tu pantalla, mueve el mouse y escribe por vos. Acá tenés quién puede usarla, cómo se activa y qué pedirle el primer día.",
+  "puntos": [
+   "Cómo saber si tu plan y tu país la tienen",
+   "La activación paso a paso, con los permisos de la Mac",
+   "6 órdenes listas para probar hoy"
+  ],
+  "p1": {
+   "h2": "Activalo en <em>5 pasos</em>",
+   "opciones": [
+    {
+     "t": "Sabés si lo podés usar",
+     "p": "Solo en Mac y con plan Pro o Business Premium. En Windows todavía no está."
+    },
+    {
+     "t": "Lo dejás funcionando",
+     "p": "Con los permisos bien dados y el atajo de teclado listo."
+    },
+    {
+     "t": "Le das tareas reales",
+     "p": "6 órdenes para copiar y la forma de frenarlo en un segundo."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revisá que tu Mac y tu plan sirvan",
+     "p": "Necesitás macOS 26 o posterior y ChatGPT Pro o Business Premium. Plus y Business Standard no lo incluyen."
+    },
+    {
+     "t": "Actualizá la app de ChatGPT",
+     "p": "Tiene que ser la app de Mac, en su última versión. Desde el navegador no aparece."
+    },
+    {
+     "t": "Tocá el ícono de Skydive",
+     "p": "Está abajo a la izquierda, al lado de tu perfil.",
+     "ok": "se abre la configuración inicial."
+    },
+    {
+     "t": "Dale los permisos",
+     "p": "Grabación de pantalla para que vea, Accesibilidad para que haga clic y escriba, y Micrófono si le vas a hablar."
+    },
+    {
+     "t": "Abrilo con el atajo",
+     "p": "Control + Espacio. Con Comando + D pasás de voz a texto.",
+     "ok": "le preguntás qué ve en tu pantalla y te contesta bien."
+    }
+   ],
+   "aviso": "<b>Ojo con el país:</b> el plan Pro no lo tiene en el Espacio Económico Europeo (incluye España), Reino Unido ni Suiza. Business Premium sí, en todos los países donde funciona ChatGPT."
+  },
+  "p2": {
+   "h1": "Qué pedirle <em>el primer día</em>",
+   "sub": "Decíselo en voz alta o pegalo escrito. Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Que te enseñe",
+     "etiqueta": "ORDEN",
+     "prompt": "Mostrame en la pantalla dónde se activa [el modo oscuro]. Señalámelo, no lo cambies todavía."
+    },
+    {
+     "t": "Que ordene",
+     "etiqueta": "ORDEN",
+     "prompt": "Mirá mi carpeta [Descargas] y proponeme cómo ordenarla por tipo de archivo. No muevas ni borres nada hasta que te diga que sí."
+    },
+    {
+     "t": "Que arregle una presentación",
+     "etiqueta": "ORDEN",
+     "prompt": "En esta presentación, cambiá el gráfico de la diapositiva [3] a barras y poné la leyenda abajo."
+    },
+    {
+     "t": "Que pase datos",
+     "etiqueta": "ORDEN",
+     "prompt": "Tomá los nombres y teléfonos de [esta página] y cargalos en [esta planilla], una persona por fila. Si falta un dato, dejá la celda vacía."
+    },
+    {
+     "t": "Que te prepare una respuesta",
+     "etiqueta": "ORDEN",
+     "prompt": "Leé este correo y escribí un borrador de respuesta corto y amable que diga [tu respuesta]. No lo envíes."
+    },
+    {
+     "t": "Que te guíe en un programa nuevo",
+     "etiqueta": "ORDEN",
+     "prompt": "Quiero aprender a [recortar un fondo] en este programa. Marcame dónde hacer clic, de a un paso, y esperá a que lo haga yo."
+    }
+   ],
+   "costo_titulo": "Cuánto uso te da por semana",
+   "costo": [
+    [
+     "Pro 100 o Business Premium",
+     "unas 5 horas"
+    ],
+    [
+     "Pro 200",
+     "unas 10 horas"
+    ],
+    [
+     "Pro 500",
+     "unas 25 horas"
+    ]
+   ],
+   "tips": [
+    [
+     "Para frenarlo.",
+     "Tocá el botón Stop o apretá Esc dos veces seguidas. También podés mover el mouse: el tuyo tiene prioridad."
+    ],
+    [
+     "Cuidá tu cupo.",
+     "Esas horas salen del mismo uso que ChatGPT Work y Codex. Y también cuenta el tiempo que pasa escuchándote: cerralo al terminar."
+    ],
+    [
+     "Miralo en lo delicado.",
+     "Antes de enviar mensajes, borrar archivos o usar datos privados, revisá vos."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés que la IA te saque trabajo del negocio?",
+   "bajada": "Escribime y vemos qué tareas tuyas se pueden automatizar, tengas Mac o Windows.",
+   "wa_interes": "automatizar tareas de mi negocio con IA"
+  },
+  "portada": {
+   "titulo_html": "Activá Skydive<br>y manejá tu Mac<br><em>con la voz</em>",
+   "bajada": "Requisitos, activación paso a paso y 6 órdenes para probar hoy."
+  }
+ }
+}
