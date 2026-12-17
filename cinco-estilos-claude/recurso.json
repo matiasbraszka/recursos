@@ -1,0 +1,151 @@
+{
+ "slug": "cinco-estilos-claude",
+ "tipo": "Paquete de skills + guía",
+ "titulo": "Los 5 estilos de edición para instalar en tu Claude y armar reels de tu negocio",
+ "resaltar": "armar reels de tu negocio",
+ "bajada": "Cinco skills listas: pantalla dividida, motion graphics, podcast, pixel art y pizarra con iPad. Las instalás una vez, cargás tu marca y le pedís el video a Claude.",
+ "puntos": [
+  "Las 5 skills con sus reglas, sus plantillas y los programas que arman el video",
+  "La ficha de tu marca: colores, letras, tono y llamado a la acción",
+  "El pedido exacto para usar cada estilo"
+ ],
+ "archivo": "E:\\reels\\EST-0089\\lead-magnet\\cinco-estilos.zip",
+ "boton": "Descargar las 5 skills",
+ "portada": "E:\\reels\\EST-0089\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés que armemos el sistema de contenido de tu negocio?",
+ "cta_bajada": "Escribime y vemos qué estilo te conviene y cómo hacerlo todas las semanas.",
+ "wa_interes": "armar el sistema de contenido de mi negocio con Claude",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0089/lead-magnet",
+  "slug": "cinco-estilos-claude",
+  "tema": "editar reels con cinco estilos en Claude",
+  "titulo": "Los 5 estilos de edición para instalar en tu Claude y armar reels de tu negocio",
+  "resaltar": "armar reels de tu negocio",
+  "titulo_html": "Los 5 estilos de edición para instalar en tu <em>Claude</em> <span style=\"color:#66A3E0\">y armar reels de tu negocio</span>",
+  "bajada": "Cinco skills listas: pantalla dividida, motion graphics, podcast, pixel art y pizarra con iPad. Las instalás una vez, cargás tu marca y le pedís el video a Claude.",
+  "puntos": [
+   "Las 5 skills con sus reglas, sus plantillas y los programas que arman el video",
+   "La ficha de tu marca: colores, letras, tono y llamado a la acción",
+   "El pedido exacto para usar cada estilo"
+  ],
+  "p1": {
+   "h2": "Instalalos en <em>5 pasos</em>",
+   "opciones": [
+    {
+     "t": "Un paquete",
+     "p": "Cinco skills en una sola descarga. No son prompts sueltos."
+    },
+    {
+     "t": "Con tu marca",
+     "p": "Completás una ficha y los cinco estilos salen con tus colores."
+    },
+    {
+     "t": "En tu computadora",
+     "p": "El video se arma ahí. Necesitás Claude Code en Windows o Mac."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Descargá el paquete",
+     "p": "Tocá el botón de la página y descomprimí el archivo. Te queda una carpeta que se llama cinco-estilos."
+    },
+    {
+     "t": "Abrí Claude Code en esa carpeta",
+     "p": "Si no lo tenés, se instala desde claude.com/claude-code."
+    },
+    {
+     "t": "Pegale este pedido",
+     "p": "\"Leé LEEME.md e instalame las cinco skills. Pedime permiso antes de instalar los programas que falten.\"",
+     "ok": "te avisa que las cinco skills están en tu carpeta de Claude."
+    },
+    {
+     "t": "Completá tu marca",
+     "p": "Decile \"completemos mi-marca.md\". Son 6 preguntas y te sirve para todos los videos."
+    },
+    {
+     "t": "Cerrá y volvé a abrir Claude Code",
+     "p": "Poné tu video en una carpeta nueva, abrilo ahí y usá un pedido de la página que sigue.",
+     "ok": "te deja el video terminado y una hoja con fotos para revisarlo."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> el video hablando o la voz los ponés vos. El paquete edita, no trae avatar ni voz artificial."
+  },
+  "p2": {
+   "h1": "Qué pedirle <em>en cada estilo</em>",
+   "sub": "Pegalo tal cual y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Pantalla dividida",
+     "etiqueta": "PARA EXPLICAR UNA HERRAMIENTA",
+     "prompt": "Editame [vos.mp4] en estilo pantalla dividida. Las capturas están en [material]. Que cada una aparezca cuando la nombro."
+    },
+    {
+     "t": "Motion graphics",
+     "etiqueta": "PARA MOSTRAR UN DATO",
+     "prompt": "Con [voz.mp3] haceme un reel en estilo motion graphics. El dato principal es [12 horas por semana]. Mostrame la hoja antes del video."
+    },
+    {
+     "t": "Podcast",
+     "etiqueta": "PARA OPINAR O CONTAR",
+     "prompt": "De [charla.mp4] elegí 3 tramos de 25 a 45 segundos que se entiendan solos. Cuando elija uno, editalo en estilo podcast."
+    },
+    {
+     "t": "Pixel art",
+     "etiqueta": "PARA UNA ANÉCDOTA",
+     "prompt": "Con [voz.mp3] haceme un reel en estilo pixel art. Soy [pelo oscuro, anteojos, remera negra]. Que el muñeco actúe lo que cuento."
+    },
+    {
+     "t": "Pizarra con iPad",
+     "etiqueta": "PARA ENSEÑAR UN MÉTODO",
+     "prompt": "Explicá [mi método en 3 partes] en estilo pizarra con iPad, con [voz.mp3]. Una zona por parte y al final el mapa completo."
+    },
+    {
+     "t": "Para corregir",
+     "etiqueta": "EN CUALQUIERA",
+     "prompt": "En el segundo [8] cambiá [esto] por [esto otro]. No toques el resto y volvé a revisar el video completo."
+    }
+   ],
+   "costo_titulo": "Cuál usar según el tema",
+   "costo": [
+    [
+     "Noticia o tutorial",
+     "pantalla dividida"
+    ],
+    [
+     "Historia u opinión",
+     "podcast o pixel art"
+    ],
+    [
+     "Método o número",
+     "pizarra o motion graphics"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por uno.",
+     "Elegí el que mejor le queda a tu tema y hacé 3 videos antes de pasar al siguiente."
+    ],
+    [
+     "Grabá bien la voz.",
+     "Cerca del micrófono y sin eco. Todo lo que aparece en pantalla se acomoda a lo que decís."
+    ],
+    [
+     "Mirá la hoja de control.",
+     "Son 12 fotos del video. Si algo tapa la cara o se corta, pedí el arreglo antes de publicar."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés que armemos el sistema de contenido de tu negocio?",
+   "bajada": "Escribime y vemos qué estilo te conviene y cómo hacerlo todas las semanas.",
+   "wa_interes": "armar el sistema de contenido de mi negocio con Claude"
+  },
+  "portada": {
+   "titulo_html": "Los 5 estilos<br>de edición para<br><em>tu Claude</em>",
+   "bajada": "Cinco skills listas para instalar y armar reels de tu negocio.",
+   "tipo": "PAQUETE DE SKILLS + GUÍA",
+   "icono": "E:/reels/EST-0089/lead-magnet/icono.png"
+  }
+ },
+ "fecha": "2026-12-17"
+}
