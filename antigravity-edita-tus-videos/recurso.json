@@ -1,0 +1,160 @@
+{
+ "slug": "antigravity-edita-tus-videos",
+ "tipo": "Guía gratis",
+ "titulo": "Google Antigravity edita tus videos",
+ "resaltar": "edita tus videos",
+ "bajada": "La instalación completa en 3 pasos y los pedidos listos para que corte, subtitule, anime y exporte tus videos.",
+ "puntos": [
+  "La instalación paso a paso, sin saber programar",
+  "8 pedidos listos para copiar",
+  "La carpeta armada con las instrucciones de edición"
+ ],
+ "archivo": "E:/reels/EST-0147/lead-magnet/editor-antigravity.zip",
+ "boton": "Descargar la carpeta lista (ZIP)",
+ "portada": "E:/reels/EST-0147/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés que armemos el sistema de contenido de tu negocio?",
+ "cta_bajada": "Escribime y vemos qué parte de tu edición puede hacer la IA.",
+ "wa_interes": "armar el sistema de contenido de mi negocio con IA",
+ "palabra": "GRAVITY",
+ "contenido": {
+  "slug": "antigravity-edita-tus-videos",
+  "carpeta": "E:/reels/EST-0147/lead-magnet",
+  "p1": {
+   "h2": "Instalalo <em>en 3 pasos</em>",
+   "opciones": [
+    {
+     "k": "Antigravity",
+     "t": "El que entiende tu pedido",
+     "p": "Es el agente de Google. Le escribís en el chat y trabaja con los archivos de tu computadora."
+    },
+    {
+     "k": "Remotion",
+     "t": "El que arma el video",
+     "p": "Es el programa que Antigravity usa para cortar, subtitular, animar y exportar."
+    },
+    {
+     "k": "Tu carpeta",
+     "t": "El orden",
+     "p": "Descargala acá. Ya trae un lugar para cada cosa y las instrucciones de edición."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Instalá Antigravity",
+     "p": "Entrá a <b>antigravity.google/download</b>, elegí tu sistema y tocá descargar. En Windows casi siempre es <b>Descargar para x64</b>. Abrí el archivo, seguí el asistente y entrá con tu Gmail personal.",
+     "ok": "se abre Antigravity con tu cuenta"
+    },
+    {
+     "t": "Pedile que instale Remotion",
+     "p": "Descargá el ZIP del botón de arriba y descomprimilo en Documentos. En Antigravity tocá <b>New Project</b> (la carpeta con un +), después <b>Add Folder</b>, elegí <b>editor-antigravity</b> y tocá <b>Create</b>.<br><br>Pegá el pedido 1 en el chat. Necesita Node.js, que es gratis: si no lo tenés, te dice cómo bajarlo. Cuando pida permiso para ejecutar algo, leé qué es y aceptá.",
+     "ok": "aparece un video de prueba que dice \"Funciona\""
+    },
+    {
+     "t": "Cargá tu video y pedí",
+     "p": "Copiá tu video en la carpeta <b>crudos</b>, completá el pedido 2 y pegalo. Antes de editar te muestra el plan.<br><br>Después miralo entero y pedí los cambios con el segundo exacto, usando el pedido 7. Es más rápido que empezar de nuevo.",
+     "ok": "el video editado aparece en la carpeta terminados"
+    }
+   ],
+   "aviso": "<b>Empezá con un video de menos de un minuto.</b> El plan gratis tiene un límite de uso que se renueva cada semana, y los videos largos lo gastan rápido.",
+   "capturas": [
+    {
+     "img": "descarga.jpg",
+     "capt": "La página oficial de descarga. Google puede cambiar la versión y los botones."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. El 1 se usa una sola vez; el 2 sirve para cada video.",
+   "prompt_completo": {
+    "t": "Las instrucciones <em>de edición</em>",
+    "sub": "Ya vienen en la carpeta. Si no querés descargarla, pegá esto en el chat y pedile a Antigravity que lo guarde como .agents/skills/editar-videos/SKILL.md.",
+    "texto": "---\nname: editar-videos\ndescription: Usala siempre que la persona pida editar, cortar, subtitular, animar o exportar un video de la carpeta crudos.\n---\n\n# Editar videos con Remotion\n\nLa persona no es programadora. Hablale en español simple y explicá cada paso en una línea.\n\n## Carpetas\n- crudos/: videos originales. Nunca los modifiques, los muevas ni los borres.\n- musica/: música y efectos de sonido que la persona puede usar.\n- logo/: logo, colores y tipografías de la marca.\n- editor/: el proyecto de Remotion. Copiá a editor/public/ lo que necesites usar.\n- terminados/: acá va el video final.\n\n## Antes de editar\n1. Mirá el video: duración, medida (vertical u horizontal) y si tiene audio.\n2. Transcribilo en la computadora, sin servicios pagos, con el tiempo de cada palabra.\n3. Mostrá el plan: qué cortás (con minuto y frase), qué animaciones sumás y cuánto va a durar. Esperá el OK.\n\n## Edición\n- Cortes: sacá silencios largos, muletillas y tomas repetidas. Nunca cortes una palabra por la mitad ni cambies el sentido.\n- Subtítulos: de 2 a 5 palabras por vez, grandes, con contraste y sincronizados con la voz. Revisá nombres propios y tildes.\n- Animaciones: solo cuando ayudan a entender lo que se dice. No tapes la cara ni los subtítulos.\n- Música: usá solo archivos de musica/. Que quede baja y nunca tape la voz. Si no hay, avisá y seguí sin música.\n- Efectos de sonido: pocos y suaves, en los cambios importantes.\n- Si es vertical, dejá libre el borde de arriba y la parte de abajo: ahí van los botones de la red social.\n\n## Antes de entregar\n1. Exportá primero una muestra de 10 segundos y pedí el OK.\n2. Exportá el video completo en MP4 a terminados/, con un nombre nuevo. Nunca pises una versión anterior.\n3. Revisá que tenga imagen y sonido hasta el final, que los subtítulos coincidan con la voz y que no haya cuadros negros.\n4. Contá en tres líneas qué hiciste y qué conviene mirar."
+   },
+   "pasos": [
+    {
+     "t": "Instalar Remotion",
+     "prompt": "Quiero usar esta carpeta para editar videos con Remotion. No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n\n1. Fijate si tengo Node.js instalado. Si falta, decime cómo bajar la versión LTS desde nodejs.org y esperá a que te avise.\n2. Creá un proyecto de Remotion en una carpeta llamada \"editor\": npx create-video@latest --yes --blank editor\n3. Entrá en \"editor\", instalá lo que haga falta con npm install y sumá las instrucciones oficiales de Remotion para agentes: npx remotion skills add\n4. Hacé un video de prueba de 3 segundos que diga \"Funciona\", exportalo a la carpeta \"terminados\" y decime cómo abrirlo.\n\nSi algo falla, leé el error, arreglalo y volvé a probar. No sigas al paso siguiente hasta que el anterior funcione."
+    },
+    {
+     "t": "Editar un video completo",
+     "prompt": "Editá el video que está en la carpeta \"crudos\" y dejalo listo para publicar en [INSTAGRAM / TIKTOK / YOUTUBE].\n\n- Formato: [VERTICAL 9:16 / HORIZONTAL 16:9]\n- Duración final: hasta [60] segundos\n- Cortes: sacá silencios, muletillas y tomas repetidas\n- Subtítulos: grandes, en [BLANCO], con la palabra importante en [AZUL]\n- Animaciones: un título al principio y un dibujo o dato cuando ayude a entender\n- Música: usá el archivo de la carpeta \"musica\", bajita\n- Final: una pantalla que diga \"[TU LLAMADO A LA ACCIÓN]\"\n\nPrimero transcribilo en mi computadora y mostrame el plan con los cortes. No edites hasta que te diga \"dale\".\nDespués exportá una muestra de 10 segundos. Cuando la apruebe, exportá el video completo a la carpeta \"terminados\"."
+    },
+    {
+     "t": "Solo los cortes",
+     "prompt": "Del video de la carpeta \"crudos\", hacé solo los cortes: sacá silencios de más de medio segundo, muletillas y frases repetidas. Si repetí una frase, quedate con la última toma.\nMostrame la lista de cortes con el minuto y la frase antes de aplicarlos. Exportalo a \"terminados\" sin subtítulos ni música."
+    },
+    {
+     "t": "Solo los subtítulos",
+     "prompt": "Agregale subtítulos al video de la carpeta \"crudos\". Transcribilo en mi computadora, sin servicios pagos.\nDe 2 a 5 palabras por vez, letra gruesa y grande, en el tercio de abajo pero sin tocar el borde, con la palabra que se está diciendo en [COLOR].\nAntes de exportar, mostrame el texto completo para que corrija nombres y marcas."
+    },
+    {
+     "t": "Una animación en un momento exacto",
+     "prompt": "En el video, cuando digo \"[FRASE]\", poné una animación que muestre [QUÉ QUERÉS QUE SE VEA].\nTiene que aparecer justo cuando empiezo la frase, durar hasta que la termino y no taparme la cara ni los subtítulos. Exportá solo ese tramo para que lo vea."
+    },
+    {
+     "t": "Música y efectos de sonido",
+     "prompt": "Sumale al video la música de la carpeta \"musica\". Bajala cuando hablo y subila apenas en las pausas. Que arranque y termine suave.\nAgregá efectos de sonido suaves solo en [EL TÍTULO Y LOS CAMBIOS DE ESCENA]. Si no hay archivos de efectos en la carpeta, decime qué efectos gratis de Remotion podés usar antes de ponerlos."
+    },
+    {
+     "t": "Pedir cambios",
+     "prompt": "Cambiá solamente esto y dejá igual todo lo demás:\n- En el segundo [00:12]: [QUÉ CAMBIAR]\n- En el segundo [00:25]: [QUÉ CAMBIAR]\nExportalo con un nombre nuevo, sin borrar la versión anterior."
+    },
+    {
+     "t": "Si algo falla",
+     "prompt": "Algo falló. Este es el mensaje que veo: [PEGÁ EL ERROR].\nExplicame en una línea qué pasó, buscá la causa, arreglalo y probalo con una muestra de 5 segundos. No empieces el proyecto de nuevo ni borres archivos."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Antigravity",
+     "Plan gratis, con límite semanal"
+    ],
+    [
+     "Remotion",
+     "Gratis para personas y empresas de hasta 3"
+    ],
+    [
+     "Node.js",
+     "Gratis"
+    ],
+    [
+     "Computadora",
+     "Windows 10 de 64 bits o macOS 13, o más nuevos"
+    ],
+    [
+     "Cuenta",
+     "Gmail personal, mayor de 18 años"
+    ]
+   ],
+   "tips": [
+    [
+     "La música la ponés vos.",
+     "Antigravity la ubica y ajusta el volumen, pero el archivo tiene que estar en la carpeta. Usá música que tengas permiso para publicar."
+    ],
+    [
+     "Si sos una empresa de 4 personas o más.",
+     "Remotion pide una licencia paga. Los precios están en remotion.dev."
+    ],
+    [
+     "Si te quedás sin uso.",
+     "Esperá a que se renueve el límite semanal o pasá a un plan pago de Google AI. Tu proyecto queda guardado en la carpeta."
+    ],
+    [
+     "Si tu cuenta es del trabajo.",
+     "Las cuentas de Google Workspace necesitan un plan de empresa. Probá con tu Gmail personal."
+    ],
+    [
+     "Si exportar tarda mucho.",
+     "Es normal: el video se arma en tu computadora. Pedí siempre una muestra corta antes del video completo."
+    ],
+    [
+     "Si no te deja entrar.",
+     "Antigravity no está disponible en todos los países. La lista está en las preguntas frecuentes de antigravity.google."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-17"
+}
