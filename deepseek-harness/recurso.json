@@ -1,0 +1,150 @@
+{
+ "slug": "deepseek-harness",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "Cómo instalar DeepSeek Harness gratis y ponerlo a trabajar en tu computadora",
+ "resaltar": "ponerlo a trabajar en tu computadora",
+ "bajada": "Es el agente de código abierto de DeepSeek: hace archivos y páginas web, maneja programas y cumple tareas programadas. Acá tenés la instalación, los modelos que le podés enchufar y qué pedirle el primer día.",
+ "puntos": [
+  "La instalación paso a paso en Windows y en Mac",
+  "Cómo usarlo con DeepSeek, con Claude o con un modelo en tu computadora",
+  "6 pedidos listos para copiar"
+ ],
+ "archivo": "E:\\reels\\EST-0145\\lead-magnet\\deepseek-harness.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0145\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés que la IA te saque trabajo del negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas tuyas se pueden automatizar.",
+ "wa_interes": "automatizar tareas de mi negocio con IA",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0145/lead-magnet",
+  "slug": "deepseek-harness",
+  "tema": "instalar DeepSeek Harness",
+  "titulo": "Cómo instalar DeepSeek Harness gratis y ponerlo a trabajar en tu computadora",
+  "resaltar": "ponerlo a trabajar en tu computadora",
+  "titulo_html": "Instalá DeepSeek Harness <em>gratis</em> <span style=\"color:#66A3E0\">y ponelo a trabajar</span>",
+  "bajada": "Es el agente de código abierto de DeepSeek: hace archivos y páginas web, maneja programas y cumple tareas programadas. Acá tenés la instalación, los modelos que le podés enchufar y qué pedirle el primer día.",
+  "puntos": [
+   "La instalación paso a paso en Windows y en Mac",
+   "Cómo usarlo con DeepSeek, con Claude o con un modelo en tu computadora",
+   "6 pedidos listos para copiar"
+  ],
+  "p1": {
+   "h2": "Instalalo en <em>5 pasos</em>",
+   "opciones": [
+    {
+     "t": "Lo dejás instalado",
+     "p": "Con el instalador oficial para Windows o para Mac con chip Apple."
+    },
+    {
+     "t": "Elegís cuánto gastás",
+     "p": "El programa es gratis. El modelo se paga por uso, salvo que corra en tu computadora."
+    },
+    {
+     "t": "Le das tareas reales",
+     "p": "6 pedidos para copiar, con los permisos bien puestos."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Bajá el instalador oficial",
+     "p": "Entrá a github.com/deepseek-ai/deepseek-harness/releases y elegí el de tu sistema. Cuidado con las copias: hay varias con nombre parecido."
+    },
+    {
+     "t": "Abrilo e instalalo",
+     "p": "Como cualquier programa. Si preferís no instalar nada, con Node.js alcanza este comando: npx @deepseek-ai/dsh web",
+     "ok": "se abre la pantalla para empezar una sesión."
+    },
+    {
+     "t": "Conectá un modelo",
+     "p": "En Settings, Models, pegá tu clave de DeepSeek (se crea en platform.deepseek.com) y guardá.",
+     "ok": "el modelo aparece en la caja donde escribís."
+    },
+    {
+     "t": "Elegí una carpeta de trabajo",
+     "p": "Tocá Choose workspace y creá una carpeta nueva y vacía para probar. Ahí va a guardar lo que haga."
+    },
+    {
+     "t": "Dale permiso para usar programas",
+     "p": "En Mac aceptá Accesibilidad y Grabación de pantalla. En Windows no hace falta nada. Después te pregunta programa por programa: Allow es permitir y Reject es rechazar."
+    }
+   ],
+   "aviso": "<b>Ojo:</b> DeepSeek lo publica como versión preliminar y cambia seguido. Probalo en una carpeta aparte y no le des acceso a nada delicado hasta que lo conozcas."
+  },
+  "p2": {
+   "h1": "Qué pedirle <em>el primer día</em>",
+   "sub": "Pegalo tal cual y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "La web de tu negocio",
+     "etiqueta": "PEDIDO",
+     "prompt": "Haceme una web de una sola página para [mi negocio], que vende [producto] en [ciudad]. Con portada, 3 beneficios, preguntas frecuentes y un botón que abra mi WhatsApp [número]. Guardala en esta carpeta y abrila para que la vea."
+    },
+    {
+     "t": "Ordenar una carpeta",
+     "etiqueta": "PEDIDO",
+     "prompt": "Mirá los archivos de esta carpeta y proponeme cómo ordenarlos por tipo y fecha. No muevas ni borres nada hasta que te diga que sí."
+    },
+    {
+     "t": "Una planilla lista",
+     "etiqueta": "PEDIDO",
+     "prompt": "Con los datos de [archivo], armame una planilla con [fecha, cliente y monto], el total por mes y los 5 clientes que más compraron."
+    },
+    {
+     "t": "Usar un programa por vos",
+     "etiqueta": "PEDIDO",
+     "prompt": "Abrí [Calendario] y buscame un hueco de 30 minutos para mañana a la tarde. Mostrame las opciones antes de agendar nada."
+    },
+    {
+     "t": "Una tarea programada",
+     "etiqueta": "PEDIDO",
+     "prompt": "Todos los días a las [7:00], leé los archivos nuevos de esta carpeta y dejame un resumen de 5 líneas con lo importante."
+    },
+    {
+     "t": "Que te explique",
+     "etiqueta": "PEDIDO",
+     "prompt": "Explicame en palabras simples qué archivos creaste, para qué sirve cada uno y cómo le cambio los textos yo."
+    }
+   ],
+   "costo_titulo": "Qué modelo enchufarle",
+   "costo": [
+    [
+     "DeepSeek Flash",
+     "centavos por tarea corta"
+    ],
+    [
+     "Claude",
+     "se paga por uso, con clave propia"
+    ],
+    [
+     "Uno en tu computadora",
+     "0 dólares"
+    ]
+   ],
+   "tips": [
+    [
+     "Para usar Claude.",
+     "Settings, Models, Add model provider y elegí anthropic. La suscripción de Claude no sirve acá: necesitás una clave de la API."
+    ],
+    [
+     "Para gastar cero.",
+     "Instalá Ollama, bajá un modelo y agregalo como Custom model API con la dirección http://localhost:11434/v1. Cuanto mejor sea tu placa de video, mejor va a responder."
+    ],
+    [
+     "Para las tareas programadas.",
+     "Quedan en Automation tasks. La computadora tiene que estar prendida y con el programa abierto."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés que la IA te saque trabajo del negocio?",
+   "bajada": "Escribime y vemos qué tareas tuyas se pueden automatizar.",
+   "wa_interes": "automatizar tareas de mi negocio con IA"
+  },
+  "portada": {
+   "titulo_html": "Instalá DeepSeek<br>Harness gratis<br><em>paso a paso</em>",
+   "bajada": "En Windows y en Mac, con DeepSeek, Claude o un modelo en tu computadora.",
+   "icono": "E:/reels/EST-0145/lead-magnet/ballena.png"
+  }
+ },
+ "fecha": "2026-12-16"
+}
