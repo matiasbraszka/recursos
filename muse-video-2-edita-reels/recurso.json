@@ -1,0 +1,135 @@
+{
+ "slug": "muse-video-2-edita-reels",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "Meta Muse Video 2 edita tus reels copiando el estilo de otro",
+ "resaltar": "copiando el estilo de otro",
+ "bajada": "El pedido exacto para pegar, los pasos en Higgsfield y lo que cuesta cada video.",
+ "puntos": [
+  "El pedido listo para copiar, en español y en inglés",
+  "Los 5 pasos en Higgsfield, con los límites que nadie te avisa",
+  "Cuánto cuesta hoy y cuánto después del 22/12"
+ ],
+ "archivo": "E:\\reels\\EST-0149\\lead-magnet\\muse-video-2-edita-reels.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0149\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés que armemos el sistema de contenido de tu negocio?",
+ "cta_bajada": "Escribime y vemos qué parte de tu edición puede hacer la IA.",
+ "wa_interes": "armar el sistema de contenido de mi negocio con IA",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0149/lead-magnet",
+  "slug": "muse-video-2-edita-reels",
+  "tema": "editar reels con Muse Video 2",
+  "titulo": "Meta Muse Video 2 edita tus reels copiando el estilo de otro",
+  "resaltar": "copiando el estilo de otro",
+  "titulo_html": "Meta <em>Muse Video 2</em> edita tus reels <span style=\"color:#66A3E0\">copiando el estilo de otro</span>",
+  "bajada": "El pedido exacto para pegar, los pasos en Higgsfield y lo que cuesta cada video.",
+  "puntos": [
+   "El pedido listo para copiar, en español y en inglés",
+   "Los 5 pasos en Higgsfield, con los límites que nadie te avisa",
+   "Cuánto cuesta hoy y cuánto después del 22/12"
+  ],
+  "p1": {
+   "h2": "Hacelo en <em>5 pasos</em>",
+   "opciones": [
+    {
+     "t": "Un reel de referencia",
+     "p": "Elegís uno con la edición que te gusta. La IA copia el ritmo, los cortes y los textos animados."
+    },
+    {
+     "t": "Tu video en crudo",
+     "p": "Vos hablando a cámara, sin editar."
+    },
+    {
+     "t": "Un solo pedido",
+     "p": "Lo pegás, cambiás lo que está entre corchetes y generás."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Recortá los dos videos",
+     "p": "Cada uno tiene que durar 4 segundos o más, y entre los dos no pueden pasar los 30. Ejemplo: 10 de referencia y 20 tuyos."
+    },
+    {
+     "t": "Entrá a Higgsfield y elegí Muse Video 2",
+     "p": "Usá la pestaña References. La de Edit video acepta un solo video, así que no te sirve para copiar un estilo."
+    },
+    {
+     "t": "Subilos en este orden",
+     "p": "Primero el reel de referencia (@Video1) y después el tuyo (@Video2). El pedido los nombra así."
+    },
+    {
+     "t": "Elegí formato y duración",
+     "p": "Vertical 9:16 y los mismos segundos que dura tu video. Sale en 720p."
+    },
+    {
+     "t": "Pegá el pedido y generá",
+     "p": "El costo en créditos aparece en el botón antes de generar. Miralo siempre.",
+     "ok": "el ritmo se parece al de la referencia y se entiende lo que decís."
+    }
+   ],
+   "aviso": "La IA vuelve a generar la imagen. Antes de publicar, revisá tu cara, tus manos y que los textos estén bien escritos."
+  },
+  "p2": {
+   "h1": "El pedido <em>exacto</em>",
+   "sub": "Pegalo tal cual y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Para copiar la edición",
+     "etiqueta": "EL PEDIDO PRINCIPAL",
+     "prompt": "@Video1 es solo la referencia de estilo. @Video2 es mi video en crudo. Editá @Video2 con el mismo estilo de @Video1: ritmo de cortes, acercamientos, transiciones, textos animados y colores. No uses a la persona, las marcas ni las frases de @Video1. Mantené mi cara, mi ropa, mi voz y el orden de lo que digo. Textos en español, cortos, en la parte [de arriba], sin tapar la cara. Destacá estas palabras: [palabra 1, palabra 2, palabra 3]. Dejá sin cambios el audio original de @Video2."
+    },
+    {
+     "t": "El mismo, en inglés",
+     "etiqueta": "SI EN ESPAÑOL NO TE HACE CASO",
+     "prompt": "@Video1 is only the style reference. @Video2 is my raw footage. Edit @Video2 in the same style as @Video1: cut pacing, zooms, transitions, animated text and colors. Do not use the person, brands or lines from @Video1. Keep my face, clothes, voice and the order of what I say. On-screen text in Spanish, short, at the [top], never covering my face. Highlight these words: [word 1, word 2, word 3]. Keep @Video2's original audio unchanged."
+    },
+    {
+     "t": "Para corregir",
+     "etiqueta": "CAMBIÁ UNA COSA POR VEZ",
+     "prompt": "Repetí el mismo video, con un solo cambio: en el segundo [8], [el texto tiene que decir ESTO]. Todo lo demás queda igual."
+    }
+   ],
+   "costo_titulo": "Cuánto cuesta en Higgsfield",
+   "costo": [
+    [
+     "Hasta el 22/12",
+     "1 crédito por segundo"
+    ],
+    [
+     "Después",
+     "2,75 créditos por segundo"
+    ],
+    [
+     "30 segundos, hasta el 22/12",
+     "30 créditos, unos US$ 2"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá con 10 segundos.",
+     "Sale más barato y la IA sigue mejor el pedido. Cuando te guste, hacé el resto."
+    ],
+    [
+     "Guardá tu audio.",
+     "Si la voz sale cambiada, poné tu audio original encima en CapCut."
+    ],
+    [
+     "Elegí bien la referencia.",
+     "Un reel con un solo estilo claro funciona mejor que uno con diez efectos."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés que armemos el sistema de contenido de tu negocio?",
+   "bajada": "Escribime y vemos qué parte de tu edición puede hacer la IA.",
+   "wa_interes": "armar el sistema de contenido de mi negocio con IA"
+  },
+  "portada": {
+   "titulo_html": "Muse Video 2<br>edita <em>tus reels</em>",
+   "bajada": "El pedido exacto para copiar el estilo de otro reel, paso a paso.",
+   "tipo": "GUÍA RÁPIDA + PEDIDO",
+   "icono": "E:/reels/EST-0149/lead-magnet/icono.svg"
+  }
+ },
+ "fecha": "2026-12-17"
+}
