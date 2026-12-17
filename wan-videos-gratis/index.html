@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Wan genera videos gratis en tu compu · Matías Braszka</title><meta name="description" content="Cómo instalar Wan, crear tu primer video y usar a Claude como director de cine."><link rel="canonical" href="https://recursos.matiasbraszka.com/wan-videos-gratis/"><meta property="og:type" content="article"><meta property="og:title" content="Wan genera videos gratis en tu compu · Matías Braszka"><meta property="og:description" content="Cómo instalar Wan, crear tu primer video y usar a Claude como director de cine."><meta property="og:url" content="https://recursos.matiasbraszka.com/wan-videos-gratis/"><meta property="og:image" content="https://recursos.matiasbraszka.com/wan-videos-gratis/portada.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Prompt:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap"><style>
+:root{--fondo:#FFFFFF;--texto:#0A1118;--mut:#4A5866;--suave:#6B7785;--linea:#E4E8EE;--caja:#F6F8FB;--azul:#2D68C4;--azul2:#1F4F9E;--celeste:#66A3E0;--noche:#0F212E;--crema:#FEF4E1}
+*{box-sizing:border-box}code{overflow-wrap:anywhere}html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--texto);background:var(--fondo);min-height:100vh;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--azul)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.angosto{max-width:740px;margin:0 auto}
+header{padding:14px 0;border-bottom:1px solid var(--linea);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header img{height:30px;display:block}
+.volver{font-size:14px;font-weight:700;text-decoration:none;color:var(--suave)}.volver:hover{color:var(--texto)}
+.tipo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul)}
+h1{font-family:'Prompt',sans-serif;font-size:42px;line-height:1.1;margin:10px 0 14px;font-weight:800;letter-spacing:-.6px;color:var(--texto)}
+h2{font-family:'Prompt',sans-serif;font-size:28px;line-height:1.18;margin:0 0 18px;font-weight:800;letter-spacing:-.4px}
+h1 em,h2 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--azul);font-size:1.12em;letter-spacing:0}
+h3{font-family:'Prompt',sans-serif;font-size:18px;line-height:1.3;margin:0 0 4px;font-weight:700}
+.bajada{font-size:19px;color:var(--mut);margin:0 0 22px;line-height:1.55}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}.btn.prim{background:var(--azul);color:#fff;box-shadow:0 6px 18px rgba(45,104,196,.25)}.btn.prim:hover{background:var(--azul2)}
+.btn.sec{background:#fff;color:var(--texto);border:1px solid var(--linea)}.btn.sec:hover{border-color:#C9D3E0}
+.botones{display:flex;flex-wrap:wrap;gap:10px}
+ul.puntos{list-style:none;padding:0;margin:0 0 26px}
+ul.puntos li{position:relative;padding:6px 0 6px 30px;font-size:16.5px;line-height:1.5}
+ul.puntos li::before{content:"";position:absolute;left:3px;top:13px;width:10px;height:10px;border-radius:3px;transform:rotate(45deg);background:var(--azul)}
+.mini{padding:44px 0 10px;border-bottom:1px solid var(--linea)}
+.indice{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 26px}
+.indice a{font-size:14px;font-weight:700;text-decoration:none;color:var(--texto);background:var(--caja);border:1px solid var(--linea);padding:8px 14px;border-radius:30px;transition:border-color .15s}
+.indice a:hover{border-color:var(--azul)}.indice a span{color:var(--azul);margin-right:6px}
+section.blq{padding:48px 0 6px;scroll-margin-top:76px}
+.num{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:8px}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tj{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px;box-shadow:0 1px 2px rgba(10,17,24,.04)}
+.tj .k{font-size:11.5px;font-weight:700;color:var(--azul);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.tj p{margin:4px 0 0;color:var(--mut);font-size:15px;line-height:1.5}
+.linea{position:relative;padding-left:50px;display:flex;flex-direction:column;gap:28px}
+.linea::before{content:"";position:absolute;left:17px;top:10px;bottom:10px;width:2px;background:var(--linea)}
+.pa{position:relative}.pa .k{position:absolute;left:-50px;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--azul);color:#fff;font:800 15px Prompt;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #fff}
+.pa p{margin:0;color:var(--mut)}.pa p b,.pa p strong{color:var(--texto)}
+.pa .ok{color:#1F7A4D;font-size:15px;margin-top:8px;padding:8px 12px;background:#EEF8F2;border-radius:8px;display:inline-block}
+.aviso{margin-top:28px;background:var(--crema);border:1px solid #F0DCB4;border-radius:14px;padding:16px 18px;color:#5A4512;font-size:16px}
+.aviso b{color:#3E2F0B}
+.cap{margin:28px 0 0}.cap img{width:100%;border-radius:14px;border:1px solid var(--linea);display:block;box-shadow:0 8px 24px rgba(10,17,24,.08)}.cap figcaption{font-size:14px;color:var(--suave);margin-top:8px}
+.prompt{position:relative;background:var(--caja);border:1px solid #DCE4F0;border-left:3px solid var(--azul);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.prompt .t{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul);margin-bottom:10px}
+.prompt pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:'DM Sans',sans-serif;font-size:15.5px;line-height:1.65;color:var(--texto)}
+.cor{color:var(--azul2);font-weight:700;background:#E8F0FC;border-radius:4px;padding:0 3px}
+.copiar{font:700 13px 'DM Sans';letter-spacing:0;text-transform:none;background:var(--azul);color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;flex-shrink:0}
+.copiar.ok{background:#1F7A4D}
+.sub{color:var(--mut);margin:-8px 0 20px}
+.costo{width:100%;border-collapse:collapse;font-size:15.5px}.costo td{padding:10px 0;border-bottom:1px dashed var(--linea)}.costo td:last-child{text-align:right;font-weight:700}
+.costo tr:last-child td{border:0;color:var(--azul)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tip{margin:10px 0 0;color:var(--mut);font-size:15px}.tip b{display:block;font-family:Prompt;font-size:16px;color:var(--texto)}
+.cta{background:var(--noche);color:#fff;border-radius:18px;padding:32px;margin:56px 0;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font-family:'Prompt',sans-serif;font-size:22px;font-weight:700;max-width:600px;line-height:1.3}
+.cta span{display:block;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:400;color:#B9C6D3;margin-top:6px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;text-decoration:none;color:var(--texto);background:#fff;border:1px solid var(--linea);border-radius:16px;overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(10,17,24,.10);border-color:#C9D3E0}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--caja)}
+.card .c{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:17px;line-height:1.25}.card p{margin:0;font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .ir{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--azul)}
+.buscar{width:100%;max-width:420px;padding:13px 16px;border-radius:12px;border:1px solid var(--linea);background:var(--caja);color:var(--texto);font:500 15px 'DM Sans';margin:0 0 26px;outline:none}
+.buscar:focus{border-color:var(--azul);background:#fff}
+.candado{display:flex;flex-wrap:wrap;gap:10px;max-width:460px}.candado .buscar{margin:0;flex:1;min-width:200px}.err{width:100%;color:#C03A3A;font-size:14px;margin:0}
+footer{text-align:center;font-size:13px;color:var(--suave);padding:10px 0 34px}footer img{height:24px;display:block;margin:0 auto 8px;opacity:.9}
+@media (max-width:760px){
+ body{font-size:16.5px}h1{font-size:31px}h2{font-size:24px}.bajada{font-size:17.5px}
+ .botones{flex-direction:column}.btn{text-align:center}.tarjetas,.dos{grid-template-columns:1fr}
+ .grilla{grid-template-columns:1fr 1fr;gap:12px}.card .c{padding:10px 12px 12px}.card h3{font-size:15px}.card p{display:none}
+ .cta{padding:24px;margin:44px 0}.cta p{font-size:19px}.prompt{padding:14px 14px}.prompt pre{font-size:15px}
+ .linea{padding-left:46px}.pa .k{left:-46px;width:32px;height:32px;font-size:14px}.linea::before{left:15px}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Wan genera videos gratis en tu compu", "description": "Cómo instalar Wan, crear tu primer video y usar a Claude como director de cine.", "image": "https://recursos.matiasbraszka.com/wan-videos-gratis/portada.jpg", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}, "step": [{"@type": "HowToStep", "name": "Fijate si tu computadora puede", "text": "En Windows, tocá Ctrl + Shift + Esc , entrá en Rendimiento y elegí GPU . Mirá la memoria de GPU dedicada . Para ComfyUI alcanzan 8 GB con la versión 5B. La ficha de Wan recomienda 24 GB , como una RTX 4090. Con 8 GB puede funcionar, pero más lento. Dejá libres unos 40 GB de disco."}, {"@type": "HowToStep", "name": "Instalá ComfyUI", "text": "Entrá a comfy.org/download y tocá Download Desktop . Abrí el archivo, elegí Install ComfyUI on this PC , aceptá los términos y tocá Install . Funciona en Windows 10 o más nuevo y en Mac con chip de Apple."}, {"@type": "HowToStep", "name": "Abrí la plantilla de Wan", "text": "En ComfyUI entrá en Templates , buscá Wan 2.2 5B Video Generation y tocá Download models &amp; open . Baja tres archivos, unos 18 GB en total."}, {"@type": "HowToStep", "name": "Pedile los planos a Claude y generá", "text": "Pegá el pedido 1 en Claude. Copiá el pedido en inglés del primer plano en el cuadro de texto positivo de ComfyUI ( CLIP Text Encode ). Para la primera prueba poné 49 en length : son 2 segundos. Tocá Run . Si te gusta, subilo a 121 para llegar a los 5 segundos."}]}</script></head><body><header><div class="wrap"><a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener"><img src="/assets/mb-marca-noche.png" alt="Matías Braszka"></a><a class="volver" href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></div></header><main class="wrap"><div class="angosto"><section class="mini"><div class="tipo">Guía gratis · 7 min de lectura</div><h1>Wan genera videos <em>gratis en tu compu</em></h1><p style="margin:10px 0 14px;font-size:13px;line-height:1.45;color:#8a94a0">Publicada el 17 de diciembre de 2026</p><p class="bajada">Cómo instalar Wan, crear tu primer video y usar a Claude como director de cine.</p><ul class="puntos"><li>La instalación paso a paso, sin saber programar</li><li>6 pedidos listos para copiar</li><li>Las instrucciones para que Claude escriba los planos</li></ul><nav class="indice"><a href="#descargas"><span>1</span>Lo que vas a usar</a><a href="#logras"><span>2</span>Qué vas a lograr</a><a href="#pasos"><span>3</span>Los pasos</a><a href="#prompt"><span>4</span>El prompt completo</a><a href="#de-a-uno"><span>5</span>De a uno</a><a href="#arrancar"><span>6</span>Antes de arrancar</a></nav></section><section class="blq" id="descargas"><div class="num">1 · Lo que vas a usar</div><h2>Lo que vas a <em>usar</em></h2><div class="botones"><a class="btn prim" href="director-wan.zip" target="_blank" rel="noopener">Descargar las instrucciones (ZIP)</a></div></section><section class="blq" id="logras"><div class="num">2 · Qué vas a lograr</div><h2>Qué vas a <em>lograr</em></h2><div class="tarjetas"><div class="tj"><div class="k">Wan 2.2</div><h3>El que genera el video</h3><p>Es el modelo de Alibaba. Es gratis, se descarga y permite uso comercial.</p></div><div class="tj"><div class="k">ComfyUI</div><h3>El programa donde funciona</h3><p>Es la aplicación gratuita que usa tu placa de video para generar con Wan.</p></div><div class="tj"><div class="k">Claude</div><h3>El director</h3><p>Convierte tu idea en planos y escribe el pedido de cada uno.</p></div></div></section><section class="blq" id="pasos"><div class="num">3 · Los pasos</div><h2>Tu primer video <em>en 4 pasos</em></h2><div class="linea"><div class="pa"><span class="k">1</span><h3>Fijate si tu computadora puede</h3><p>En Windows, tocá <b>Ctrl + Shift + Esc</b>, entrá en <b>Rendimiento</b> y elegí <b>GPU</b>. Mirá la <b>memoria de GPU dedicada</b>.<br><br>Para ComfyUI alcanzan <b>8 GB</b> con la versión 5B. La ficha de Wan recomienda <b>24 GB</b>, como una RTX 4090. Con 8 GB puede funcionar, pero más lento. Dejá libres unos 40 GB de disco.</p><p class="ok">Listo cuando: sabés cuántos GB tiene tu placa</p></div><div class="pa"><span class="k">2</span><h3>Instalá ComfyUI</h3><p>Entrá a <b>comfy.org/download</b> y tocá <b>Download Desktop</b>. Abrí el archivo, elegí <b>Install ComfyUI on this PC</b>, aceptá los términos y tocá <b>Install</b>. Funciona en Windows 10 o más nuevo y en Mac con chip de Apple.</p><p class="ok">Listo cuando: ComfyUI aparece como "Running"</p></div><div class="pa"><span class="k">3</span><h3>Abrí la plantilla de Wan</h3><p>En ComfyUI entrá en <b>Templates</b>, buscá <b>Wan 2.2 5B Video Generation</b> y tocá <b>Download models &amp; open</b>. Baja tres archivos, unos 18 GB en total.</p><p class="ok">Listo cuando: se abre el tablero sin avisos de modelos faltantes</p></div><div class="pa"><span class="k">4</span><h3>Pedile los planos a Claude y generá</h3><p>Pegá el pedido 1 en Claude. Copiá el pedido en inglés del primer plano en el cuadro de texto positivo de ComfyUI (<b>CLIP Text Encode</b>).<br><br>Para la primera prueba poné <b>49</b> en <b>length</b>: son 2 segundos. Tocá <b>Run</b>. Si te gusta, subilo a <b>121</b> para llegar a los 5 segundos.</p><p class="ok">Listo cuando: ves tu primer video en ComfyUI</p></div></div><div class="aviso"><b>¿Tu placa no alcanza?</b> Los pedidos de Claude te sirven igual. Podés usarlos en Comfy Cloud, la versión paga en internet, desde 20 dólares por mes.</div><figure class="cap"><img src="img/wan-github.jpg" alt="La página oficial de Wan 2.2 en GitHub." loading="lazy"><figcaption>La página oficial de Wan 2.2 en GitHub.</figcaption></figure></section><section class="blq" id="prompt"><div class="num">4 · El prompt completo</div><h2>Las instrucciones <em>del director</em></h2><p class="sub">Ya vienen en la carpeta. Si no querés descargarla, pegá esto al principio de un chat con Claude.</p><div class="prompt"><div class="t"><span>Prompt completo</span><button class="copiar" type="button">Copiar</button></div><pre># Director de cine para Wan 2.2
+
+La persona no es programadora. Hablale en español simple.
+
+## Cómo trabajás
+1. Preguntá solo lo que falte: qué se vende o se cuenta, dónde se publica, cuánto dura y si hay una imagen para usar de base.
+2. Dividí la idea en planos de 5 segundos. Un plano = una sola acción y un solo movimiento de cámara.
+3. Mostrá la lista de planos en una tabla: número, qué se ve, cámara, luz. Esperá el OK.
+4. Con el OK, escribí el pedido de cada plano en inglés y, abajo, su traducción al español.
+
+## Cómo se escribe cada pedido
+Siempre en este orden: sujeto, acción, lugar, luz, plano y cámara, estilo.
+- Entre 40 y 90 palabras, en un solo párrafo.
+- Describí lo que se ve. Nada de ideas abstractas como &quot;éxito&quot; o &quot;innovación&quot;.
+- Repetí con las mismas palabras la ropa, el pelo y el lugar del personaje en todos los planos: Wan no recuerda el plano anterior.
+- No pidas textos ni logos dentro del video: salen mal. Se agregan después, en la edición.
+- No uses caras, nombres ni marcas de personas reales sin su permiso.
+
+## Datos técnicos (Wan 2.2 5B)
+- Vertical 704x1280 u horizontal 1280x704, 24 cuadros por segundo.
+- 121 cuadros = 5 segundos. Para una prueba rápida: 49 cuadros = 2 segundos.
+- Sale sin sonido: proponé música, voz o efectos para sumar después.
+
+## Después de cada prueba
+Preguntá qué salió mal y cambiá UNA sola cosa del pedido por vez. Guardá la versión que funcionó.</pre></div></section><section class="blq" id="de-a-uno"><div class="num">5 · De a uno</div><h2>Pedidos <em>para copiar</em></h2><p class="sub">Cambiá lo que está entre corchetes. Del 1 al 4 funcionan en cualquier versión de Claude. El 5 y el 6 son para Claude Code.</p><div class="prompt"><div class="t"><span>1 · De la idea a los planos</span><button class="copiar" type="button">Copiar</button></div><pre>Sos mi director de cine. Quiero un video hecho con Wan 2.2, que genera planos de 5 segundos sin sonido.
+
+- Idea: <span class="cor">[QUÉ QUERÉS MOSTRAR]</span>
+- Para qué es: <span class="cor">[ANUNCIO / REEL / PRESENTACIÓN]</span>
+- Formato: <span class="cor">[VERTICAL 704x1280 / HORIZONTAL 1280x704]</span>
+- Duración total: <span class="cor">[15]</span> segundos
+- Estilo: <span class="cor">[REALISTA / ANIMADO / PRODUCTO EN ESTUDIO]</span>
+
+Dividilo en planos de 5 segundos, con una sola acción y un solo movimiento de cámara cada uno. Mostrame la lista en una tabla y esperá mi OK.
+Después escribime el pedido de cada plano en inglés, de 40 a 90 palabras, en este orden: sujeto, acción, lugar, luz, cámara y estilo. Abajo de cada uno, la traducción al español.</pre></div><div class="prompt"><div class="t"><span>2 · Anuncio de producto</span><button class="copiar" type="button">Copiar</button></div><pre>Escribime un pedido para Wan 2.2 de un plano de 5 segundos de mi producto: <span class="cor">[DESCRIBÍ EL PRODUCTO, MATERIAL Y COLOR]</span>.
+Tiene que verse como un anuncio filmado en estudio: fondo <span class="cor">[COLOR]</span>, luz lateral suave y la cámara acercándose despacio. El producto no cambia de forma y no aparece ningún texto.
+Dame el pedido en inglés, la traducción al español y un pedido negativo con lo que no quiero ver.</pre></div><div class="prompt"><div class="t"><span>3 · Darle movimiento a una imagen</span><button class="copiar" type="button">Copiar</button></div><pre>Voy a subir esta imagen a Wan 2.2 para que la convierta en un video de 5 segundos: <span class="cor">[ADJUNTÁ LA IMAGEN]</span>.
+Escribime el pedido en inglés. Describí solo el movimiento: qué se mueve, hacia dónde y cómo se mueve la cámara. No cambies la ropa, la cara, el producto ni el fondo. Que el movimiento sea suave y creíble.</pre></div><div class="prompt"><div class="t"><span>4 · Corregir un plano que salió mal</span><button class="copiar" type="button">Copiar</button></div><pre>Este fue el pedido que usé en Wan 2.2: <span class="cor">[PEGÁ EL PEDIDO]</span>.
+Esto salió mal: <span class="cor">[POR EJEMPLO, LA MANO SE DEFORMA / LA CÁMARA SE MUEVE MUCHO]</span>.
+Decime en una línea por qué puede pasar y reescribí el pedido cambiando una sola cosa. Marcame qué cambiaste.</pre></div><div class="prompt"><div class="t"><span>5 · Conectar ComfyUI con Claude Code</span><button class="copiar" type="button">Copiar</button></div><pre>Quiero que puedas usar ComfyUI desde Claude Code, en mi computadora y sin pagar la nube. No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.
+
+1. Revisá si tengo Python 3.10 o más nuevo. Si falta, decime cómo bajarlo de python.org y esperá.
+2. Instalá las herramientas oficiales de ComfyUI: pip install comfy-mcp &quot;comfy-cli&gt;=1.14.0&quot;
+3. Fijate si ya hay una instalación de ComfyUI que comfy-cli pueda usar. Si no hay, proponé &quot;comfy install&quot; y avisame cuánto espacio va a ocupar.
+4. Encendelo con &quot;comfy launch&quot; en una ventana aparte y dejala abierta.
+5. Conectalo: claude mcp add comfy-mcp -- comfy-mcp
+6. Decime que cierre y vuelva a abrir Claude Code.
+
+Antes de usar un comando, revisá la documentación oficial en docs.comfy.org/agent-tools/mcp por si cambió. Si algo falla, leé el error y arreglalo antes de seguir.</pre></div><div class="prompt"><div class="t"><span>6 · Generar un plano desde Claude Code</span><button class="copiar" type="button">Copiar</button></div><pre>Fijate si ComfyUI está encendido en mi computadora. Si lo está, buscá la plantilla oficial &quot;Wan 2.2 5B Video Generation&quot; y generá este plano:
+
+<span class="cor">[PEGÁ EL PEDIDO DEL PLANO]</span>
+
+- Tamaño: <span class="cor">[704x1280]</span>
+- Primero una prueba de 49 cuadros (2 segundos)
+- Si me gusta, la versión de 121 cuadros (5 segundos)
+
+Usá solo mi computadora, nunca la nube paga. Si faltan los modelos, decime cuánto pesan antes de bajarlos. Cuando termine, decime en qué carpeta quedó el video.</pre></div></section><section class="blq" id="arrancar"><div class="num">6 · Antes de arrancar</div><h2>Antes de <em>arrancar</em></h2><div class="dos"><div class="tj"><div class="k">Lo que necesitás</div><table class="costo"><tr><td>Wan 2.2</td><td>Gratis, con uso comercial</td></tr><tr><td>ComfyUI en tu computadora</td><td>Gratis</td></tr><tr><td>Claude</td><td>El plan gratis alcanza para los pedidos 1 a 4</td></tr><tr><td>Placa de video</td><td>8 GB como mínimo, 24 GB recomendados</td></tr><tr><td>Espacio en disco</td><td>Unos 18 GB los modelos, 40 GB para estar cómodo</td></tr></table></div><div class="tj"><div class="k">Tips</div><p class="tip"><b>Los videos salen sin sonido.</b>La música, la voz y los efectos se agregan después, en la edición.</p><p class="tip"><b>Para partir de una imagen.</b>En la plantilla, tocá el cuadro Load image, activalo con Ctrl + B y subí tu foto. Usá el pedido 3.</p><p class="tip"><b>Cada plano dura 5 segundos.</b>Para un video más largo, generá varios planos y unilos en tu editor.</p><p class="tip"><b>Conectar Claude Code es opcional.</b>La conexión de ComfyUI todavía está en prueba. Copiar y pegar funciona sin instalar nada más.</p><p class="tip"><b>Gratis es la versión 2.2.</b>Es la última que se puede descargar. Wan 3.0 funciona en internet y se paga.</p><p class="tip"><b>Si ComfyUI dice "Not supported".</b>Tu placa no es compatible. Usá Comfy Cloud o una computadora con placa NVIDIA.</p><p class="tip"><b>Si tarda demasiado.</b>Bajá la cantidad de cuadros y cerrá los juegos y programas que usen la placa.</p></div></div></section></div><section class="cta"><p>¿Querés usar videos con IA en tu negocio?<span>Escribime y vemos qué videos te conviene producir así.</span></p><a class="btn prim" href="https://wa.me/5492923514625?text=Hola%20Mat%C3%ADas%2C%20vengo%20del%20recurso%20%C2%ABWan%20genera%20videos%20gratis%20en%20tu%20compu%C2%BB%20y%20me%20interesa%20crear%20videos%20con%20IA%20para%20mi%20negocio." target="_blank" rel="noopener">Escribime por WhatsApp</a></section></main><footer><img src="/assets/mb-marca-noche.png" alt="Matías Braszka">Recursos gratis de IA para tu negocio · <a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></footer><script>
+document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.closest('.prompt').querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)});
+}));
+const q=document.querySelector('.buscar');
+if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(v)?'':'none')});
+</script><script>(function(){try{
+var slug=location.pathname.split('/').filter(Boolean)[0];if(!slug)return;
+var ua=navigator.userAgent||'',ref=document.referrer||'',r=(new URLSearchParams(location.search).get('r')||'').toLowerCase();
+if(/bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|headless/i.test(ua))return;
+var t=new URLSearchParams(location.search).get('t')||'';if(/^[\w-]{6,64}$/.test(t)){fetch('https://cgdwieoxjoexzlfbxrfc.supabase.co/functions/v1/ig-automatizaciones?s=1&c='+t,{mode:'no-cors',keepalive:true}).catch(function(){});history.replaceState(null,'',location.pathname);}
+var f=/^(ig|tt|yt|fb|x|li|wa)$/.test(r)?r:/Instagram/i.test(ua)||/instagram\.com/i.test(ref)?'ig':/musical_ly|BytedanceWebview|TikTok/i.test(ua)||/tiktok\.com/i.test(ref)?'tt':
+/youtube\.com|youtu\.be/i.test(ref)?'yt':/FBAN|FBAV|FB_IAB/i.test(ua)||/facebook\.com|fb\.me/i.test(ref)?'fb':/(^|\/\/)(t\.co|x\.com|twitter\.com)/i.test(ref)?'x':
+/linkedin/i.test(ua+ref)?'li':/WhatsApp/i.test(ua)||/whatsapp/i.test(ref)?'wa':(ref&&ref.indexOf(location.host)<0)?'otro':'directo';
+var id=localStorage.getItem('mb_v');if(!id){id=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random().toString(36).slice(2));localStorage.setItem('mb_v',id);}
+fetch('https://cgdwieoxjoexzlfbxrfc.supabase.co/rest/v1/rpc/recurso_visita',{method:'POST',keepalive:true,headers:{'apikey':'sb_publishable_qmvwijEpqxgNqRr8lXsI1A_UT94NitP','Content-Type':'application/json'},
+body:JSON.stringify({p_slug:slug,p_fuente:f,p_visitante:id,p_ref:ref.slice(0,200),p_movil:/Mobi|Android|iPhone/i.test(ua)})});
+}catch(e){}})();</script></body></html>
