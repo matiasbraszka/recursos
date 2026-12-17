@@ -1,0 +1,164 @@
+{
+ "slug": "crm-whatsapp-gratis",
+ "tipo": "Guía gratis · PDF",
+ "titulo": "CRM de WhatsApp gratis: el repo completo y cómo instalarlo paso a paso",
+ "resaltar": "cómo instalarlo paso a paso",
+ "bajada": "Es wacrm, un CRM de código abierto que funciona con la API oficial de WhatsApp. Acá tenés el repo, la instalación en orden y 5 textos para copiar, con los pedidos para que la IA te haga la parte técnica.",
+ "puntos": [
+  "El link al repo completo de GitHub, con licencia MIT",
+  "La instalación en 6 pasos: base de datos, internet y WhatsApp",
+  "5 textos para copiar: instalarlo, ponerle tu marca y actualizarlo"
+ ],
+ "archivo": "E:\\reels\\EST-0140\\lead-magnet\\crm-whatsapp-gratis.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0140\\lead-magnet\\portada.jpg",
+ "cta_titulo": "¿Querés este CRM funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos cómo instalarlo con tu marca y tu número.",
+ "wa_interes": "instalar el CRM de WhatsApp en mi negocio",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0140/lead-magnet",
+  "slug": "crm-whatsapp-gratis",
+  "tema": "tu CRM de WhatsApp",
+  "titulo": "CRM de WhatsApp gratis: el repo completo y cómo instalarlo paso a paso",
+  "resaltar": "cómo instalarlo paso a paso",
+  "titulo_html": "CRM de WhatsApp <em>gratis:</em> <span style=\"color:#66A3E0\">el repo y cómo instalarlo</span>",
+  "bajada": "Es wacrm, un CRM de código abierto que funciona con la API oficial de WhatsApp. Acá tenés el repo, la instalación en orden y 5 textos para copiar, con los pedidos para que la IA te haga la parte técnica.",
+  "puntos": [
+   "El link al repo completo de GitHub, con licencia MIT",
+   "La instalación en 6 pasos: base de datos, internet y WhatsApp",
+   "5 textos para copiar: instalarlo, ponerle tu marca y actualizarlo"
+  ],
+  "p1": {
+   "h2": "Instalalo en <em>6 pasos</em>",
+   "opciones": [
+    {
+     "t": "El repo completo",
+     "p": "github.com/ArnasDon/wacrm. Bandeja compartida, contactos, embudos, envíos masivos, automatizaciones e IA."
+    },
+    {
+     "t": "La instalación en orden",
+     "p": "Qué cuenta abrir, qué dato copiar y dónde pegarlo."
+    },
+    {
+     "t": "Tu marca arriba",
+     "p": "La licencia MIT te deja cambiarlo, renombrarlo y vendérselo a clientes."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Hacé tu copia del repo",
+     "p": "Entrá a github.com/ArnasDon/wacrm con tu cuenta de GitHub y tocá Fork, arriba a la derecha."
+    },
+    {
+     "t": "Creá la base de datos",
+     "p": "En supabase.com abrí un proyecto. En SQL Editor corré, en orden, todos los archivos de la carpeta supabase/migrations.",
+     "ok": "ves las tablas contacts, messages y pipelines."
+    },
+    {
+     "t": "Creá la app de WhatsApp",
+     "p": "En developers.facebook.com: Create App, tipo Business, y sumale WhatsApp. Guardá el App Secret y el Phone number ID."
+    },
+    {
+     "t": "Subilo a internet",
+     "p": "En un hosting con Node.js 22 (Hostinger, Vercel, Railway o tu servidor) importá tu copia y cargá las variables de la página 3.",
+     "ok": "entrás a tu dirección y creás tu cuenta en /signup."
+    },
+    {
+     "t": "Conectá tu número",
+     "p": "En el CRM: Settings, WhatsApp. Pegá el Phone number ID y un token permanente de Meta (el temporal vence a las 24 horas)."
+    },
+    {
+     "t": "Avisale a Meta dónde estás",
+     "p": "En WhatsApp, Configuration, Webhook poné https://tu-dominio/api/whatsapp/webhook y suscribite a messages.",
+     "ok": "te escribís desde otro celular y el mensaje cae en la bandeja."
+    }
+   ],
+   "aviso": "<b>Ojo con el número:</b> no puede estar en uso en la app de WhatsApp ni en WhatsApp Business. Probá primero con el número de prueba gratis que te da Meta.",
+   "capturas": [
+    {
+     "img": "repo.jpg",
+     "capt": "El repo en GitHub: github.com/ArnasDon/wacrm · captura del 17/12/2026"
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Copiá <em>y pegá</em>",
+   "sub": "El 1 va en tu hosting y el 4 en el CRM. Los otros son pedidos para Claude Code, parado en la carpeta del repo.",
+   "pasos": [
+    {
+     "t": "Las variables",
+     "etiqueta": "VARIABLES",
+     "prompt": "NEXT_PUBLIC_SUPABASE_URL=[Project URL de Supabase]\nNEXT_PUBLIC_SUPABASE_ANON_KEY=[anon key]\nSUPABASE_SERVICE_ROLE_KEY=[service_role key, es secreta]\nENCRYPTION_KEY=[64 caracteres, la genera el pedido 2]\nMETA_APP_SECRET=[App Secret de tu app de Meta]\nNEXT_PUBLIC_SITE_URL=https://[tu-dominio]\nNEXT_PUBLIC_APP_LOCALE=es"
+    },
+    {
+     "t": "Que te lo instale la IA",
+     "etiqueta": "PEDIDO",
+     "prompt": "Dejame andando este proyecto en mi computadora. Leé el README y la carpeta docs, instalá las dependencias, creá .env.local a partir de .env.example y generá la ENCRYPTION_KEY. Cuando falte un dato mío de Supabase o de Meta, decime dónde encontrarlo y en qué línea pegarlo. No me pidas que pegue contraseñas en el chat."
+    },
+    {
+     "t": "Ponerle tu marca",
+     "etiqueta": "PEDIDO",
+     "prompt": "Cambiá el nombre wacrm por [mi marca] en todo lo que ve el usuario, poné el logo de [ruta del archivo] y estos colores: [colores]. No toques la base de datos ni la conexión con WhatsApp, y dejá el archivo LICENSE como está."
+    },
+    {
+     "t": "Lo que la IA sabe de tu negocio",
+     "etiqueta": "TEXTO PARA EL CRM · AI AGENTS, SETUP",
+     "prompt": "Somos [negocio] y vendemos [productos] en [ciudad]. Horario: [horario]. Envíos: [cuánto tardan]. Pagos: [cuáles]. Contestá corto y sin inventar precios. Si preguntan por [algo que no está acá], pasale la conversación a una persona."
+    },
+    {
+     "t": "Actualizarlo sin romperlo",
+     "etiqueta": "PEDIDO",
+     "prompt": "Traé la última versión de ArnasDon/wacrm a mi copia sin pisar mi marca. Decime qué cambió y qué archivos nuevos de supabase/migrations tengo que correr antes. No subas nada hasta que te diga que sí."
+    }
+   ],
+   "costo_titulo": "Qué se paga y qué no",
+   "costo": [
+    [
+     "Supabase",
+     "tiene plan gratis para empezar"
+    ],
+    [
+     "Hosting",
+     "desde unos dólares por mes"
+    ],
+    [
+     "Mensajes de WhatsApp",
+     "a Meta, según su tarifa"
+    ],
+    [
+     "Respuestas con IA",
+     "por uso, con tu propia clave"
+    ],
+    [
+     "El CRM",
+     "0 dólares, sin pago por usuario"
+    ]
+   ],
+   "tips": [
+    [
+     "Para que conteste la IA.",
+     "Se prende en AI Agents, Setup, con tu clave de OpenAI o de Anthropic. Probala ahí antes de activar las respuestas automáticas."
+    ],
+    [
+     "Para que no se te cruce.",
+     "Si una persona del equipo toma la conversación, la IA deja de contestar en ese chat."
+    ],
+    [
+     "Para no perder los accesos.",
+     "Guardá la ENCRYPTION_KEY y no la cambies después de instalar: con ella se leen los datos guardados."
+    ]
+   ]
+  },
+  "cta": {
+   "titulo": "¿Querés este CRM funcionando en tu negocio?",
+   "bajada": "Escribime y vemos cómo instalarlo con tu marca y tu número.",
+   "wa_interes": "instalar el CRM de WhatsApp en mi negocio"
+  },
+  "portada": {
+   "titulo_html": "CRM de WhatsApp<br>gratis<br><em>repo + instalación</em>",
+   "bajada": "El repo completo de GitHub y los 6 pasos para instalarlo con tu marca.",
+   "icono": "E:\\reels\\EST-0140\\lead-magnet\\icono.png"
+  }
+ },
+ "fecha": "2026-12-17"
+}
