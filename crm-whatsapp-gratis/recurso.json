@@ -160,5 +160,13 @@
    "icono": "E:\\reels\\EST-0140\\lead-magnet\\icono.png"
   }
  },
- "fecha": "2026-12-17"
+ "fecha": "2026-12-17",
+ "novedad": {
+  "fuentes": [
+   "https://github.com/ArnasDon/wacrm",
+   "https://fabulacrm.tech/docs/getting-started"
+  ],
+  "hasta": "2027-02-15"
+ },
+ "revisada": "2026-12-17"
 }

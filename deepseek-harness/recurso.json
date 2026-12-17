@@ -146,5 +146,12 @@
    "icono": "E:/reels/EST-0145/lead-magnet/ballena.png"
   }
  },
- "fecha": "2026-12-16"
+ "fecha": "2026-12-16",
+ "novedad": {
+  "fuentes": [
+   "https://github.com/deepseek-ai/deepseek-harness"
+  ],
+  "hasta": "2027-02-14"
+ },
+ "revisada": "2026-12-17"
 }
