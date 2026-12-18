@@ -1,0 +1,137 @@
+{
+ "slug": "claude-ultra-gratis",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Ultra gratis por 6 meses: cómo postularte",
+ "resaltar": "gratis por 6 meses",
+ "bajada": "El link oficial, quién califica y los 5 pasos para postularte al programa Claude for Open Source, con el pedido para que Claude te escriba la postulación.",
+ "puntos": [
+  "El link oficial y los 5 pasos",
+  "Los requisitos explicados en fácil",
+  "El pedido para que Claude te escriba la postulación"
+ ],
+ "archivo": "E:/reels/EST-0160/lead-magnet/claude-ultra-gratis.zip",
+ "boton": "Descargar la lista para postularte (ZIP)",
+ "portada": "E:/reels/EST-0160/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés que Claude trabaje en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué parte de tu negocio te conviene automatizar primero.",
+ "wa_interes": "usar Claude para automatizar mi negocio",
+ "palabra": "CLAUDE",
+ "contenido": {
+  "slug": "claude-ultra-gratis",
+  "carpeta": "E:/reels/EST-0160/lead-magnet",
+  "p1": {
+   "h2": "Postulate <em>en 5 pasos</em>",
+   "opciones": [
+    {
+     "k": "Qué te dan",
+     "t": "Claude Ultra 6 meses",
+     "p": "El plan de US$ 200 por mes, gratis. Los 6 meses arrancan el día que lo activás y no se renueva solo."
+    },
+    {
+     "k": "Para quién",
+     "t": "Programadores de código abierto",
+     "p": "Gente que mantiene proyectos que otros usan o que aporta seguido a proyectos ajenos."
+    },
+    {
+     "k": "Cupos",
+     "t": "10.000 personas",
+     "p": "Revisan las postulaciones a medida que llegan, hasta llenar el cupo. Conviene no dejarlo para después."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fijate si cumplís lo básico",
+     "p": "Tenés que tener <b>18 años o más</b>, vivir en un país donde funcione Claude.ai, una <b>cuenta de GitHub con 2 años o más</b>, actividad pública de código abierto en los <b>últimos 90 días</b> y un proyecto con licencia aprobada por la OSI (MIT, Apache 2.0, BSD o GPL).",
+     "ok": "cumplís los cinco"
+    },
+    {
+     "t": "Encontrá tu número",
+     "p": "Necesitás cumplir <b>uno solo</b> de estos:<br>· <b>500+ repos</b> que dependen de tus proyectos, o <b>100+ paquetes</b>, o <b>200.000+ descargas por mes</b> (npm, PyPI, crates.io, RubyGems)<br>· Ser <b>committer o maintainer</b> de un proyecto conocido (CPython, Rust, Node.js, Kubernetes, Django, Rails, Linux)<br>· <b>100+ PR aceptados</b> en repos que no son tuyos, en los últimos 12 meses<br>· Un repo con <b>20+ colaboradores externos</b> en los últimos 12 meses<br>· Un repo con <b>puntaje de criticidad OpenSSF de 0,4</b> o más<br><br>¿No encajás justo? Si muchos dependen de tu proyecto sin que se note, postulate igual y contalo.",
+     "ok": "tenés anotado el número que te hace calificar"
+    },
+    {
+     "t": "Abrí la página oficial",
+     "p": "Entrá a <b>claude.com/contact-sales/claude-for-oss</b>. Completá nombre, apellido y mail (si ya usás Claude, el mail de tu cuenta) y elegí tu repositorio con <b>GitHub</b>. Te van a escribir al mail de tu cuenta de GitHub: que sea uno que revises.",
+     "ok": "ves tu repo elegido en el formulario"
+    },
+    {
+     "t": "Contá por qué calificás",
+     "p": "El formulario pide dos textos, en inglés: el <b>alcance e impacto</b> de tu proyecto y <b>cómo vas a usar Claude</b>. Entre los dos, menos de <b>500 palabras</b>: el link, el número que te hace calificar y una línea de uso. Usá el pedido 1 de abajo para que Claude te los escriba. <b>Postulate una sola vez</b>: las repetidas se descartan.",
+     "ok": "mandaste la postulación"
+    },
+    {
+     "t": "Esperá el mail y activalo",
+     "p": "No hay fecha fija: revisan a medida que llegan y <b>solo te escriben si te aprueban</b>. El mail trae un link de activación: tenés <b>90 días</b> para usarlo. Si ya pagabas un plan, se pausa y vuelve al terminar los 6 meses (te avisan antes).",
+     "ok": "tenés Claude Ultra activo"
+    }
+   ],
+   "aviso": "<b>¿No programás?</b> Mandale esta guía a quien hace tu web o tus sistemas: si califica, tiene 6 meses del plan más alto de Claude sin pagar.",
+   "capturas": [
+    {
+     "img": "pagina-oficial.jpg",
+     "capt": "La página oficial del programa, en claude.com."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. Funcionan en cualquier versión de Claude, también en la gratis.",
+   "pasos": [
+    {
+     "t": "Que Claude te escriba la postulación",
+     "prompt": "Quiero postularme al programa Claude for Open Source de Anthropic (6 meses gratis de Claude Ultra). Ayudame a escribir la postulación.\n\nMis datos:\n- Mi proyecto: [LINK DEL REPOSITORIO EN GITHUB]\n- Qué hace, en una línea: [QUÉ HACE]\n- El número que me hace calificar: [POR EJEMPLO: 250.000 DESCARGAS POR MES EN NPM / 120 PR ACEPTADOS EN REPOS AJENOS / 25 COLABORADORES EXTERNOS]\n- Quién lo usa o depende de él: [EMPRESAS, PROYECTOS O PAQUETES]\n- Cómo voy a usar Claude: [POR EJEMPLO: REVISAR PR, ESCRIBIR PRUEBAS, ORDENAR LOS ISSUES]\n\nEscribí dos textos en inglés, porque el formulario está en inglés:\n1. \"Tell us about the project's reach and impact\": alcance e impacto, con números concretos y sin exagerar.\n2. \"How will you use the subscription for your project?\": en qué tareas concretas me va a ahorrar tiempo.\n\nEntre los dos, menos de 500 palabras. Abajo de cada uno, la traducción al español para que lo revise.\nSi algún dato que te di no alcanza para ninguno de los requisitos, decímelo antes de escribir."
+    },
+    {
+     "t": "Revisar si calificás",
+     "prompt": "Revisá si califico para el programa Claude for Open Source. Mi usuario de GitHub es [TU USUARIO].\nCon lo que puedas ver en mi perfil público, decime cuál de estos requisitos cumplo y con qué número:\n- 500+ repos que dependen de mis proyectos, o 100+ paquetes, o 200.000+ descargas por mes\n- Committer o maintainer en un proyecto de una fundación o lenguaje conocido\n- 100+ PR aceptados en repos que no son míos en los últimos 12 meses\n- Un repo mío con 20+ colaboradores externos en los últimos 12 meses\n- Un repo mío con puntaje de criticidad OpenSSF de 0,4 o más\nSi no podés comprobarlo, decime exactamente dónde lo miro yo."
+    }
+   ],
+   "costo_titulo": "Lo que te dan",
+   "costo": [
+    [
+     "Plan",
+     "Claude Ultra (US$ 200 por mes)"
+    ],
+    [
+     "Duración",
+     "6 meses desde que lo activás"
+    ],
+    [
+     "Para activarlo",
+     "90 días desde el mail"
+    ],
+    [
+     "Renovación",
+     "No se renueva sola"
+    ],
+    [
+     "Lo que pagás",
+     "Nada"
+    ]
+   ],
+   "tips": [
+    [
+     "Postulate una sola vez.",
+     "Las postulaciones repetidas, aunque sea con otro mail, se descartan."
+    ],
+    [
+     "Revisá el spam.",
+     "El mail de aprobación llega al correo de tu cuenta de GitHub."
+    ],
+    [
+     "Números reales.",
+     "Verifican tu actividad pública en GitHub: no exageres."
+    ],
+    [
+     "Una persona, una suscripción.",
+     "Si te la dieron, no podés tener otra activa al mismo tiempo."
+    ],
+    [
+     "Puede cambiar.",
+     "El cupo y las fechas los decide Anthropic. Esta guía tiene la fecha en que se armó: revisá la página oficial antes de postularte."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-18"
+}
