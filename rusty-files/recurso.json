@@ -1,0 +1,158 @@
+{
+ "slug": "rusty-files",
+ "tipo": "Guía gratis",
+ "titulo": "Rusty Files: el explorador de Windows 17 veces más rápido",
+ "resaltar": "17 veces más rápido",
+ "bajada": "El enlace oficial, la instalación paso a paso y cómo usar su AirDrop, la vista previa y las reglas que ordenan tu carpeta de Descargas.",
+ "puntos": [
+  "El enlace oficial y la instalación, sin permisos de administrador",
+  "Cómo pasar archivos a tu otra PC o a tu Mac con Ferry",
+  "Una regla lista para ordenar tu carpeta de Descargas"
+ ],
+ "archivo": "E:/reels/EST-0155/lead-magnet/rusty-files-atajos.zip",
+ "boton": "Descargar los atajos y las reglas (ZIP)",
+ "portada": "E:/reels/EST-0155/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés que la IA te ahorre horas en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas de tu día se pueden automatizar.",
+ "wa_interes": "automatizar tareas de mi negocio con IA",
+ "palabra": "RUSTY",
+ "contenido": {
+  "slug": "rusty-files",
+  "carpeta": "E:/reels/EST-0155/lead-magnet",
+  "p1": {
+   "h2": "Instalalo y probalo <em>en 6 pasos</em>",
+   "opciones": [
+    {
+     "k": "Velocidad",
+     "t": "17 veces más rápido",
+     "p": "Copia 10.000 archivos chicos en 1 segundo (el explorador tarda 17) y abre una carpeta de 100.000 archivos en menos de un cuarto de segundo."
+    },
+    {
+     "k": "Ferry",
+     "t": "Su propio AirDrop",
+     "p": "Pasa archivos a tu otra PC o a tu Mac, cifrados y directo de un equipo al otro, sin servidores ni cuenta."
+    },
+    {
+     "k": "Gratis",
+     "t": "Sin anuncios ni cuenta",
+     "p": "Código abierto con licencia MIT. Escrito de cero en Rust, con más de 14.000 estrellas en GitHub."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fijate que tengas Windows 11",
+     "p": "Tocá <b>Inicio › Configuración › Sistema › Información</b>. Rusty Files funciona en <b>Windows 11</b> (x64 o ARM64). En Windows 10 no está probado. Para Mac hay una versión <b>beta</b> para macOS 26.",
+     "ok": "ves Windows 11 en la ficha"
+    },
+    {
+     "t": "Bajalo del lugar oficial",
+     "p": "Entrá a <a href=\"https://rustyfiles.com\"><b>rustyfiles.com</b></a> y tocá <b>Download for Windows</b>, o a <a href=\"https://github.com/gelenmedya/rustyfiles/releases/latest\"><b>github.com/gelenmedya/rustyfiles</b> › <b>Releases</b></a>. El archivo se llama <b>rustyfiles-win-Setup.exe</b> y pesa unos 50 MB.<br><br>Ojo: <b>rustyfiles.org</b> y otras páginas parecidas <b>no son oficiales</b>.",
+     "ok": "tenés rustyfiles-win-Setup.exe en Descargas"
+    },
+    {
+     "t": "Instalalo",
+     "p": "Abrí el archivo. Si Windows dice <b>\"Windows protegió su PC\"</b>, tocá <b>Más información</b> y después <b>Ejecutar de todos modos</b>: el instalador todavía no tiene firma digital, y cada versión se revisa en VirusTotal (el informe está en las notas de cada versión en GitHub).<br><br>No pide contraseña de administrador y se actualiza solo.",
+     "ok": "Rusty Files se abre y aparece en el menú Inicio"
+    },
+    {
+     "t": "Probá la vista previa",
+     "p": "Parate sobre un video, una foto o un PDF y apretá <b>Espacio</b>: se ve ahí mismo, sin abrir otro programa. Los <b>ZIP, 7z y RAR</b> se abren con doble clic, como si fueran carpetas.",
+     "ok": "un video se reproduce con la barra espaciadora"
+    },
+    {
+     "t": "Pasá un archivo a tu otra compu con Ferry",
+     "p": "Instalalo en los dos equipos, conectados a la misma red. En los dos: <b>Configuración › Ferry › Usar Ferry</b>. Vinculalos una vez: los dos muestran el mismo <b>código de 6 números</b>.<br><br>Después: clic derecho en el archivo › <b>Enviar con Ferry</b>. Si el Firewall de Windows pregunta, permitilo en <b>redes privadas</b>.",
+     "ok": "el archivo aparece en el otro equipo"
+    },
+    {
+     "t": "Ordená Descargas con una regla",
+     "p": "Abrí la carpeta <b>Descargas</b>, apretá <b>Ctrl + Shift + P</b>, escribí <b>Organizar</b> y elegí <b>Organizar carpeta</b>. Tocá <b>Agregar una regla</b>: una condición (por ejemplo, extensión <b>pdf</b>) y una acción (<b>mover</b> a Documentos/PDF).<br><br>Ejecutala a mano: te muestra la vista previa y no mueve nada hasta que tocás <b>Aplicar</b>. Si te arrepentís, se deshace.",
+     "ok": "los PDF quedaron en su carpeta"
+    }
+   ],
+   "aviso": "<b>¿Querés que Win + E y todas las carpetas abran en Rusty Files?</b> Configuración › Avanzado › <b>Establecer como administrador de archivos predeterminado</b>. Se apaga cuando quieras, y si lo desinstalás todo vuelve al explorador de Windows.",
+   "capturas": [
+    {
+     "img": "rf-web.jpg",
+     "capt": "La página oficial: rustyfiles.com."
+    },
+    {
+     "img": "rf-ferry.jpg",
+     "capt": "Ferry: los equipos de tu red y el aviso para aceptar archivos."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para Claude</em>",
+   "sub": "Opcionales. El 1 y el 2 son para Claude Code en tu compu. El 3 funciona en cualquier Claude, también en el plan gratis.",
+   "pasos": [
+    {
+     "t": "Que Claude Code lo instale por vos",
+     "prompt": "Quiero instalar Rusty Files, un explorador de archivos gratis para Windows 11. No soy programador: explicame cada paso en una línea y pedime permiso antes de bajar o abrir algo.\n\n1. Revisá que mi Windows sea 11 y si mi equipo es x64 o ARM64.\n2. Bajá el instalador SOLO de la página oficial de versiones: github.com/gelenmedya/rustyfiles/releases/latest (rustyfiles-win-Setup.exe, o rustyfiles-win-arm64-Setup.exe si mi equipo es ARM64). Nunca de otro sitio.\n3. Antes de abrirlo, mostrame cuánto pesa y el link al informe de VirusTotal que está al final de las notas de esa versión.\n4. Con mi OK, abrilo. No necesita permisos de administrador.\n5. Decime cómo encontrarlo en el menú Inicio."
+    },
+    {
+     "t": "Revisar tu carpeta de Descargas y proponer reglas",
+     "prompt": "Revisá mi carpeta de Descargas sin mover, borrar ni abrir nada: solo leé los nombres, los tamaños y las fechas.\nHaceme una tabla con el tipo de archivo (por extensión), cuántos hay, cuánto ocupan y cuántos tienen más de 30 días.\nCon eso, proponeme de 3 a 5 reglas para ordenarla con Rusty Files. Cada regla tiene una condición (nombre, extensión, tipo, tamaño o antigüedad) y una sola acción (mover a una carpeta, renombrar o mandar a la papelera).\nEscribí cada una así: \"Si [condición] → [acción]\"."
+    },
+    {
+     "t": "Armar las reglas sin Claude Code",
+     "prompt": "Así es mi carpeta de Descargas: [CONTÁ QUÉ BAJÁS SEGUIDO: FACTURAS EN PDF, FOTOS, INSTALADORES, ZIP...].\nProponeme de 3 a 5 reglas para ordenarla con Rusty Files. Cada regla tiene una condición (nombre, extensión, tipo, tamaño o antigüedad) y una sola acción (mover a una carpeta, renombrar o mandar a la papelera).\nEscribí cada una así: \"Si [condición] → [acción]\", y decime en qué orden ponerlas: la de arriba se prueba primero."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Rusty Files",
+     "Gratis, código abierto (MIT)"
+    ],
+    [
+     "Sistema",
+     "Windows 11, x64 o ARM64. Mac con macOS 26, en beta"
+    ],
+    [
+     "Instalador",
+     "Unos 50 MB"
+    ],
+    [
+     "Cuenta",
+     "No hace falta"
+    ],
+    [
+     "Claude",
+     "Opcional, solo para los pedidos"
+    ]
+   ],
+   "tips": [
+    [
+     "Habla español.",
+     "Toma el idioma de tu Windows. Si no, Configuración › General."
+    ],
+    [
+     "Todos los comandos con Ctrl + Shift + P.",
+     "Escribí lo que querés hacer y aparece."
+    ],
+    [
+     "Convertir archivos.",
+     "Clic derecho › Convertir: fotos a JPG o PNG, videos a MP3, documentos a PDF, tablas a Excel."
+    ],
+    [
+     "Pestañas y dos paneles.",
+     "Arrastrá una pestaña para ordenarla o sacala a otra ventana."
+    ],
+    [
+     "Deshacer casi todo.",
+     "Ctrl + Z deshace renombrar, copiar, mover y mandar a la papelera."
+    ],
+    [
+     "Las reglas automáticas vienen apagadas.",
+     "Primero probalas a mano. Nada se borra para siempre ni se pisa."
+    ],
+    [
+     "Para desinstalarlo.",
+     "Configuración de Windows › Aplicaciones, como cualquier programa."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-18"
+}
