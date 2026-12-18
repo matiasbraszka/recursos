@@ -1,0 +1,151 @@
+{
+ "slug": "vidiq-claude-youtube",
+ "tipo": "Guía gratis",
+ "titulo": "Claude mira tus videos de YouTube con vidIQ",
+ "resaltar": "con vidIQ",
+ "bajada": "Cómo conectarlo gratis en un minuto y 8 pedidos para investigar, crear y analizar tu canal.",
+ "puntos": [
+  "La conexión paso a paso, sin saber programar",
+  "8 pedidos listos para copiar",
+  "Qué es gratis y qué no"
+ ],
+ "archivo": "E:/reels/EST-0157/lead-magnet/pedidos-vidiq.zip",
+ "boton": "Descargar los 8 pedidos (ZIP)",
+ "portada": "E:/reels/EST-0157/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés usar Claude para el contenido de tu negocio?",
+ "cta_bajada": "Escribime y vemos qué te conviene armar primero.",
+ "wa_interes": "usar Claude para el contenido de mi negocio",
+ "palabra": "YOUTUBE",
+ "contenido": {
+  "slug": "vidiq-claude-youtube",
+  "carpeta": "E:/reels/EST-0157/lead-magnet",
+  "p1": {
+   "h2": "Conectalo <em>en 5 pasos</em>",
+   "opciones": [
+    {
+     "k": "vidIQ",
+     "t": "Los datos de YouTube",
+     "p": "Es una herramienta para creadores: sabe qué videos funcionan, qué se busca y cómo rinde cada canal."
+    },
+    {
+     "k": "Conector",
+     "t": "El puente",
+     "p": "Le da a Claude acceso a vidIQ. Se instala desde Claude, sin claves ni código."
+    },
+    {
+     "k": "Claude",
+     "t": "El que trabaja",
+     "p": "Mira tus videos, investiga y escribe con esos datos, en el mismo chat."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Abrí Claude",
+     "p": "Entrá a <b>claude.ai</b> o abrí la aplicación de escritorio. En el menú de la izquierda tocá <b>Personalizar</b> (en inglés, <b>Customize</b>).",
+     "ok": "ves las opciones Skills, Conectores y Plugins"
+    },
+    {
+     "t": "Entrá en Conectores",
+     "p": "Tocá <b>Conectores</b> (<b>Connectors</b>) y después el botón para explorar o agregar conectores.",
+     "ok": "se abre el buscador de conectores"
+    },
+    {
+     "t": "Buscá vidIQ",
+     "p": "Escribí <b>vidIQ</b> en el buscador y elegí el que dice <b>Research and create for YouTube, Instagram &amp; TikTok</b>. Tocá <b>Conectar</b>.",
+     "ok": "se abre la página de vidIQ"
+    },
+    {
+     "t": "Iniciá sesión en vidIQ",
+     "p": "Entrá con tu cuenta de vidIQ o creala gratis en ese momento. Si tenés canal, usá la misma cuenta de Google del canal. Aceptá los permisos. No hace falta ninguna clave.",
+     "ok": "vidIQ aparece como conectado"
+    },
+    {
+     "t": "Probalo",
+     "p": "Abrí un chat nuevo y pegá el pedido 1 con el link de un video tuyo. Si Claude no usa vidIQ solo, empezá el pedido con <b>Usá vidIQ</b>.",
+     "ok": "Claude te dice en qué segundos se va la gente"
+    }
+   ],
+   "aviso": "<b>¿Es gratis?</b> Sí: según vidIQ, el conector funciona incluso con su plan gratis, y lo ofrece gratis por tiempo limitado. Cada pedido gasta créditos de tu plan de vidIQ: si se terminan, esperá a que se renueven o pasá a un plan pago."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes y pegalo en un chat nuevo de Claude con vidIQ conectado.",
+   "pasos": [
+    {
+     "t": "Mirar tu video y ver dónde se va la gente",
+     "prompt": "Usá vidIQ. Mirá este video mío: [PEGÁ EL LINK].\nDecime en qué segundos se va más gente, por qué creés que pasa y qué cortarías o cambiarías.\nOrdenalo de lo que más impacto tiene a lo que menos."
+    },
+    {
+     "t": "Videos que están explotando en tu nicho",
+     "prompt": "Usá vidIQ. Buscame los videos de los últimos [30] días sobre [TU TEMA] que más superan el promedio de su canal.\nDame los 10 primeros en una tabla: título, canal, cuántas veces supera su promedio y por qué creés que funcionó."
+    },
+    {
+     "t": "Canales chicos que están creciendo",
+     "prompt": "Usá vidIQ. Buscame canales de [TU NICHO] con menos de [50 mil] suscriptores que más crecieron en los últimos 6 meses.\nPara cada uno, decime qué formato repite y qué video le cambió el ritmo."
+    },
+    {
+     "t": "Investigar una palabra clave",
+     "prompt": "Usá vidIQ. Investigá la palabra clave \"[PALABRA]\" en YouTube: búsquedas por mes, competencia y 10 palabras relacionadas con buen volumen y poca competencia.\nRecomendame cuál usar en mi próximo video y explicame por qué."
+    },
+    {
+     "t": "Títulos con puntaje de clics",
+     "prompt": "Usá vidIQ. Mi próximo video es sobre [TEMA] y le hablo a [A QUIÉN].\nProponeme 10 títulos con su puntaje de clics y quedate con los 3 mejores. Que ninguno prometa algo que el video no cumple."
+    },
+    {
+     "t": "Ideas de miniatura",
+     "prompt": "Usá vidIQ. Para el título \"[TÍTULO]\", proponeme 3 miniaturas: qué se ve, qué texto corto lleva (4 palabras como máximo) y qué emoción transmite.\nSi podés generarlas, hacelo y decime el puntaje de cada una."
+    },
+    {
+     "t": "El guion completo",
+     "prompt": "Usá vidIQ. Escribime el guion de un video de [8] minutos sobre [TEMA], mirando antes qué funcionó en los videos más vistos de ese tema.\nArrancá directo con un gancho, sin intro ni logo. Marcá entre corchetes lo que se ve en pantalla."
+    },
+    {
+     "t": "Analizar tu canal entero",
+     "prompt": "Usá vidIQ. Analizá mi canal entero de los últimos 90 días: vistas, horas de visualización, suscriptores y qué videos empujan el crecimiento.\nDecime en 5 puntos qué tengo que hacer más y qué tengo que dejar de hacer."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Cuenta de vidIQ",
+     "Gratis"
+    ],
+    [
+     "Conector de vidIQ",
+     "Gratis por tiempo limitado"
+    ],
+    [
+     "Claude",
+     "Una cuenta con Conectores (si no te aparece, pasá a Pro)"
+    ],
+    [
+     "Canal de YouTube",
+     "Solo para los pedidos 1 y 8"
+    ]
+   ],
+   "tips": [
+    [
+     "Si no ves Personalizar.",
+     "Buscá Conectores en Configuración: según la versión de Claude, está en uno u otro lado."
+    ],
+    [
+     "Para investigar no hace falta canal.",
+     "Los pedidos 2 a 7 funcionan con cualquier tema, aunque todavía no hayas subido un video."
+    ],
+    [
+     "Los números son de vidIQ.",
+     "Las búsquedas y los puntajes salen de sus datos, no de YouTube Studio. Para decisiones grandes, cruzalos con tus estadísticas."
+    ],
+    [
+     "En Claude Code también se puede.",
+     "vidIQ tiene un plugin oficial: claude plugin marketplace add vid-io/vidiq-mcp. Revisá su página antes de instalarlo."
+    ],
+    [
+     "Si un pedido gasta muchos créditos.",
+     "Pedí menos resultados (5 en vez de 10) o un período más corto."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-18"
+}
