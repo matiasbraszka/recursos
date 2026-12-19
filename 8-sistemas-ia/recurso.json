@@ -1,0 +1,182 @@
+{
+ "slug": "8-sistemas-ia",
+ "tipo": "Guía gratis",
+ "titulo": "8 sistemas con IA para vender o usar en tu negocio",
+ "resaltar": "vender o usar en tu negocio",
+ "bajada": "Qué hace cada uno, a quién se lo vendés, con qué se arma y el prompt para armarlo esta semana.",
+ "puntos": [
+  "Los 8 sistemas explicados, con el paso a paso de cada uno",
+  "9 prompts listos para copiar y pegar en Claude",
+  "Cómo ponerle precio y ofrecerlo a un negocio"
+ ],
+ "archivo": "E:/reels/EST-0162/lead-magnet/8-sistemas-ia.zip",
+ "boton": "Descargar los 9 prompts (ZIP)",
+ "portada": "E:/reels/EST-0162/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés uno de estos sistemas funcionando en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos cuál te conviene instalar primero.",
+ "wa_interes": "instalar uno de los 8 sistemas con IA en mi negocio",
+ "palabra": "OCHO",
+ "contenido": {
+  "slug": "8-sistemas-ia",
+  "carpeta": "E:/reels/EST-0162/lead-magnet",
+  "p1": {
+   "h2": "Los 8 sistemas, <em>uno por uno</em>",
+   "opciones": [
+    {
+     "k": "Empezar",
+     "t": "Un negocio de IA",
+     "p": "Elegí un sistema, armalo bien y ofrecelo a un solo rubro. Con uno alcanza para arrancar."
+    },
+    {
+     "k": "Vender",
+     "t": "A otros negocios",
+     "p": "Cobrás la instalación y un abono mensual por mantenerlo andando. Al final de la guía está el prompt para armar la oferta."
+    },
+    {
+     "k": "Usar",
+     "t": "En el tuyo",
+     "p": "Cada sistema te ahorra horas por semana o te trae clientes que hoy se te escapan."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Un agente de WhatsApp que responde y agenda",
+     "p": "<b>Qué hace.</b> Contesta cada mensaje del negocio en menos de 30 segundos, a cualquier hora, con la información real del negocio: precios, horarios, servicios. Cuando la persona quiere un turno, le ofrece horarios libres y lo agenda.<br><br><b>A quién se lo vendés.</b> Consultorios, estéticas, inmobiliarias, gimnasios, talleres: cualquier negocio que pierde clientes por tardar en contestar.<br><br><b>Con qué se arma.</b> WhatsApp Business (la API oficial de Meta), Claude como cerebro y Google Calendar para los turnos.<br><br><b>Cómo armarlo esta semana.</b> Día 1: juntá en un documento las 30 preguntas que más le hacen al negocio, con sus respuestas. Día 2 y 3: conectá el número y el agente <a href=\"https://recursos.matiasbraszka.com/mcp-whatsapp/\" target=\"_blank\" rel=\"noopener\">con esta guía</a>. Día 4: sumá el calendario. Día 5: probalo vos con 20 mensajes difíciles antes de soltarlo.",
+     "ok": "el agente contesta solo y deja un turno real en el calendario"
+    },
+    {
+     "t": "Una agencia de Meta Ads para negocios locales",
+     "p": "<b>Qué hace.</b> Claude escribe los anuncios (ángulos, textos y titulares) y Flow, la herramienta de video de Google, crea los creativos. Vos armás la campaña y la mirás una vez por semana.<br><br><b>A quién se lo vendés.</b> Negocios del barrio que quieren más clientes y no saben hacer anuncios: restaurantes, peluquerías, clínicas, tiendas.<br><br><b>Con qué se arma.</b> Claude para el texto, Google Flow para imágenes y videos, y el Administrador de anuncios de Meta.<br><br><b>Cómo armarlo esta semana.</b> Día 1: elegí un rubro y un negocio de prueba (puede ser de un conocido). Día 2: pedile a Claude 5 ángulos y 10 textos. Día 3: creá 3 videos cortos en Flow. Día 4: lanzá la campaña con poco presupuesto. Día 5 en adelante: apagá lo que no funciona y duplicá lo que sí. Si querés anuncios con personas hablando, <a href=\"https://recursos.matiasbraszka.com/anuncios-ugc/\" target=\"_blank\" rel=\"noopener\">mirá esta guía</a>.",
+     "ok": "tenés una campaña activa con 3 creativos distintos"
+    },
+    {
+     "t": "Un setter con IA que reactiva clientes antiguos",
+     "p": "<b>Qué hace.</b> Les escribe a los clientes que compraron hace meses y no volvieron, con un mensaje personal según lo que compraron, responde y los vuelve a agendar.<br><br><b>A quién se lo vendés.</b> Negocios con una lista de clientes guardada: odontólogos, estéticas, veterinarias, talleres, profesores.<br><br><b>Con qué se arma.</b> La lista de clientes (Excel o Google Sheets), Claude para escribir y responder, y WhatsApp para enviar.<br><br><b>Cómo armarlo esta semana.</b> Día 1: pedí la lista con nombre, teléfono, qué compró y cuándo. Día 2: Claude arma un mensaje distinto para cada grupo. Día 3: mandá los primeros 20 y medí cuántos contestan. Día 4 y 5: ajustá el mensaje y mandá el resto. Escribile solo a gente que ya es cliente y dejá siempre la opción de no recibir más mensajes.",
+     "ok": "al menos un cliente antiguo volvió a sacar turno"
+    },
+    {
+     "t": "Un creador de webs de venta en una tarde",
+     "p": "<b>Qué hace.</b> Una página de venta premium para un cliente, con un solo prompt: título, beneficios, testimonios, preguntas frecuentes y botón a WhatsApp. Publicada en la misma tarde.<br><br><b>A quién se lo vendés.</b> Profesionales y negocios con una web vieja o sin web: coaches, abogados, consultorios, cursos.<br><br><b>Con qué se arma.</b> Claude (o Claude Code) para escribirla y diseñarla, y Netlify o Vercel para publicarla gratis.<br><br><b>Cómo armarlo esta semana.</b> Pedile al cliente su logo, sus colores, 3 testimonios y qué vende. Pegá el prompt de abajo, revisá el texto con él y publicala. Lo que cobrás es el resultado y la velocidad, no las horas.",
+     "ok": "la página está publicada con su dominio y el botón abre WhatsApp"
+    },
+    {
+     "t": "Una máquina de contenido viral",
+     "p": "<b>Qué hace.</b> Todas las mañanas te deja un guion de reel nuevo, basado en publicaciones que ya se hicieron virales en tu tema. No copia: toma la estructura que funcionó y la cuenta con tu historia.<br><br><b>A quién se lo vendés.</b> Para tu marca o para vendérsela a creadores, profesionales y negocios que tienen que publicar y no saben qué.<br><br><b>Con qué se arma.</b> Claude Code, una lista de cuentas de referencia y una tarea programada que corre cada mañana.<br><br><b>Cómo armarlo esta semana.</b> Día 1: elegí 10 cuentas de tu tema que tengan reels virales. Día 2: armá con Claude la plantilla de guion (gancho, desarrollo, cierre). Día 3: programá la tarea diaria. Día 4 y 5: grabá los dos primeros. Acá está <a href=\"https://recursos.matiasbraszka.com/maquina/\" target=\"_blank\" rel=\"noopener\">la máquina completa</a> y <a href=\"https://recursos.matiasbraszka.com/reels-de-la-semana/\" target=\"_blank\" rel=\"noopener\">cómo armar los reels de la semana</a>.",
+     "ok": "a la mañana te espera un guion nuevo sin que lo pidas"
+    },
+    {
+     "t": "Un editor de video con IA",
+     "p": "<b>Qué hace.</b> Del video en bruto a un reel terminado: corta silencios y errores, agrega subtítulos animados, zooms y música.<br><br><b>A quién se lo vendés.</b> Creadores y negocios que graban pero no tienen tiempo de editar. También para editar los tuyos sin depender de nadie.<br><br><b>Con qué se arma.</b> Claude Code en tu computadora, con ffmpeg para cortar y una plantilla de subtítulos.<br><br><b>Cómo armarlo esta semana.</b> Seguí <a href=\"https://recursos.matiasbraszka.com/editor/\" target=\"_blank\" rel=\"noopener\">la guía del editor</a> para instalarlo. Probalo con un video tuyo de 1 minuto. Cuando te guste el resultado, guardá ese estilo como plantilla y usalo en todos.",
+     "ok": "pasás un video en bruto y sale un reel listo para subir"
+    },
+    {
+     "t": "Mensajes directos en piloto automático",
+     "p": "<b>Qué hace.</b> Alguien comenta una palabra en tu publicación y le llega el enlace por mensaje directo, solo si te sigue. Si no te sigue, le pide que te siga primero.<br><br><b>A quién se lo vendés.</b> Cualquier cuenta que regala algo o vende por Instagram: creadores, tiendas, profesionales.<br><br><b>Con qué se arma.</b> ManyChat (o la herramienta de mensajes automáticos que uses), conectada a tu Instagram.<br><br><b>Cómo armarlo esta semana.</b> Conectá tu cuenta profesional de Instagram a ManyChat. Creá una automatización: cuando alguien comenta la palabra, revisá si te sigue; si te sigue, mandá el enlace; si no, pedile que te siga y que escriba listo. Probala con una cuenta de prueba antes de publicar el reel.",
+     "ok": "comentás la palabra desde otra cuenta y te llega el enlace"
+    },
+    {
+     "t": "Un administrador de facturas",
+     "p": "<b>Qué hace.</b> Le decís en una frase qué cobraste y a quién, y la factura queda numerada, registrada en tu planilla y lista para enviar en PDF.<br><br><b>A quién se lo vendés.</b> Freelancers, profesionales y negocios chicos que hoy arman cada factura a mano.<br><br><b>Con qué se arma.</b> Claude Code, una planilla (Excel o Google Sheets) como registro y una plantilla con tu logo.<br><br><b>Cómo armarlo esta semana.</b> Día 1: armá la plantilla con tu logo y tus datos. Día 2: dale a Claude la planilla de registro. Día 3: probalo con tus últimas 5 facturas. Ojo: en países con factura electrónica obligatoria (en Argentina, la de ARCA), la factura fiscal la sigue emitiendo el sistema oficial; esto te ordena todo lo demás: presupuestos, recibos, numeración, registro y envío.",
+     "ok": "decís una frase y tenés el PDF numerado y la fila nueva en la planilla"
+    }
+   ],
+   "aviso": "<b>Elegí uno y armalo esta semana.</b> No los armes todos juntos: el que termina uno y lo hace funcionar le gana al que empieza ocho. Si vas a vender, empezá por el 1, el 3 o el 4, que son los que un negocio entiende más rápido."
+  },
+  "p2": {
+   "h1": "Los prompts <em>para copiar</em>",
+   "sub": "Uno por sistema, en el mismo orden, y uno más para venderlo. Cambiá lo que está entre corchetes. Del 1 al 5 y el 7 funcionan en cualquier versión de Claude; el 6 y el 8 son para Claude Code.",
+   "pasos": [
+    {
+     "t": "Agente de WhatsApp",
+     "prompt": "Quiero armar un agente de WhatsApp para [TIPO DE NEGOCIO] que conteste en menos de 30 segundos y agende turnos.\nEstos son los datos del negocio: [PEGÁ PRECIOS, HORARIOS, SERVICIOS, DIRECCIÓN, PREGUNTAS FRECUENTES].\n\n1. Escribime las instrucciones del agente: tono, qué puede responder, qué no, y cuándo pasarle la charla a una persona.\n2. Armá las 30 preguntas más probables con su respuesta, usando solo los datos que te pasé. Si falta un dato, preguntame.\n3. Escribí el paso a paso para que, cuando alguien pida un turno, le ofrezca 3 horarios libres de mi Google Calendar y lo agende.\n4. Dame 10 mensajes difíciles para probarlo antes de activarlo."
+    },
+    {
+     "t": "Agencia de Meta Ads",
+     "prompt": "Sos mi redactor de anuncios de Meta para [NEGOCIO] en [CIUDAD]. Vende [PRODUCTO O SERVICIO] a [QUIÉN ES EL CLIENTE].\n\n1. Dame 5 ángulos distintos para el anuncio (problema, deseo, objeción, prueba, oferta).\n2. Para cada ángulo, un texto principal de máximo 90 palabras y 3 titulares de menos de 40 caracteres.\n3. Para los 3 mejores, escribime el pedido para generar un video vertical de 8 segundos en Google Flow: qué se ve, la cámara y la luz. Sin texto dentro del video.\n4. Decime qué público y qué presupuesto diario usarías para probarlos la primera semana."
+    },
+    {
+     "t": "Setter de clientes antiguos",
+     "prompt": "Tengo esta lista de clientes que no volvieron hace más de [3] meses: [PEGÁ LA LISTA CON NOMBRE, QUÉ COMPRÓ Y CUÁNDO].\nEl negocio es [NEGOCIO] y hoy ofrece [OFERTA O NOVEDAD PARA VOLVER].\n\n1. Separalos en grupos según lo que compraron.\n2. Para cada grupo, escribí un primer mensaje de WhatsApp corto, que suene a persona y no a publicidad, que nombre lo que compró y termine con una pregunta.\n3. Escribí las respuestas para los 5 casos más comunes: \"sí, quiero\", \"cuánto sale\", \"ahora no\", \"no me escribas más\" y \"no me acuerdo\".\n4. Cuando alguien dice que sí, ofrecé 3 horarios y confirmá el turno."
+    },
+    {
+     "t": "Web de venta en una tarde",
+     "prompt": "Armame una página de venta de una sola página, en HTML con el estilo en el mismo archivo, para [NEGOCIO], que vende [PRODUCTO O SERVICIO] a [CLIENTE IDEAL].\nColores: [COLORES]. Tono: [CERCANO / PROFESIONAL / PREMIUM].\n\nPartes, en este orden: título con el resultado que consigue el cliente, subtítulo, botón a WhatsApp [NÚMERO], 3 problemas que resuelve, cómo funciona en 3 pasos, testimonios [PEGALOS], oferta, preguntas frecuentes y botón final.\nQue se vea perfecta en el celular, que cargue rápido y que no use imágenes de personas inventadas. Al final, explicame cómo publicarla gratis en Netlify arrastrando la carpeta."
+    },
+    {
+     "t": "Máquina de contenido viral",
+     "prompt": "Sos mi guionista de reels. Mi tema es [TEMA] y le hablo a [QUIÉN ME MIRA].\nEstas son publicaciones que se hicieron virales en mi tema: [PEGÁ LOS TEXTOS O LAS TRANSCRIPCIONES].\n\n1. Para cada una, decime en una línea por qué funcionó: el gancho, la promesa y el cierre.\n2. Elegí la estructura que más se repite.\n3. Escribime un guion nuevo de 30 a 45 segundos con esa estructura, pero con mi historia y mis ejemplos: [CONTÁ UN CASO TUYO].\n4. Dame 3 ganchos alternativos de menos de 10 palabras.\nNo copies frases de las publicaciones."
+    },
+    {
+     "t": "Editor de video",
+     "prompt": "Quiero que edites este video en bruto: [RUTA DEL VIDEO]. Soy [QUIÉN SOS] y el reel es para [INSTAGRAM / TIKTOK].\n\n1. Transcribilo y cortá los silencios de más de 0,4 segundos, los errores y las frases repetidas.\n2. Sumá subtítulos de 2 a 4 palabras, centrados, con la palabra que se está diciendo resaltada.\n3. Agregá un zoom suave en cada idea nueva.\n4. Exportalo vertical 1080x1920.\nAntes de exportar, mostrame la lista de cortes para que la apruebe. Si te falta una herramienta, pedime permiso antes de instalarla."
+    },
+    {
+     "t": "Mensajes directos automáticos",
+     "prompt": "Voy a regalar [RECURSO] a quien comente la palabra [PALABRA] en mi reel.\nEscribime los mensajes para la automatización de Instagram:\n\n1. Respuesta pública al comentario (3 versiones, cortas, para que no se repita siempre la misma).\n2. Mensaje directo si ya me sigue: saludo, el enlace [ENLACE] y una pregunta para seguir la charla.\n3. Mensaje si todavía no me sigue: que me siga y escriba \"listo\" para recibirlo.\n4. Mensaje 24 horas después para quien abrió el enlace, ofreciendo [MI SERVICIO] sin presionar.\nTodo con mi tono: [CERCANO / PROFESIONAL]."
+    },
+    {
+     "t": "Administrador de facturas",
+     "prompt": "Quiero que seas mi administrador de facturas. Mis datos: [NOMBRE, DOCUMENTO O CUIT, DIRECCIÓN, DATOS DE PAGO]. Mi logo está en [RUTA].\n\nCuando te diga algo como \"cobré 300 dólares a Juan Pérez por la web\", hacé esto:\n1. Tomá el número siguiente de la planilla [RUTA DE LA PLANILLA].\n2. Armá el comprobante en PDF con mi logo, el número, la fecha de hoy, el cliente, el detalle y el total.\n3. Sumá una fila en la planilla: número, fecha, cliente, detalle, monto y \"pendiente\".\n4. Escribime el mensaje para mandárselo al cliente.\nSi te falta un dato del cliente, preguntame antes de crear nada."
+    },
+    {
+     "t": "Cómo venderlo",
+     "prompt": "Ya armé [SISTEMA] y funciona. Quiero vendérselo a [TIPO DE NEGOCIO] de [CIUDAD].\n\n1. Escribime una oferta en 5 líneas: qué resuelve, qué incluye la instalación y qué incluye el abono mensual.\n2. Ayudame a poner el precio según lo que le ahorra o le hace ganar al negocio. Haceme las preguntas que necesites.\n3. Escribí el primer mensaje para ofrecerlo, corto y sin sonar a publicidad, y las respuestas a \"es caro\", \"lo tengo que pensar\" y \"ya tengo a alguien\".\n4. Armá una lista de 20 negocios de ese rubro en mi ciudad para empezar."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude",
+     "El plan gratis alcanza para probar; para armarlos en serio, el plan Pro"
+    ],
+    [
+     "Claude Code",
+     "Viene con el plan Pro de Claude (sistemas 5, 6 y 8)"
+    ],
+    [
+     "WhatsApp (sistemas 1 y 3)",
+     "Contestar a quien te escribe no se cobra; los mensajes que inicia el negocio se pagan por mensaje, según el país"
+    ],
+    [
+     "Google Flow (sistema 2)",
+     "Viene con los planes de Google AI"
+    ],
+    [
+     "ManyChat (sistema 7)",
+     "Tiene plan gratis para probar"
+    ],
+    [
+     "Netlify o Vercel (sistema 4)",
+     "Gratis para una página de venta"
+    ]
+   ],
+   "tips": [
+    [
+     "Un rubro, no todos.",
+     "«Agentes de WhatsApp para consultorios» se vende mucho más fácil que «hago cosas con IA»."
+    ],
+    [
+     "Probalo primero en tu negocio o en el de un conocido.",
+     "Un caso real con números vale más que cualquier presentación."
+    ],
+    [
+     "Cobrá instalación y abono.",
+     "La instalación paga tu tiempo; el abono paga que siga funcionando y que lo mejores."
+    ],
+    [
+     "Nunca lo sueltes sin probar.",
+     "Hacé de cliente difícil vos mismo antes de que lo use alguien real."
+    ],
+    [
+     "Con los datos de otros, permiso.",
+     "Escribile solo a gente que ya es cliente y dejá siempre la opción de no recibir más mensajes."
+    ],
+    [
+     "Una persona siempre a mano.",
+     "Los agentes tienen que poder pasarle la charla a alguien del negocio cuando no saben qué contestar."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-19"
+}
