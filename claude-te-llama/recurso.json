@@ -1,0 +1,169 @@
+{
+ "slug": "claude-te-llama",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Code te llama por teléfono",
+ "resaltar": "te llama por teléfono",
+ "bajada": "Cómo conectar Bland con Claude Code para que te llame, haga trámites por teléfono y te consulte cuando se traba.",
+ "puntos": [
+  "La conexión con Bland en 4 pasos, sin programar",
+  "6 pedidos listos para copiar",
+  "Las reglas para que te llame cuando se traba"
+ ],
+ "archivo": "E:/reels/EST-0183/lead-magnet/claude-te-llama.zip",
+ "boton": "Descargar las reglas (ZIP)",
+ "portada": "E:/reels/EST-0183/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés un agente que llame por tu negocio?",
+ "cta_bajada": "Escribime y vemos qué llamadas de tu negocio puede hacer una IA.",
+ "wa_interes": "sumar llamadas con IA a mi negocio",
+ "palabra": "LLAMADA",
+ "contenido": {
+  "slug": "claude-te-llama",
+  "carpeta": "E:/reels/EST-0183/lead-magnet",
+  "p1": {
+   "h2": "Tu primera llamada <em>en 4 pasos</em>",
+   "opciones": [
+    {
+     "k": "Bland",
+     "t": "El que hace la llamada",
+     "p": "Es un servicio de voz con IA: marca el número, habla y escucha. Se conecta a Claude Code por MCP."
+    },
+    {
+     "k": "Claude Code",
+     "t": "El que decide",
+     "p": "Arma lo que hay que decir, manda la llamada y después lee la transcripción."
+    },
+    {
+     "k": "Tu celular",
+     "t": "El que atiende",
+     "p": "Claude te llama a vos, o llama por vos a una empresa o un restaurante."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Creá tu cuenta gratis en Bland",
+     "p": "Entrá a <b>app.bland.ai</b> y registrate. La cuenta gratis trae <b>2 dólares de saldo</b> para probar. Cada minuto de llamada a Estados Unidos cuesta <b>0,14 dólares</b>; a otros países se descuenta del saldo según el país.",
+     "ok": "entrás al panel de Bland"
+    },
+    {
+     "t": "Conectá Bland con Claude Code",
+     "p": "Abrí Claude Code y pegá el <b>pedido 1</b>: agrega Bland con una sola línea.<br><br>Cerrá y volvé a abrir Claude Code, escribí <b>/mcp</b>, elegí <b>bland</b> y tocá <b>Authenticate</b>. Se abre Bland en el navegador: iniciá sesión, elegí tu organización y aprobá los permisos.",
+     "ok": "en /mcp aparece bland conectado"
+    },
+    {
+     "t": "Pedile que te llame",
+     "p": "Abrí Claude Code y pegá el <b>pedido 2</b> con tu número completo: <b>+54 9</b> y tu celular con característica, sin el 0 ni el 15.<br><br>Antes de llamar, Claude te pide permiso: es una acción que gasta saldo. Aceptá.",
+     "ok": "te suena el teléfono"
+    },
+    {
+     "t": "Dejale las reglas",
+     "p": "Bajá la carpeta de abajo y copiá el <b>CLAUDE.md</b> en la carpeta donde trabajás con Claude Code, con tu número. Desde ahí, Claude sabe cuándo y cómo llamarte, y te consulta cuando se traba en vez de adivinar.",
+     "ok": "Claude te llama solo cuando necesita una decisión"
+    }
+   ],
+   "aviso": "<b>¿Querés que Claude tenga su propio número?</b> Con la cuenta gratis llama desde números de Bland. El <b>Agent Phone Plan</b> le da un número fijo de Estados Unidos: 9,99 dólares el primer mes y después 19,99 por mes. Se activa en el panel, en <b>Billing &amp; Plans</b>.",
+   "capturas": [
+    {
+     "img": "bland-claude-code.jpg",
+     "capt": "La guía oficial de Bland para conectar Claude Code."
+    },
+    {
+     "img": "bland-conectado.jpg",
+     "capt": "Así se ve cuando quedó conectado."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. Todos se pegan en Claude Code, con Bland ya conectado.",
+   "prompt_completo": {
+    "t": "Las reglas <em>de las llamadas</em>",
+    "sub": "Ya vienen en la carpeta, en el archivo CLAUDE.md. Si no querés descargarla, pegá esto al final de tu CLAUDE.md.",
+    "texto": "## Llamadas por teléfono (Bland)\n\nMi celular: [+54 9 TU NÚMERO, SIN ESPACIOS NI GUIONES]\n\nPara llamar usás el servidor de Bland. Reglas:\n- Hablá siempre en español latino: en la llamada usá language \"es-419\" y una voz que suene bien en español (fijate con list_voices).\n- Al empezar, decí que sos un asistente de IA que llama de mi parte.\n- Antes de cada llamada, mostrame a quién llamás y qué vas a decir.\n- Después de cada llamada, esperá que termine con wait_for_call, leé la transcripción con get_call_log y contame en 3 líneas qué pasó.\n- Nunca des datos de tarjetas, claves ni documentos en una llamada.\n\n### Cuando te trabás\nSi estás en una tarea larga y te trabás, o tenés que elegir entre caminos que cambian el resultado, no adivines:\n1. Llamame a mi celular. Contame en dos frases dónde estás y cuáles son las opciones.\n2. Preguntame cuál elijo y esperá mi respuesta.\n3. Leé la transcripción y seguí con lo que te dije.\nComo mucho, una llamada cada 30 minutos. Si no atiendo, dejá un mensaje corto y seguí con lo que no dependa de mí."
+   },
+   "pasos": [
+    {
+     "t": "Conectar Bland con Claude Code",
+     "prompt": "Conectá el servidor de Bland a Claude Code para todas mis carpetas. Corré este comando:\nclaude mcp add --scope user --transport http bland https://api.bland.ai/v1/mcp\nDespués decime cómo iniciar sesión en Bland y esperá a que te avise que terminé."
+    },
+    {
+     "t": "Tu primera llamada",
+     "prompt": "Usá Bland para llamarme a mi celular: [+54 9 TU NÚMERO].\nHablame en español latino (language \"es-419\"), decime hola y preguntame cómo va mi día.\nCuando corte, leé la transcripción y contame qué te dije."
+    },
+    {
+     "t": "Que espere en línea por vos",
+     "prompt": "Llamá a [EMPRESA] al [NÚMERO DE ATENCIÓN AL CLIENTE].\n- Pasá el menú de opciones (usá ivr_mode) hasta llegar a una persona. Si te ponen en espera, quedate esperando.\n- Cuando atienda alguien, explicá esto: [TU PROBLEMA, EN UNA O DOS FRASES]. Mi nombre es [NOMBRE] y mi número de cliente es [NÚMERO].\n- Pedí el número de reclamo y el plazo.\n- Si te piden un dato que no te di, decí que me lo consultás y cortá.\nPoné una duración máxima de 60 minutos. Al final, pasame el resumen y el número de reclamo."
+    },
+    {
+     "t": "Reservar una mesa",
+     "prompt": "Llamá a [RESTAURANTE] al [NÚMERO] y reservá una mesa para [CANTIDAD] personas hoy a las [HORA], a nombre de [NOMBRE].\nSi a esa hora no hay lugar, aceptá entre las [HORA] y las [HORA]. Si tampoco hay, no reserves nada.\nPreguntá si tienen [ALGO QUE TE IMPORTE: MESA AFUERA, OPCIÓN SIN TACC].\nCuando corte, decime qué quedó confirmado."
+    },
+    {
+     "t": "Que te llame cuando se traba",
+     "prompt": "Abrí el archivo CLAUDE.md de esta carpeta (si no existe, crealo) y agregá al final la sección \"Llamadas por teléfono\" que te pego abajo.\nCambiá [+54 9 TU NÚMERO] por mi celular: [TU NÚMERO].\n\n[PEGÁ ACÁ EL TEXTO DE \"LAS REGLAS DE LAS LLAMADAS\"]"
+    },
+    {
+     "t": "Resumen de las llamadas del día",
+     "prompt": "Traé de Bland las llamadas de hoy. Para cada una decime: a quién se llamó, cuánto duró, qué se acordó y si quedó algo pendiente para mí."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Cuenta de Bland",
+     "Gratis, con 2 dólares de saldo para probar"
+    ],
+    [
+     "Llamadas a Estados Unidos",
+     "0,14 dólares por minuto"
+    ],
+    [
+     "Llamadas a otros países",
+     "Por minuto, del saldo, según el país"
+    ],
+    [
+     "Número propio (opcional)",
+     "9,99 dólares el primer mes, después 19,99 por mes"
+    ],
+    [
+     "Claude Code",
+     "Con un plan pago de Claude, desde Pro"
+    ]
+   ],
+   "tips": [
+    [
+     "Con el saldo de regalo, las llamadas fuera de Estados Unidos duran hasta 10 minutos.",
+     "Para esperas largas en línea, cargá más de 2 dólares en Billing."
+    ],
+    [
+     "Llama a Latinoamérica.",
+     "Argentina, México, Colombia, Perú y Brasil están habilitados en las cuentas nuevas."
+    ],
+    [
+     "Claude te pide permiso antes de cada llamada.",
+     "Dejá esos avisos prendidos: así nunca llama sin que lo veas."
+    ],
+    [
+     "El número va con código de país.",
+     "Argentina: +54 9 y el celular con característica, sin el 0 ni el 15. Ejemplo: +5491122334455."
+    ],
+    [
+     "Si la voz suena con acento raro.",
+     "Pedile que use una voz en español de la lista de Bland y el idioma es-419."
+    ],
+    [
+     "Que avise que es una IA.",
+     "Las reglas ya lo piden. Usalo para tus propios trámites, no para llamar a gente que no te conoce."
+    ],
+    [
+     "Si Claude dice que no encuentra Bland.",
+     "Cerrá Claude Code, volvé a abrirlo y escribí /mcp: tiene que aparecer bland conectado."
+    ],
+    [
+     "Lo que se dijo queda guardado.",
+     "En el panel de Bland, en Conversations, ves cada llamada con su grabación y su transcripción."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-21"
+}
