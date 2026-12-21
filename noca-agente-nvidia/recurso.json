@@ -1,0 +1,162 @@
+{
+ "slug": "noca-agente-nvidia",
+ "tipo": "Guía gratis",
+ "titulo": "NOCA: el agente de NVIDIA que no toca tu compu",
+ "resaltar": "no toca tu compu",
+ "bajada": "El link oficial, qué necesitás y cómo instalarlo paso a paso para que trabaje en una máquina aparte.",
+ "puntos": [
+  "El link oficial y qué hace cada pieza",
+  "La instalación en 5 pasos, con los comandos",
+  "6 pedidos para que Claude lo instale y lo maneje"
+ ],
+ "archivo": "E:/reels/EST-0191/lead-magnet/guia-noca.zip",
+ "boton": "Descargar la guía (ZIP)",
+ "portada": "E:/reels/EST-0191/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés agentes de IA trabajando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas te conviene darle a un agente, sin poner en riesgo tus datos.",
+ "wa_interes": "poner agentes de IA a trabajar en mi negocio",
+ "palabra": "SANDBOX",
+ "contenido": {
+  "slug": "noca-agente-nvidia",
+  "carpeta": "E:/reels/EST-0191/lead-magnet",
+  "p1": {
+   "h2": "Cómo funciona <em>en 3 piezas</em>",
+   "opciones": [
+    {
+     "k": "La compu de prueba",
+     "t": "Donde trabaja el agente",
+     "p": "Un escritorio Ubuntu aparte. Ahí hace clic, escribe y abre el navegador. Si hace lío, la borrás."
+    },
+    {
+     "k": "El sandbox",
+     "t": "Donde vive el agente",
+     "p": "Una caja cerrada (OpenShell) desde la que maneja la compu de prueba. No ve tu pantalla ni tus archivos."
+    },
+    {
+     "k": "El router",
+     "t": "El que guarda tus claves",
+     "p": "Habla con el modelo de IA por el agente. Tu clave de API nunca entra al sandbox."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fijate si tu computadora puede",
+     "p": "Sirve una <b>Mac con chip de Apple</b> o una computadora con <b>Linux</b>.<br><br>En <b>Windows</b> funciona dentro de <b>WSL2</b> (el Linux de Windows), pero necesitás además otra computadora con Ubuntu que haga de máquina de prueba.<br><br>Tienen que estar <b>Docker</b>, <b>Cosign</b> y <b>Multipass</b>. En Mac se instalan con Homebrew: <b>brew install docker colima cosign</b> y <b>brew install --cask multipass</b>.",
+     "ok": "docker info muestra OSType: linux"
+    },
+    {
+     "t": "Instalá NOCA",
+     "p": "En la terminal, pegá el instalador de la última versión que está en <b>github.com/NVIDIA/NOCA/releases</b>. Después escribí <b>noca version</b> para confirmar.<br><br>Encendé la parte que maneja los sandbox con <b>noca gateway start</b>.",
+     "ok": "noca gateway status dice \"connected\""
+    },
+    {
+     "t": "Conectá el modelo",
+     "p": "NOCA no trae modelo. Entrá a <b>build.nvidia.com</b>, sacá tu <b>clave de API</b> y elegí dos modelos: uno que planifica y otro que además entiende capturas de pantalla.<br><br>Cargalos en el router con los comandos de la carpeta y encendelo con <b>noca router start</b>.",
+     "ok": "noca router status dice \"running\""
+    },
+    {
+     "t": "Creá la compu de prueba y el sandbox",
+     "p": "<b>noca vm create</b> arma un escritorio Ubuntu 24.04 aparte. Abrí el link <b>View desktop</b> para verlo.<br><br>Después <b>noca sandbox create</b> arma la caja del agente y <b>noca sandbox link</b> la une a esa compu.",
+     "ok": "noca router probe da bien"
+    },
+    {
+     "t": "Dale la primera tarea",
+     "p": "Empezá con una de solo mirar: que saque una captura del escritorio y la describa.<br><br>Seguí el avance con <b>noca task status</b>. Si el agente quiere cambiar algo, se frena y espera tu aprobación.",
+     "ok": "ves la respuesta con noca task result"
+    }
+   ],
+   "aviso": "<b>Ojo:</b> es un kit de investigación, no una app con botones. Se usa desde la terminal y los comandos pueden cambiar entre versiones. Si no te llevás con la terminal, usá el pedido 1: Claude Code lo instala con vos paso a paso.",
+   "capturas": [
+    {
+     "img": "noca-github.jpg",
+     "capt": "El repositorio oficial: github.com/NVIDIA/NOCA"
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. Están pensados para Claude Code, que puede usar tu terminal.",
+   "prompt_completo": {
+    "t": "Las instrucciones <em>para Claude</em>",
+    "sub": "Ya vienen en la carpeta. Si no querés descargarla, pegá esto al principio de un chat con Claude Code.",
+    "texto": "# Guía para NOCA (NVIDIA Open Computer Agent)\n\nLa persona no es programadora. Hablale en español simple, un paso por vez, y pedí permiso antes de instalar algo.\n\n## Qué es NOCA\n- Un kit de investigación gratis de NVIDIA (licencia Apache 2.0), no una app con botones. Se maneja desde la terminal con el comando `noca`.\n- El agente vive encerrado en un sandbox (OpenShell). La computadora que controla es otra: un escritorio Ubuntu aparte.\n- Las claves de API nunca entran al sandbox: las guarda el router de NOCA, afuera.\n- Cada acción queda grabada y lo que puede cambiar la máquina espera aprobación.\n- No trae modelo: hace falta una clave de API de build.nvidia.com y dos modelos (uno que planifica y otro que además entienda capturas de pantalla).\n\n## Antes de empezar, revisá\n1. El sistema: Mac con chip de Apple, Linux (amd64 o arm64), o Windows con WSL2 + una computadora Ubuntu aparte ya instalada.\n2. Que estén Docker (en Mac, Colima), Cosign y Multipass (Multipass no hace falta en WSL2).\n3. Que la persona tenga la clave de API y los dos nombres de modelo de build.nvidia.com.\n\n## Orden de instalación (quickstart oficial)\n1. Instalar la CLI con el instalador de la versión elegida (github.com/NVIDIA/NOCA/releases) y revisar con `noca version`.\n2. Solo Linux/WSL2: `noca credentials configure --backend secret-service` y `noca credentials doctor`.\n3. `noca gateway start` y esperar `connected` en `noca gateway status`.\n4. Cargar la clave sin mostrarla en pantalla, crear el proveedor y las rutas `noca/planning` y `noca/general`, y `noca router start`.\n5. Mac/Linux: `noca vm create --service-tag <versión>`. WSL2: `noca vm add --service-tag <versión>` (opción byovm).\n6. `noca sandbox create --name <nombre> --base-tag <versión> --pull-policy always` y `noca sandbox link <nombre> <máquina>`.\n7. Revisar con `noca vm services status`, `noca sandbox info` y `noca router probe`.\n\n## Reglas\n- Antes de cada comando, revisá la documentación oficial (docs.nvidia.com/noca y el quickstart del repo): los comandos pueden cambiar entre versiones.\n- Nunca pidas que la persona pegue la clave de API en el chat. Que la escriba ella en la terminal, con el `read -s` del quickstart.\n- La primera tarea siempre es de solo mirar (sacar una captura y describirla), sin tocar archivos.\n- Nunca apruebes una acción por la persona: mostrale qué pide el agente y que decida ella.\n- Si algo falla, leé el error, explicalo en una línea y arreglalo antes de seguir."
+   },
+   "pasos": [
+    {
+     "t": "Instalar NOCA con Claude Code",
+     "prompt": "Quiero instalar NOCA, el agente de NVIDIA que trabaja en una computadora aparte. No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n\nMi computadora es: [MAC CON CHIP DE APPLE / LINUX / WINDOWS].\n\n1. Leé el quickstart oficial: https://github.com/NVIDIA/NOCA/blob/main/hosted_docs/docs/quickstart/index.mdx y la última versión en https://github.com/NVIDIA/NOCA/releases\n2. Revisá qué me falta (Docker, Cosign, Multipass) y decime cuánto espacio va a ocupar.\n3. Instalá la CLI de NOCA y encendé el gateway.\n4. Cuando haya que poner mi clave de API, dame el comando para que la escriba yo en la terminal. Nunca me la pidas en el chat.\n5. Creá el escritorio de prueba y el sandbox, y unilos.\n6. Al final, corré las tres revisiones (servicios de la máquina, sandbox y router) y decime si todo dio bien."
+    },
+    {
+     "t": "Elegir los dos modelos",
+     "prompt": "Voy a usar NOCA de NVIDIA y necesito dos modelos del catálogo build.nvidia.com:\n- Uno para planificar (ruta noca/planning).\n- Otro general que además entienda capturas de pantalla (ruta noca/general).\n\nLos dos tienen que aceptar Chat Completions y llamadas a herramientas forzadas.\nBuscá en build.nvidia.com cuáles cumplen hoy, recomendame una pareja y dame el nombre exacto de cada uno (el \"model ID\") para copiar. Si uno solo cumple todo, decime si puedo usarlo para las dos rutas."
+    },
+    {
+     "t": "La primera tarea, solo mirar",
+     "prompt": "Ya tengo NOCA instalado y el sandbox \"docs-native\" unido a mi escritorio de prueba.\nLanzá una primera tarea de solo mirar: que saque una captura del escritorio y describa lo que ve, sin abrir programas ni tocar archivos.\nDespués revisá el estado cada tanto y, cuando termine, mostrame el resultado y la lista de acciones que quedaron grabadas, explicadas en castellano simple."
+    },
+    {
+     "t": "Responder cuando pide permiso",
+     "prompt": "Mi tarea de NOCA quedó esperando. Revisá qué está pidiendo el agente (noca task feedback list) y explicame en una línea qué quiere hacer y qué podría cambiar en la máquina.\nNo apruebes nada vos: esperá que yo te diga \"aprobá\" o \"rechazá\". Si es una pregunta, mostrámela y mandá mi respuesta tal cual."
+    },
+    {
+     "t": "Darle una tarea tuya",
+     "prompt": "Quiero que NOCA haga esta tarea en el escritorio de prueba: [DESCRIBÍ LO QUE QUERÉS QUE HAGA].\nEscribila como pedido para NOCA, en inglés, claro y en pasos cortos. Agregá al final qué NO tiene que hacer (por ejemplo: no comprar nada, no mandar mails, no borrar archivos).\nMostrámela primero y, con mi OK, lanzala con un nombre de tarea nuevo."
+    },
+    {
+     "t": "Borrar todo al terminar",
+     "prompt": "Terminé de probar NOCA. Borrá el sandbox y el escritorio de prueba que creamos (noca sandbox destroy y noca vm destroy).\nAntes de borrar, mostrame la lista de lo que se va a eliminar y esperá mi OK. Después confirmame que mi computadora quedó como estaba."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "NOCA",
+     "Gratis, código abierto (Apache 2.0)"
+    ],
+    [
+     "Modelo de IA",
+     "Clave de API de build.nvidia.com"
+    ],
+    [
+     "Computadora",
+     "Mac con chip de Apple o Linux. Windows con WSL2 + otra compu Ubuntu"
+    ],
+    [
+     "Programas",
+     "Docker, Cosign y Multipass"
+    ],
+    [
+     "Claude Code",
+     "Opcional, para que te guíe con los pedidos"
+    ]
+   ],
+   "tips": [
+    [
+     "No ve tu pantalla.",
+     "Trabaja solo en la compu de prueba. Tus apps, tu mail y tus archivos quedan afuera."
+    ],
+    [
+     "Todo queda grabado.",
+     "Con noca task events ves cada acción que hizo, en orden."
+    ],
+    [
+     "Aprobaciones encendidas.",
+     "Lo que puede cambiar la máquina espera tu OK. No las apagues mientras probás."
+    ],
+    [
+     "Si hace lío, borrala.",
+     "noca vm destroy elimina la compu de prueba y creás otra limpia."
+    ],
+    [
+     "Los demos de NVIDIA.",
+     "Reservar un viaje en tren, rearmar una pieza 3D desde un video y arreglar una placa: están en la carpeta examples del repositorio."
+    ],
+    [
+     "Es versión 0.0.1.",
+     "Es muy nuevo. Antes de instalar, mirá si salió otra versión en la página de releases."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-21"
+}
