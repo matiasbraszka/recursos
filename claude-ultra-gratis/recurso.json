@@ -133,5 +133,13 @@
    ]
   }
  },
- "fecha": "2026-12-18"
+ "fecha": "2026-12-18",
+ "novedad": {
+  "fuentes": [
+   "https://claude.com/contact-sales/claude-for-oss",
+   "https://www.anthropic.com/claude-for-oss-terms"
+  ],
+  "hasta": "2027-02-16"
+ },
+ "revisada": "2026-12-21"
 }

@@ -156,5 +156,14 @@
    ]
   }
  },
- "fecha": "2026-12-17"
+ "fecha": "2026-12-17",
+ "novedad": {
+  "fuentes": [
+   "https://antigravity.google/docs/get-started",
+   "https://antigravity.google/docs/plans",
+   "https://www.remotion.dev/docs/license"
+  ],
+  "hasta": "2027-02-15"
+ },
+ "revisada": "2026-12-21"
 }

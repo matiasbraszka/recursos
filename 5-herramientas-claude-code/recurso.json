@@ -176,5 +176,16 @@
    ]
   }
  },
- "fecha": "2026-12-17"
+ "fecha": "2026-12-17",
+ "novedad": {
+  "fuentes": [
+   "https://github.com/NVIDIA/SkillSpector",
+   "https://github.com/tashfeenahmed/freellmapi",
+   "https://github.com/DietrichGebert/ponytail",
+   "https://github.com/thedotmack/claude-mem",
+   "https://github.com/Panniantong/Agent-Reach"
+  ],
+  "hasta": "2027-02-15"
+ },
+ "revisada": "2026-12-21"
 }
