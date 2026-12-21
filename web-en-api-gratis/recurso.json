@@ -1,0 +1,169 @@
+{
+ "slug": "web-en-api-gratis",
+ "tipo": "Guía gratis",
+ "titulo": "Reverse API Engineer: cualquier web en tu API gratis",
+ "resaltar": "cualquier web en tu API gratis",
+ "bajada": "El repo gratis que convierte un sitio web en tu propia API: cómo instalarlo con Claude Code y sacar los datos a una planilla.",
+ "puntos": [
+  "El link al repo y la instalación paso a paso, sin saber programar",
+  "6 pedidos listos para copiar en Claude Code",
+  "Las instrucciones para que Claude saque los datos por vos"
+ ],
+ "archivo": "E:/reels/EST-0185/lead-magnet/sacar-datos.zip",
+ "boton": "Descargar las instrucciones (ZIP)",
+ "portada": "E:/reels/EST-0185/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés tus datos trabajando solos en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué datos te conviene sacar y cómo usarlos todos los días.",
+ "wa_interes": "sacar datos de sitios web para mi negocio",
+ "palabra": "DATOS",
+ "contenido": {
+  "slug": "web-en-api-gratis",
+  "carpeta": "E:/reels/EST-0185/lead-magnet",
+  "p1": {
+   "h2": "Tu primera API <em>en 4 pasos</em>",
+   "opciones": [
+    {
+     "k": "Reverse API Engineer",
+     "t": "El que descubre la API",
+     "p": "Repo gratis y de código abierto (licencia MIT). Un agente navega el sitio, mira cómo le pide los datos a su servidor y te arma un programa que hace lo mismo."
+    },
+    {
+     "k": "Claude Code",
+     "t": "El que lo maneja",
+     "p": "Lo instala, lo corre y te deja los datos en una planilla. Vos solo decís qué sitio y qué datos."
+    },
+    {
+     "k": "Tu planilla",
+     "t": "El resultado",
+     "p": "Un archivo .csv que abrís con Excel o Google Sheets, y la API guardada para repetirlo cuando quieras."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Tené Claude Code",
+     "p": "Si todavía no lo tenés, entrá a <b>claude.com/claude-code</b> e instalalo. Abrí una carpeta vacía, por ejemplo <b>Datos</b>, y descomprimí ahí el ZIP de esta guía.",
+     "ok": "Claude Code abre en esa carpeta"
+    },
+    {
+     "t": "Instalá Reverse API Engineer",
+     "p": "Copiá el <b>pedido 1</b> y pegalo en Claude Code. Revisa que tengas <b>Python 3.11</b> y <b>Node.js 20</b> o más nuevos, instala la herramienta y su skill, y deja el navegador en modo automático.",
+     "ok": "\"reverse-api-engineer --help\" muestra la ayuda"
+    },
+    {
+     "t": "Hacé la prueba",
+     "p": "Pegá el <b>pedido 2</b>. Se abre un navegador, el agente entra a la lista de juegos más jugados de Steam y en unos minutos te arma la API. Es el mismo ejemplo que muestra el repo.",
+     "ok": "ves la tabla con los 100 juegos"
+    },
+    {
+     "t": "Pasalo a tu sitio",
+     "p": "Pegá el <b>pedido 3</b> con el link y las columnas que querés. Claude te muestra 10 filas para que confirmes y guarda todo en <b>datos/</b>. La API queda en <b>apis/</b> para la próxima.",
+     "ok": "abrís tu planilla con los datos"
+    }
+   ],
+   "aviso": "<b>Usalo con datos públicos.</b> Funciona con sitios que piden iniciar sesión, como LinkedIn, Instagram o Reddit, pero sacar datos de ahí puede ir contra sus reglas y te pueden bloquear la cuenta. No lo uses para juntar mails o teléfonos de personas.",
+   "capturas": [
+    {
+     "img": "rae-github.jpg",
+     "capt": "El repo en GitHub: github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+     "img": "rae-terminal.jpg",
+     "capt": "Le decís qué datos querés y de qué sitio."
+    },
+    {
+     "img": "rae-resultado.jpg",
+     "capt": "Te deja el programa (la API) y los datos ya ordenados."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code dentro de la carpeta de la guía. Cambiá lo que está entre corchetes.",
+   "prompt_completo": {
+    "t": "Las instrucciones <em>para Claude</em>",
+    "sub": "Ya vienen en el ZIP como skill. Si no querés descargarlo, pegá esto al principio del chat.",
+    "texto": "# Sacar datos de cualquier sitio web\n\nLa persona no es programadora. Hablale en español simple, un paso por vez, y pedile permiso antes de instalar algo.\nHerramienta: Reverse API Engineer (https://github.com/kalil0321/reverse-api-engineer), gratis y de código abierto.\n\n## Antes de empezar\n1. Revisá si está instalado: `reverse-api-engineer --help`. Si no está, seguí \"Instalación\".\n2. Preguntá solo lo que falte: qué sitio, qué datos exactos (columnas) y cada cuánto los necesita.\n3. Si los datos son personales (mails, teléfonos, perfiles de personas) o el sitio pide iniciar sesión, avisá que puede ir contra las reglas del sitio y que la cuenta puede quedar bloqueada. Seguí solo con datos públicos o si la persona lo confirma.\n\n## Instalación (una sola vez)\n1. Python 3.11 o más nuevo: `python --version`. Si falta, mandá a python.org/downloads y esperá.\n2. Node.js 20 o más nuevo: `node --version`. Si falta, mandá a nodejs.org y esperá.\n3. `pip install reverse-api-engineer` (o `uv tool install reverse-api-engineer` si tiene uv).\n4. En `~/.reverse-api/config.json` poné `\"agent_provider\": \"auto\"`: así el navegador se abre solo y no hay que configurar Chrome.\n\n## Cómo se saca una API\n1. Corré: `reverse-api-engineer agent --prompt \"<qué datos>\" --url <sitio> --json`\n2. Del resultado guardá `run_id` y `script_path`. Si `status` es `error`, leé `error`, explicalo en una línea y probá de nuevo cambiando una sola cosa.\n3. Probá el cliente: `reverse-api-engineer run <run_id> --file <archivo del cliente> --no-interactive --auto-install`\n4. Mostrá las primeras 10 filas en una tabla y preguntá si son los datos correctos.\n5. Con el OK, guardalos en `datos/<sitio>-<fecha>.csv` (se abre con Excel o Google Sheets).\n\n## Reglas\n- Pocas consultas y despacio: nada de miles de pedidos por minuto.\n- No inventes datos: si un campo no aparece, dejalo vacío y avisá.\n- Guardá el cliente que funcionó en `apis/<sitio>/` para volver a usarlo sin gastar IA.\n- Si el sitio cambia el diseño, primero probá el cliente guardado: casi siempre sigue andando porque habla con el servidor, no con la pantalla."
+   },
+   "pasos": [
+    {
+     "t": "Instalar todo desde Claude Code",
+     "prompt": "Quiero usar Reverse API Engineer (https://github.com/kalil0321/reverse-api-engineer) desde Claude Code para sacar datos de sitios web. No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n\n1. Revisá si tengo Python 3.11 o más nuevo y Node.js 20 o más nuevo. Si falta alguno, decime de dónde bajarlo y esperá.\n2. Instalá la herramienta: pip install reverse-api-engineer\n3. Instalá su skill para que sepas usarla: npx skills add kalil0321/reverse-api-engineer\n4. En ~/.reverse-api/config.json dejá \"agent_provider\": \"auto\", así no tengo que configurar Chrome.\n5. Probá que funcione con: reverse-api-engineer --help\n\nAntes de cada comando revisá el README del repo por si cambió. Si algo falla, leé el error y arreglalo antes de seguir."
+    },
+    {
+     "t": "Primera prueba con Steam",
+     "prompt": "Hacé una prueba con Reverse API Engineer en un sitio público:\nreverse-api-engineer agent --prompt \"los 100 juegos más jugados: nombre y jugadores en este momento\" --url https://store.steampowered.com/charts --json\n\nDespués corré el cliente que armó, mostrame las primeras 10 filas en una tabla y explicame en 3 líneas qué hizo: qué abrió, qué descubrió y qué archivo me dejó."
+    },
+    {
+     "t": "Sacar datos de tu sitio",
+     "prompt": "Quiero sacar datos de este sitio: [PEGÁ EL LINK]\nLos datos que necesito, como columnas de una planilla: [POR EJEMPLO: NOMBRE, PRECIO, STOCK, LINK]\n\nUsá Reverse API Engineer para convertir el sitio en una API. Probá el cliente, mostrame 10 filas para confirmar y, con mi OK, guardá todo en datos/[NOMBRE].csv.\nSi son datos personales o el sitio pide iniciar sesión, avisame antes de seguir."
+    },
+    {
+     "t": "Actualizar los datos otro día",
+     "prompt": "Volvé a correr la API que armamos para [SITIO] (está en apis/[SITIO]/, o buscala con: reverse-api-engineer list).\nUsá: reverse-api-engineer run [RUN_ID] --file [ARCHIVO] --no-interactive\nGuardá los datos nuevos en datos/[SITIO]-[FECHA DE HOY].csv y decime qué cambió desde la última vez: filas nuevas, filas que ya no están y precios que subieron o bajaron."
+    },
+    {
+     "t": "Cuando un sitio falla",
+     "prompt": "Reverse API Engineer falló con este sitio: [LINK]\nEste es el error: [PEGÁ EL ERROR]\n\nDecime en una línea por qué puede pasar. Después probá de a una cosa: 1) modo manual, que abro yo el navegador y hago la búsqueda, 2) pedir menos datos, 3) una página más simple del mismo sitio. Avisame qué cambiaste en cada intento."
+    },
+    {
+     "t": "Ideas para tu negocio",
+     "prompt": "Tengo este negocio: [QUÉ VENDÉS Y A QUIÉN].\nProponeme 5 sitios públicos de donde me convenga sacar datos con Reverse API Engineer (precios de la competencia, productos nuevos, reseñas, búsquedas de empleo, propiedades) y para cada uno: qué datos sacaría, cada cuánto y qué decisión me ayudaría a tomar. Ordenalos del más útil al menos útil. Nada de datos personales."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Reverse API Engineer",
+     "Gratis, código abierto"
+    ],
+    [
+     "Claude Code",
+     "Con tu cuenta de Claude; el consumo sale de tu plan"
+    ],
+    [
+     "Opción 100 % gratis",
+     "OpenCode con su modelo gratis (se elige en /settings)"
+    ],
+    [
+     "Python y Node.js",
+     "Gratis: 3.11 y 20 o más nuevos"
+    ],
+    [
+     "Computadora",
+     "Windows de 64 bits, Mac con chip de Apple o Linux"
+    ]
+   ],
+   "tips": [
+    [
+     "Por qué no se rompe.",
+     "No lee el diseño de la página: habla directo con el servidor del sitio. Si cambian colores o botones, la API sigue andando."
+    ],
+    [
+     "La segunda vez no gasta IA.",
+     "Una vez armada, la API se corre sola con el pedido 4. La IA solo trabaja la primera vez."
+    ],
+    [
+     "Si el sitio te frena.",
+     "Algunos sitios detectan robots. Probá el modo manual: abrís vos el navegador, hacés la búsqueda y la herramienta mira."
+    ],
+    [
+     "Pedí columnas concretas.",
+     "\"Nombre, precio y link\" funciona mejor que \"todos los datos\"."
+    ],
+    [
+     "Revisá antes de usar.",
+     "El programa lo escribe una IA: mirá las 10 filas de muestra antes de confiar en la planilla."
+    ],
+    [
+     "No es solo Python.",
+     "Si trabajás con alguien que programa, la API puede salir en JavaScript, Go, PHP y otros lenguajes."
+    ],
+    [
+     "Mac con Intel o Windows de 32 bits.",
+     "Ya no son compatibles. Usá otra computadora o Linux."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-21"
+}
