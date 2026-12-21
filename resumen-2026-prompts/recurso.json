@@ -1,0 +1,154 @@
+{
+ "slug": "resumen-2026-prompts",
+ "tipo": "Guía gratis",
+ "titulo": "Tu resumen 2026 con ChatGPT: 10 prompts para cerrar el año y arrancar enero",
+ "resaltar": "10 prompts para cerrar el año y arrancar enero",
+ "bajada": "Los 5 prompts del reel completos, para hacerte tu resumen del año con ChatGPT o Claude, y 5 más para arrancar enero con un plan.",
+ "puntos": [
+  "Los 5 prompts del reel, completos y listos para copiar",
+  "5 prompts más para arrancar enero con objetivos y un plan semana por semana",
+  "Cómo activar la memoria, o qué pegar si no la tenés"
+ ],
+ "archivo": "E:/reels/EST-0189/lead-magnet/resumen-2026-prompts.zip",
+ "boton": "Descargar los 10 prompts (ZIP)",
+ "portada": "E:/reels/EST-0189/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés trabajar menos horas en 2027?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué tareas repetitivas de tu negocio puede hacer por vos un sistema con IA.",
+ "wa_interes": "armar sistemas con IA que hagan las tareas repetitivas de mi negocio",
+ "palabra": "RESUMEN",
+ "contenido": {
+  "slug": "resumen-2026-prompts",
+  "carpeta": "E:/reels/EST-0189/lead-magnet",
+  "p1": {
+   "h2": "Cómo usarlos, <em>en 4 pasos</em>",
+   "opciones": [
+    {
+     "k": "Del 1 al 5",
+     "t": "Cerrar 2026",
+     "p": "Tu resumen del año, lo que lograste y no celebraste, la excusa que más repetiste, lo que tenés que dejar y una carta de tu yo de 2027."
+    },
+    {
+     "k": "Del 6 al 10",
+     "t": "Arrancar enero",
+     "p": "Tus 3 objetivos, enero semana por semana, las tareas que puede hacer la IA por vos, la revisión de los viernes y un plan contra tu excusa."
+    },
+    {
+     "k": "Dónde",
+     "t": "ChatGPT o Claude",
+     "p": "Funcionan en los dos. Con la memoria activada te contestan con lo que ya saben de vos; sin memoria, les pasás tus notas una vez y listo."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Activá la memoria",
+     "p": "En <b>ChatGPT</b>: Configuración › Personalización › Memoria, y activá que consulte tus memorias guardadas y tu historial de chats. En <b>Claude</b>: Configuración › Capacidades, y activá la memoria y la búsqueda en chats anteriores. Si tu plan no la tiene, pasá al paso 2.",
+     "ok": "le preguntás «¿qué sabés de mí?» y te contesta con cosas tuyas"
+    },
+    {
+     "t": "Sin memoria: pegá tus notas",
+     "p": "Abrí un chat nuevo y pegá el <b>último prompt de la lista</b> («Si no tenés la memoria activada») con tus notas del año: lo más importante de cada mes, lo que terminaste y lo que quedó a medias. Sirven tus notas del celular, tu agenda o un audio pasado a texto.",
+     "ok": "te resume tu año en 5 líneas"
+    },
+    {
+     "t": "Hacé los 5 del cierre en orden",
+     "p": "Del <b>1 al 5</b>, en el <b>mismo chat</b>: cada prompt usa lo que salió del anterior. El 3 da un poco de miedo; contestá con sinceridad si te pregunta algo.",
+     "ok": "tenés tu carta de diciembre de 2027"
+    },
+    {
+     "t": "Guardá la carta y seguí con enero",
+     "p": "Copiá la carta en tus notas y poné un recordatorio para el <b>31 de diciembre de 2027</b>. Después hacé del <b>6 al 10</b>, cuando tengas 30 minutos tranquilos, antes de que arranque enero.",
+     "ok": "tenés tus 3 objetivos y enero en tu agenda"
+    }
+   ],
+   "aviso": "<b>Tus datos, tu decisión.</b> La memoria guarda lo que le contás. Si no querés que use algo, en la misma configuración podés ver y borrar cada memoria, o usar un chat temporal."
+  },
+  "p2": {
+   "h1": "Los prompts <em>para copiar</em>",
+   "sub": "Del 1 al 5 para cerrar 2026 y del 6 al 10 para arrancar enero. Cambiá lo que está entre corchetes. El último, solo si no tenés la memoria activada: ese va primero.",
+   "pasos": [
+    {
+     "t": "Tu resumen del año",
+     "prompt": "Haceme mi resumen de 2026 como el de Spotify, pero de mi vida y mi trabajo, con todo lo que sabés de mí.\nArmalo en tarjetas cortas, una por línea:\n1. Mis 5 temas del año (de qué más te hablé), en orden.\n2. Mis manías: 3 cosas que repetí o pregunté una y otra vez.\n3. Mi mes más raro y por qué.\n4. La palabra que define mi año.\n5. Mi personaje del año en una frase.\n6. Un dato sobre mí que seguramente no noté.\nUsá solo lo que sabés de verdad: si algo no lo sabés, decilo en vez de inventarlo. Tono divertido y directo."
+    },
+    {
+     "t": "Lo que lograste y no celebraste",
+     "prompt": "¿Qué 3 cosas logré este año y no celebré?\nBuscá en todo lo que sabés de mí: proyectos que terminé, problemas que resolví, hábitos que sostuve y decisiones difíciles que tomé.\nPara cada una:\n- qué logré, en una frase;\n- por qué vale más de lo que yo le di;\n- una forma simple de celebrarlo esta semana.\nNada de frases de autoayuda: hechos concretos de lo que hablamos."
+    },
+    {
+     "t": "El que da miedo: tu excusa del año",
+     "prompt": "Decime con sinceridad qué excusa repetí más este año.\nRevisá lo que sabés de mí y buscá el patrón: qué dije que iba a hacer y no hice, y qué razón di cada vez («no tengo tiempo», «cuando tenga…», «la semana que viene»).\n1. La excusa que más repetí, con 2 o 3 ejemplos reales.\n2. Qué me costó este año repetirla.\n3. Qué hay detrás de verdad: miedo, desorden o falta de prioridad.\n4. Una sola acción para cortarla en enero.\nNo me suavices nada: prefiero la verdad incómoda."
+    },
+    {
+     "t": "Las 3 cosas que tenés que dejar en 2027",
+     "prompt": "¿Qué 3 cosas debería dejar de hacer en 2027?\nSolo 3, porque si no, no las cumplo. Elegilas por lo que sabés de mí: lo que me quita más tiempo, energía o plata, y lo que me hace postergar lo importante.\nPara cada una: qué dejar, por qué (con un ejemplo mío) y qué hacer en su lugar.\nCerrá con una frase de 10 palabras o menos que pueda pegar al lado de la pantalla."
+    },
+    {
+     "t": "La carta de tu yo de diciembre de 2027",
+     "prompt": "Escribime una carta de mi yo de diciembre de 2027.\nQue me hable a mí, hoy, como alguien que ya vivió el año que viene: qué cambió, qué decisión de enero hizo la diferencia, qué dejé de hacer y qué me pide que no abandone en marzo, cuando se pase el entusiasmo.\nUsá mis temas, mis logros y mi excusa de este año (lo que hablamos en este chat y lo que sabés de mí).\nEn primera persona, con mi forma de hablar y en menos de 300 palabras. Nada mágico: cosas que de verdad puedo lograr en un año."
+    },
+    {
+     "t": "Tus 3 objetivos de 2027",
+     "prompt": "Con todo lo que hablamos en este chat (mi resumen, mis logros, mi excusa y lo que voy a dejar), proponeme 3 objetivos para 2027: uno de trabajo o negocio, uno de salud o energía y uno personal.\nQue sean medibles: el 31 de diciembre tengo que poder decir «sí» o «no».\nPara cada uno: el número, por qué ese y no otro, y la primera acción que puedo hacer esta semana."
+    },
+    {
+     "t": "Enero, semana por semana",
+     "prompt": "Tomá mis 3 objetivos y armame enero semana por semana.\nMi situación en enero: [VACACIONES, TRABAJO, HORARIOS, HIJOS: LO QUE CAMBIE TU MES].\nPara cada semana: máximo 3 cosas, cuánto tiempo me lleva cada una y qué tiene que estar listo el viernes.\nDámelo en una tabla que pueda copiar a mi agenda."
+    },
+    {
+     "t": "Las tareas que puede hacer la IA por vos",
+     "prompt": "Estas son las tareas que hago todas las semanas en mi trabajo: [LISTALAS, O ESCRIBÍ «USÁ LO QUE SABÉS DE MÍ»].\nOrdenalas de la que más horas me come a la que menos.\nPara las 3 primeras decime: cuántas horas por mes me lleva, si se puede automatizar con IA, con qué herramienta y cuál es el primer paso para hacerlo esta semana.\nSi alguna no conviene automatizarla, decímelo y explicame por qué."
+    },
+    {
+     "t": "La revisión de los viernes",
+     "prompt": "Armame una revisión de 15 minutos para los viernes, así no abandono mis objetivos en febrero: 5 preguntas fijas sobre mis 3 objetivos.\nDesde ahora, cuando te escriba «revisión», haceme esas preguntas de a una, anotá mis respuestas y decime si voy bien o me estoy desviando, con un solo ajuste para la semana siguiente."
+    },
+    {
+     "t": "Tu plan contra la excusa",
+     "prompt": "Acordate de la excusa que más repetí en 2026. Armame un plan para cuando aparezca en 2027:\n1. Cómo la voy a reconocer: las frases que digo cuando aparece.\n2. Qué hago en los 5 minutos siguientes.\n3. A quién se lo cuento para que me lo marque.\nCerrá con 3 respuestas cortas que me pueda decir a mí mismo cuando la escuche."
+    },
+    {
+     "t": "Si no tenés la memoria activada (pegalo primero)",
+     "prompt": "Antes de empezar, te paso mis notas del año para que las uses como si me conocieras:\n[PEGÁ ACÁ TUS NOTAS: LO MÁS IMPORTANTE DE CADA MES, TUS OBJETIVOS DE ENERO, LO QUE TERMINASTE, LO QUE DEJASTE A MEDIAS]\n\nLeelas y decime en 5 líneas qué entendiste de mi año. No me des consejos todavía: esperá mi próximo mensaje."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "ChatGPT o Claude",
+     "Funcionan con el plan gratis; con más historial, mejores respuestas"
+    ],
+    [
+     "La memoria",
+     "Opcional: sin ella, pegás primero el último prompt con tus notas"
+    ],
+    [
+     "Tiempo",
+     "20 minutos para el cierre y 30 para enero"
+    ]
+   ],
+   "tips": [
+    [
+     "Mismo chat, en orden.",
+     "Cada prompt usa lo que salió del anterior: la carta del 5 sale mucho mejor después del 1 al 4."
+    ],
+    [
+     "Si inventa, frenalo.",
+     "Si te dice algo que no pasó, contestale «eso no es así, usá solo lo que sabés de verdad» y pedile que lo rehaga."
+    ],
+    [
+     "Pedí más honestidad.",
+     "Si el 3 te suena blando, escribí «más directo, sin suavizar»."
+    ],
+    [
+     "Hacelo con alguien.",
+     "Comparar tu resumen con el de tu pareja, tu socio o tu equipo da charlas muy buenas para arrancar el año."
+    ],
+    [
+     "La carta, con fecha.",
+     "Ponete un recordatorio para el 31/12/2027 con la carta adentro. Leerla dentro de un año es lo mejor de todo esto."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-21"
+}
