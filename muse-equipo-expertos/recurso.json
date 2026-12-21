@@ -1,0 +1,143 @@
+{
+ "slug": "muse-equipo-expertos",
+ "tipo": "Guía gratis",
+ "titulo": "8 prompts para que Muse trabaje como un equipo de expertos",
+ "resaltar": "equipo de expertos",
+ "bajada": "Ocho prompts completos para copiar y pegar en Muse, uno por función: oferta, ventas, persuasión, contenido, marketing, embudo, copy y ejecución.",
+ "puntos": [
+  "Los 8 prompts completos, listos para copiar",
+  "La ficha de tu negocio para completar una sola vez",
+  "El orden para poner a trabajar a todo el equipo"
+ ],
+ "archivo": "E:/carruseles/equipo-muse/lead-magnet/equipo-muse-8-prompts.zip",
+ "boton": "Descargar los 8 prompts (ZIP)",
+ "portada": "E:/carruseles/equipo-muse/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés este equipo funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué conviene armar primero.",
+ "wa_interes": "usar la IA como un equipo de expertos en mi negocio",
+ "palabra": "EQUIPO",
+ "contenido": {
+  "slug": "muse-equipo-expertos",
+  "carpeta": "E:/carruseles/equipo-muse/lead-magnet",
+  "p1": {
+   "h2": "Cómo usarlos <em>en Muse</em>",
+   "opciones": [
+    {
+     "k": "1 ficha",
+     "t": "Tu negocio en 6 líneas",
+     "p": "La completás una sola vez y la pegás al principio de cada prompt."
+    },
+    {
+     "k": "8 prompts",
+     "t": "Un especialista por función",
+     "p": "Oferta, ventas, persuasión, contenido, marketing, embudo, copy y ejecución."
+    },
+    {
+     "k": "1 equipo",
+     "t": "Trabajan en orden",
+     "p": "Primero la oferta, después cómo venderla, cómo hacerla conocer y cómo cumplir el plan."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Completá la ficha de tu negocio",
+     "p": "Copiá la <b>ficha</b> de abajo y cambiá todo lo que está entre corchetes. Guardala en tus notas: la vas a usar en los 8 prompts.",
+     "ok": "tenés la ficha completa"
+    },
+    {
+     "t": "Abrí Muse y empezá un chat nuevo",
+     "p": "Usá <b>un chat aparte para cada especialista</b>. Así cada uno guarda su contexto y no se mezclan los temas.",
+     "ok": "tenés un chat vacío"
+    },
+    {
+     "t": "Pegá el prompt con tu ficha",
+     "p": "Copiá el prompt del especialista y reemplazá <b>[PEGÁ LA FICHA DE TU NEGOCIO]</b> por tu ficha. Mandalo y respondé lo que te pregunte.",
+     "ok": "te devuelve el trabajo completo"
+    },
+    {
+     "t": "Seguí el orden del equipo",
+     "p": "Empezá por la <b>oferta</b>. Con la oferta lista, pasá a ventas y persuasión; después contenido, marketing, embudo y copy. Cerrá con <b>ejecución</b> para convertir todo en un plan semanal.",
+     "ok": "tenés un plan de 12 semanas"
+    }
+   ],
+   "aviso": "<b>Los nombres son una referencia.</b> Cada prompt usa ideas que estos autores publicaron en sus libros y cursos. No trabajan con nosotros ni con Muse."
+  },
+  "p2": {
+   "h1": "Los 8 prompts <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. Funcionan en Muse y en cualquier IA de chat.",
+   "prompt_completo": {
+    "t": "La ficha <em>de tu negocio</em>",
+    "sub": "Completala una vez y pegala donde dice [PEGÁ LA FICHA DE TU NEGOCIO].",
+    "texto": "Este es mi negocio. Usalo como contexto en todo lo que te pida:\n- Qué vendo: [PRODUCTO O SERVICIO]\n- A quién: [CLIENTE IDEAL: QUIÉN ES, QUÉ LE PASA, QUÉ QUIERE]\n- Precio actual: [PRECIO]\n- Cómo me conocen hoy: [INSTAGRAM / ANUNCIOS / RECOMENDADOS]\n- Clientes nuevos por mes: [NÚMERO]\n- Mi objetivo para los próximos 90 días: [OBJETIVO CON UN NÚMERO]\nSi falta un dato importante, preguntámelo antes de responder."
+   },
+   "pasos": [
+    {
+     "t": "Oferta · Alex Hormozi: Una oferta irresistible",
+     "prompt": "Actuá como especialista en ofertas. Trabajá con la ecuación de valor que enseña Alex Hormozi en sus libros: una oferta vale más cuando el resultado es más deseable y más probable, y cuando llega más rápido y con menos esfuerzo.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nArmame una oferta irresistible en este orden:\n1. Problema: el problema principal de mi cliente, dicho con sus palabras.\n2. Valor: el resultado que consigue y por qué le importa.\n3. Oferta: qué incluye, dividido en partes con un nombre claro cada una.\n4. Precio: cuánto cobrar y cómo justificarlo frente a lo que vale el resultado.\n5. Bonus: 3 bonus que eliminen sus excusas para no comprar.\n6. Garantía: una garantía que baje el riesgo sin poner en peligro mi negocio.\n\nAl final, escribí la oferta completa en un párrafo de 80 palabras y dame 3 nombres posibles. Si algo de mi oferta actual es débil, decímelo sin vueltas."
+    },
+    {
+     "t": "Ventas · Grant Cardone: Un proceso de ventas completo",
+     "prompt": "Actuá como director de ventas con el estilo de Grant Cardone: mucha actividad, seguimiento constante y nunca dar por perdido un contacto.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nArmame mi proceso de ventas en 6 pasos: prospección, calificación, conversación, objeciones, seguimiento y cierre. Para cada paso dame:\n- Qué hago y cuántas veces por día o por semana.\n- El mensaje exacto para mandar por WhatsApp o Instagram.\n- Cómo sé que puedo pasar al paso siguiente.\n\nSumá un plan de seguimiento de 7 días para el que me dijo \"lo pienso\" y 5 preguntas para saber en 2 minutos si un contacto puede comprar. Todo en mensajes cortos y naturales, como los escribiría una persona."
+    },
+    {
+     "t": "Persuasión · Jordan Belfort: Respuestas a las objeciones y un guion de cierre",
+     "prompt": "Actuá como experto en persuasión y cierre con el método de la línea recta que enseña Jordan Belfort: llevar la conversación de principio a fin sin perder el hilo y aumentar la seguridad del cliente en el producto, en mí y en mi empresa. Siempre con honestidad: nada de presión ni de promesas que no pueda cumplir.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\n1. Listame las 8 objeciones más comunes de mis clientes.\n2. Para cada una, escribí una respuesta corta que primero valide lo que siente, después responda con un dato o un ejemplo y termine con una pregunta.\n3. Escribime un guion de llamada de 10 minutos: apertura, preguntas, presentación de la oferta y cierre.\n4. Decime qué frases tengo que dejar de usar porque bajan la confianza."
+    },
+    {
+     "t": "Contenido · Gary Vee: Un plan de contenido de 2 semanas",
+     "prompt": "Actuá como estratega de contenido con la mirada de Gary Vaynerchuk: dar valor primero, publicar seguido y documentar lo que hago en vez de inventar.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nArmame un plan de contenido para las próximas 2 semanas en Instagram:\n- 10 ideas de reels, cada una con su gancho para los primeros 3 segundos.\n- 4 ideas de carrusel con el título de cada lámina.\n- 7 historias para mostrar mi día a día y mi trabajo real.\n\nRepartí las ideas entre las que atraen gente nueva, las que generan confianza y las que venden. Al final, decime qué contenido puedo sacar de una sola grabación de 20 minutos."
+    },
+    {
+     "t": "Marketing · Seth Godin: El posicionamiento de tu marca",
+     "prompt": "Actuá como estratega de marketing con las ideas de Seth Godin: elegir el público más chico que alcance, ser notable para esa gente y ganarse su confianza antes de vender.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nAyudame a posicionar mi marca:\n1. Definí a mi cliente ideal en 3 líneas: quién es, qué cree y qué quiere cambiar.\n2. Escribí mi frase de posicionamiento: \"Para [quién] que [problema], yo [qué hago] para que [resultado]\".\n3. Dame 3 cosas que me hacen distinto de mi competencia y cómo mostrarlas.\n4. Proponé 3 ideas notables, de esas que la gente comenta, que pueda hacer este mes con poco presupuesto.\n\nSi mi público es demasiado amplio, decímelo y proponeme cómo achicarlo."
+    },
+    {
+     "t": "Embudo · Russell Brunson: Un embudo de 5 etapas",
+     "prompt": "Actuá como arquitecto de embudos con el método de Russell Brunson: un gancho que frena, una historia que conecta y una oferta que convierte.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nDiseñame un embudo de 5 etapas: audiencia, gancho, contacto, nutrición y oferta. Para cada etapa decime:\n- Qué ve la persona y por dónde llega.\n- Qué le doy (un regalo, un video, un mensaje).\n- Qué quiero que haga.\n- Qué número medir para saber si funciona.\n\nDespués, escribime el regalo que voy a dar a cambio del contacto (título y 5 puntos de contenido) y la secuencia de 5 mensajes para quienes lo descargan, del día 1 al día 7."
+    },
+    {
+     "t": "Copy · Dan Kennedy: Titulares, texto de venta y anuncios",
+     "prompt": "Actuá como redactor publicitario con las reglas de respuesta directa de Dan Kennedy: cada texto tiene un solo objetivo, habla de lo que gana el cliente y termina con un pedido concreto y una razón para actuar ahora.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nEscribime:\n1. 10 titulares para mi oferta, cada uno con un ángulo distinto (resultado, miedo, curiosidad, historia, número).\n2. Un texto de venta de 250 palabras: problema, por qué fallaron otras soluciones, mi solución, prueba, oferta y llamado a la acción.\n3. 3 anuncios cortos de 60 palabras para Instagram.\n4. Un mensaje de seguimiento para quien no respondió.\n\nUsá frases cortas y palabras simples. Nada de exageraciones que no pueda demostrar."
+    },
+    {
+     "t": "Ejecución · Tony Robbins: Un plan de acción de 12 semanas",
+     "prompt": "Actuá como coach de ejecución con las ideas de Tony Robbins: un resultado claro, un motivo fuerte y un plan de acción masiva.\n\n[PEGÁ LA FICHA DE TU NEGOCIO]\n\nConvertí mi objetivo de 90 días en un plan:\n1. Meta: el resultado en un número y una fecha.\n2. Prioridad: las 3 cosas que más me acercan a la meta y lo que tengo que dejar de hacer.\n3. Acción: las tareas de esta semana, de no más de 1 hora cada una.\n4. Plazo: un calendario de 12 semanas con un objetivo por semana.\n5. Revisión: 5 preguntas para hacerme cada viernes y cómo ajustar el plan si voy atrasado.\n\nCuando te escriba \"revisión\", haceme esas preguntas de a una y ayudame a planear la semana siguiente."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Muse",
+     "La app de IA de Meta, o cualquier IA de chat"
+    ],
+    [
+     "La ficha de tu negocio",
+     "10 minutos para completarla"
+    ],
+    [
+     "Cada prompt",
+     "Unos minutos de respuesta"
+    ]
+   ],
+   "tips": [
+    [
+     "Si la respuesta es genérica.",
+     "Escribile: \"Hacelo más concreto para mi negocio, con ejemplos\"."
+    ],
+    [
+     "Pedile versiones.",
+     "\"Dame 3 versiones distintas\" sirve para titulares, mensajes y ofertas."
+    ],
+    [
+     "Corregí con datos reales.",
+     "Contale qué funcionó y qué no, y pedile que ajuste el trabajo."
+    ],
+    [
+     "Actualizá la ficha.",
+     "Si cambia tu precio o tu objetivo, cambiala antes de volver a usar los prompts."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-21"
+}
