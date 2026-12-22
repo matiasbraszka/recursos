@@ -1,0 +1,137 @@
+{
+ "slug": "cuatro-agentes-ia",
+ "tipo": "Guía gratis",
+ "titulo": "Dots, Muse, Grok Bot o Claude Duet: cuál te conviene",
+ "resaltar": "cuál te conviene",
+ "bajada": "Los 4 agentes de IA comparados a fondo: qué hace mejor cada uno, cuánto sale, en qué países funciona y cómo empezar.",
+ "puntos": [
+  "Elegí por tu caso en un minuto",
+  "Precios y países, revisados el 22 de diciembre",
+  "Un pedido para que la IA elija con tus datos y 4 primeras tareas"
+ ],
+ "archivo": "E:/reels/EST-0170/lead-magnet/cuatro-agentes-ia.zip",
+ "boton": "Descargar los 5 pedidos (ZIP)",
+ "portada": "E:/reels/EST-0170/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés un agente trabajando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué tarea te conviene pasarle primero.",
+ "wa_interes": "sumar un agente de IA a mi negocio",
+ "palabra": "CUATRO",
+ "contenido": {
+  "slug": "cuatro-agentes-ia",
+  "carpeta": "E:/reels/EST-0170/lead-magnet",
+  "p1": {
+   "h2": "Los 4, <em>uno por uno</em>",
+   "opciones": [
+    {
+     "k": "Dots",
+     "t": "Si ya pagás ChatGPT",
+     "p": "Lo tenés incluido desde Plus. Le das una meta de trabajo y sigue avanzando entre una charla y otra."
+    },
+    {
+     "k": "Muse",
+     "t": "Si estás en México o Brasil",
+     "p": "Y querés ayuda con reservas, compras y trámites desde WhatsApp. Podés arrancar gratis."
+    },
+    {
+     "k": "Grok Bot",
+     "t": "Si querés varios bots",
+     "p": "Cada uno con su papel, trabajando a la vez y pasándose tareas entre ellos."
+    },
+    {
+     "k": "Claude Duet",
+     "t": "Si querés que se adelante",
+     "p": "Te prepara el día, las reuniones y los documentos antes de que se lo pidas."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Dots, de OpenAI",
+     "p": "<b>Qué hace mejor:</b> trabajo de varios pasos. Tiene su propia computadora en la nube, avanza entre una charla y otra y se conecta con más de 4.000 aplicaciones.<br><br><b>Cuánto sale:</b> viene con ChatGPT Plus, <b>US$20 por mes</b>. También en Pro (desde US$100), Business y Enterprise. No está en el plan gratis.<br><br><b>Dónde funciona:</b> OpenAI dice que está en todo el mundo en esos planes, dentro de las regiones que admite. No publica la lista país por país.<br><br><b>Cómo empezar:</b> entrá a <a href='https://chatgpt.com/dots' target='_blank' rel='noopener'>chatgpt.com/dots</a> desde la computadora, o buscá la pestaña Dot en la app del celular. En el navegador del celular no funciona.<br><br><b>Antes de elegirlo:</b> charlar con tu dot no te gasta el límite del plan, pero en Plus hay un tope diario de trabajo. OpenAI lo subió por un tiempo y avisa que puede bajar.",
+     "ok": "le diste una meta y te contestó con un plan"
+    },
+    {
+     "t": "Muse, de Meta",
+     "p": "<b>Qué hace mejor:</b> la vida diaria. Reserva, compra, completa formularios y manda mails. Sigue trabajando cuando cerrás la app y te pide permiso antes de comprar o enviar.<br><br><b>Cuánto sale:</b> <b>gratis para la mayoría de los usos</b>. Hay planes pagos para usarlo más, pero Meta no publicó los precios. La prensa de Estados Unidos habla de US$20 y US$100 por mes.<br><br><b>Dónde funciona:</b> en Latinoamérica, <b>solo México</b> (desde el 5 de noviembre, en español) <b>y Brasil</b> (desde el 3 de diciembre, para mayores de 18).<br><br><b>Cómo empezar:</b> entrá a <a href='https://muse.ai' target='_blank' rel='noopener'>muse.ai</a>, bajá la app o usalo directo en WhatsApp.<br><br><b>Antes de elegirlo:</b> si no estás en México ni en Brasil, por ahora no es para vos.",
+     "ok": "te mostró opciones y esperó tu OK antes de pagar"
+    },
+    {
+     "t": "Grok Bot, de xAI",
+     "p": "<b>Qué hace mejor:</b> trabajo en equipo. Armás varios bots con papeles distintos, trabajan a la vez y se pasan tareas. Vos elegís qué acciones necesitan tu OK: enviar, gastar, borrar o publicar.<br><br><b>Cuánto sale:</b> viene con Grok Premium, <b>US$30 por mes</b>. También en Super (US$100) y Ultra (US$200). No está en el plan gratis ni en Plus (US$8).<br><br><b>Dónde funciona:</b> no publicaron la lista de países. Fijate si te deja activarlo antes de pagar.<br><br><b>Cómo empezar:</b> bajalo en <a href='https://grok.com/bot/get' target='_blank' rel='noopener'>grok.com/bot/get</a>. Se usa en la computadora, el celular, Slack y X, y se conecta con Gmail, Calendar, Drive y Notion.<br><br><b>Antes de elegirlo:</b> es el más caro para empezar. Tiene sentido si vas a usar más de un bot.",
+     "ok": "un bot te entregó algo completo"
+    },
+    {
+     "t": "Claude Duet, de Anthropic",
+     "p": "<b>Qué hace mejor:</b> adelantarse. Mira tu mail y tu calendario, prepara el resumen de la mañana y las reuniones, y arma documentos y presentaciones. Puede seguir aunque cierres la app.<br><br><b>Cuánto sale:</b> viene con Claude Pro, <b>US$20 por mes</b> (US$17 si pagás el año). También en Max (US$100), Ultra (US$200) y Team. No está en el plan gratis.<br><br><b>Dónde funciona:</b> 153 países, con <b>Argentina, Chile, Colombia, México y Perú</b>. No está en España ni en el resto de la Unión Europea, y cuenta el país donde pagás el plan.<br><br><b>Cómo empezar:</b> entrá a <a href='https://claude.ai/duet' target='_blank' rel='noopener'>claude.ai/duet</a> o bajá la app en iPhone, Android o Mac.<br><br><b>Antes de elegirlo:</b> usa el mismo límite semanal que el resto de tu plan. Si lo gastás, se frena hasta que se renueva. Y no mueve plata entre cuentas ni opera en la bolsa.",
+     "ok": "te llegó el primer resumen de la mañana"
+    }
+   ],
+   "aviso": "<b>Revisado el 22 de diciembre de 2026 en las páginas oficiales.</b> Estos planes cambian seguido: antes de pagar, confirmá el precio y tu país en la página de cada uno. Los valores son en dólares y no incluyen los impuestos de tu país.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cuando elijas tu agente, dale su primera tarea. Cambiá lo que está entre [corchetes].",
+   "prompt_completo": {
+    "t": "Que la IA elija con tus datos",
+    "sub": "Ya lleva la comparación adentro. Completá lo tuyo y pegalo en ChatGPT, Claude, Gemini o Grok.",
+    "texto": "Ayudame a elegir cuál de estos 4 agentes de IA me conviene: Dots, Muse, Grok Bot o Claude Duet.\n\nSobre mí:\n- Vivo en: [PAÍS]\n- Me dedico a: [TU TRABAJO O NEGOCIO]\n- Lo que más tiempo me saca por semana: [3 TAREAS QUE SE REPITEN]\n- Uso todos los días: [GMAIL, CALENDARIO, WHATSAPP, SLACK, OTRAS]\n- Ya pago: [CHATGPT, CLAUDE, GROK O NINGUNO]\n- Puedo gastar por mes: [MONTO EN DÓLARES]\n\nDATOS (revisados el 22 de diciembre de 2026, en dólares por mes y sin impuestos):\n\nDOTS (OpenAI, dentro de ChatGPT)\n- Precio: viene con ChatGPT Plus (US$20), Pro (desde US$100), Business y Enterprise. No está en el plan gratis.\n- Dónde: OpenAI dice que está disponible en todo el mundo en esos planes, en las regiones que admite.\n- Se usa desde: chatgpt.com/dots en la computadora, la app de escritorio y la app del celular. También Slack y Teams.\n- Fuerte en: seguir avanzando en tareas de trabajo entre una charla y otra, conectado a tus aplicaciones.\n\nMUSE (Meta)\n- Precio: gratis para la mayoría de los usos. Tiene planes pagos, pero Meta no publicó los precios.\n- Dónde: en Latinoamérica, solo México y Brasil.\n- Se usa desde: WhatsApp, la app del celular y muse.ai.\n- Fuerte en: vida diaria. Reservas, compras, formularios y mails.\n\nGROK BOT (xAI)\n- Precio: viene con Grok Premium (US$30), Super (US$100) y Ultra (US$200). No está en el plan gratis ni en Plus (US$8).\n- Dónde: no publicaron la lista de países.\n- Se usa desde: la computadora, el celular, Slack y X.\n- Fuerte en: varios bots, cada uno con su papel, que trabajan a la vez y se pasan tareas.\n\nCLAUDE DUET (Anthropic)\n- Precio: viene con Claude Pro (US$20), Max (US$100), Ultra (US$200) y Team. No está en el plan gratis.\n- Dónde: 153 países, con Argentina, Chile, Colombia, México y Perú. No está en España ni en el resto de la Unión Europea.\n- Se usa desde: iPhone, Android, Mac y claude.ai/duet.\n- Fuerte en: adelantarse. Resumen de la mañana, preparar reuniones, armar documentos y presentaciones.\n\nTrabajá así:\n1. Entrá a la página oficial de cada uno y confirmá precio y países, porque cambian seguido. Si no podés entrar a internet, avisame y usá los datos de arriba.\n2. Descartá primero los que no funcionan en mi país o se pasan de lo que puedo gastar.\n3. De los que quedan, decime cuál hace mejor mis 3 tareas y por qué.\n4. Recomendame uno solo, aunque no sea el de tu empresa. Decime qué pierdo al no elegir los otros.\n5. Cerrá con la primera tarea que le tengo que dar hoy, escrita para copiar y pegar.\n\nSi te falta un dato, preguntámelo antes de recomendar. No inventes funciones ni precios."
+   },
+   "pasos": [
+    {
+     "t": "Primera tarea para Dots",
+     "prompt": "Quiero que te encargues de esta meta: [META, POR EJEMPLO: QUE NINGÚN PRESUPUESTO QUEDE SIN RESPUESTA].\n\nContexto: [TU NEGOCIO EN DOS LÍNEAS]. La información está en: [GMAIL, DRIVE, SLACK U OTRA].\n\n1. Decime qué aplicaciones necesitás que te conecte y para qué usás cada una.\n2. Proponeme un plan corto con lo que vas a revisar y cada cuánto.\n3. Mandame un resumen los [DÍAS] a las [HORA]: qué avanzó, qué está trabado y qué necesitás de mí.\n4. No mandes mensajes, no borres nada y no gastes plata sin mi OK."
+    },
+    {
+     "t": "Primera tarea para Muse",
+     "prompt": "Necesito [RESERVAR / COMPRAR / COMPLETAR]: [QUÉ, CON TODOS LOS DETALLES].\n\n- Para cuándo: [FECHA Y HORA]\n- Dónde: [CIUDAD O ZONA]\n- Hasta cuánto quiero gastar: [MONTO]\n- Lo que no negocio: [POR EJEMPLO, QUE TENGA CANCELACIÓN GRATIS]\n\nMostrame 3 opciones con precio final, qué incluye y qué no. No reserves ni pagues nada hasta que te diga cuál."
+    },
+    {
+     "t": "Primera tarea para Grok Bot",
+     "prompt": "Quiero armar un equipo de bots para [OBJETIVO, POR EJEMPLO: PUBLICAR 3 VECES POR SEMANA].\n\n1. Proponeme hasta 3 bots. Para cada uno: nombre, qué hace, qué entrega y a quién le pasa el trabajo.\n2. Decime qué aplicaciones necesita cada uno.\n3. Marcá qué pasos necesitan mi OK: todo lo que sea enviar, gastar, borrar o publicar.\n4. Empecemos con uno solo. Cuando funcione bien una semana, sumamos el segundo."
+    },
+    {
+     "t": "Primera tarea para Claude Duet",
+     "prompt": "Todas las mañanas de lunes a viernes, a las [HORA], preparame un resumen para arrancar el día.\n\nRevisá mi mail y mi calendario, y decime:\n1. Las 3 cosas más importantes de hoy.\n2. Qué mails necesitan respuesta, con un borrador para cada uno.\n3. Qué tengo que saber antes de cada reunión.\n4. Qué quedó pendiente de ayer.\n\nQue entre en una pantalla del celular. No mandes ningún mail sin mi OK."
+    }
+   ],
+   "costo_titulo": "Lo mínimo para usar cada uno",
+   "costo": [
+    [
+     "Muse",
+     "Gratis, en México y Brasil"
+    ],
+    [
+     "Dots",
+     "US$20 por mes, con ChatGPT Plus"
+    ],
+    [
+     "Claude Duet",
+     "US$20 por mes, con Claude Pro"
+    ],
+    [
+     "Grok Bot",
+     "US$30 por mes, con Grok Premium"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por el que ya pagás.",
+     "Si tenés ChatGPT Plus o Claude Pro, el agente ya está incluido. Probalo antes de sumar otro gasto."
+    ],
+    [
+     "Dale una sola tarea.",
+     "Elegí algo que hagas todas las semanas y miralo dos semanas antes de darle más."
+    ],
+    [
+     "Conectá lo justo.",
+     "Si la tarea es el mail, conectá solo el mail."
+    ],
+    [
+     "Dejá los permisos puestos.",
+     "Que te pregunte antes de enviar, pagar, borrar o publicar."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-22"
+}
