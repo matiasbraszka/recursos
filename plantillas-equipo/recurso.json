@@ -1,0 +1,153 @@
+{
+ "slug": "plantillas-equipo",
+ "tipo": "Guía gratis",
+ "titulo": "5 plantillas para que tu equipo cumpla",
+ "resaltar": "tu equipo cumpla",
+ "bajada": "Organigrama, plan de 3 meses, tablero de objetivos, planilla semanal y agenda de la reunión. Listas para completar.",
+ "puntos": [
+  "Las 5 plantillas en un solo Excel, también para Google Sheets",
+  "El avance y los colores se calculan solos",
+  "6 pedidos para completarlas con IA"
+ ],
+ "archivo": "E:/reels/EST-0205/lead-magnet/plantillas-equipo.xlsx",
+ "boton": "Descargar las 5 plantillas",
+ "portada": "E:/reels/EST-0205/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés ordenar tu equipo?",
+ "cta_bajada": "Escribime y vemos qué sistema te conviene armar primero.",
+ "wa_interes": "ordenar mi equipo con sistemas",
+ "palabra": "EQUIPO",
+ "contenido": {
+  "slug": "plantillas-equipo",
+  "carpeta": "E:/reels/EST-0205/lead-magnet",
+  "p1": {
+   "h2": "Ponelas a funcionar <em>en 5 pasos</em>",
+   "opciones": [
+    {
+     "k": "Google Sheets",
+     "t": "Para usarlo con tu equipo",
+     "p": "Subí el archivo a Google Drive, abrilo y tocá <b>Archivo</b> y después <b>Guardar como Hojas de cálculo de Google</b>. Así todos cargan en el mismo lugar."
+    },
+    {
+     "k": "Excel",
+     "t": "Para usarlo en tu computadora",
+     "p": "Descargalo y abrilo. Si aparece un aviso amarillo, tocá <b>Habilitar edición</b>."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Organigrama con roles",
+     "p": "Escribí cada rol, a quién le responde, qué le toca y qué se espera. Poné el nombre de la persona y el dibujo se arma solo.<br><br>Mandáselo a cada uno. Desde el primer día tiene que saber qué se espera de su trabajo.",
+     "ok": "cada tarea importante tiene un solo dueño"
+    },
+    {
+     "t": "Plan de 3 meses",
+     "p": "Juntate con tu equipo y usá las 5 preguntas de la plantilla. Que cada uno proponga un objetivo para su rol y dividilo en mes 1, mes 2 y mes 3.<br><br>Si los hacés vos solo, los objetivos son tuyos y no de ellos.",
+     "ok": "cada persona propuso al menos un objetivo"
+    },
+    {
+     "t": "Tablero de objetivos",
+     "p": "Pasá los objetivos al tablero, con una meta en número y un responsable. Todas las semanas esa persona cambia el número de <b>Hoy</b> y la fecha. El avance y el estado se calculan solos.<br><br>Si pasan más de 7 días sin cambios, la fecha se pone en rojo.",
+     "ok": "ves cómo viene todo sin preguntarle a nadie"
+    },
+    {
+     "t": "Planilla semanal",
+     "p": "Cargá el lunes de la primera semana y una meta para ventas, cobros y entregas. Usá las filas libres para lo que importe en tu negocio.<br><br>Verde es que llegó a la meta. Rojo es que quedó abajo.",
+     "ok": "cada número tiene un responsable"
+    },
+    {
+     "t": "Reunión semanal",
+     "p": "Elegí un día y una hora, y no la canceles. Seguí la agenda de 45 minutos: tablero, números, wins de cada persona y acuerdos.",
+     "ok": "todos salen sabiendo qué hacen y para cuándo"
+    }
+   ],
+   "aviso": "<b>¿Tenés un equipo de 2 o 3 personas?</b> Te sirve igual. Una misma persona puede ocupar más de un rol.",
+   "capturas": [
+    {
+     "img": "ver-organigrama.jpg",
+     "capt": "El organigrama se arma con lo que escribís abajo"
+    },
+    {
+     "img": "ver-objetivos.jpg",
+     "capt": "El tablero calcula el avance de cada objetivo"
+    },
+    {
+     "img": "ver-numeros.jpg",
+     "capt": "La planilla marca en verde o rojo cada semana"
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Completalas <em>con IA</em>",
+   "sub": "Copiá el pedido, cambiá lo que está entre corchetes y pegalo en Claude o ChatGPT.",
+   "prompt_completo": {
+    "t": "Las 5 plantillas <em>de una vez</em>",
+    "sub": "Adjuntá el Excel en el chat y pegá esto.",
+    "texto": "Te adjunto un Excel con 5 plantillas para organizar mi equipo: organigrama, plan de 3 meses, tablero de objetivos, planilla semanal y reunión semanal. Quiero completarlo con vos.\n\nMi negocio: [QUÉ VENDÉS Y A QUIÉN]\nMi equipo: [ROL Y NOMBRE DE CADA PERSONA]\nLo que más me cuesta hoy: [POR EJEMPLO, TENGO QUE PERSEGUIR A TODOS PARA SABER CÓMO VIENE CADA COSA]\n\nTrabajá así:\n1. Haceme preguntas de a una, en el orden de las plantillas, hasta tener lo que falta.\n2. Antes de pasar a la siguiente, mostrame en una tabla cómo quedaría y esperá mi OK.\n3. No inventes números, fechas ni nombres. Si falta un dato, dejalo vacío y marcámelo.\n4. Escribí corto y simple, para que lo entienda cualquier persona del equipo.\n5. Al final, devolveme el Excel completo sin cambiar los títulos ni las fórmulas. Si no podés editar archivos, dame cada tabla lista para copiar y pegar."
+   },
+   "pasos": [
+    {
+     "t": "Organigrama con roles",
+     "prompt": "Ayudame a escribir los roles de mi equipo. Vendo [QUÉ VENDÉS] y somos: [ROL Y NOMBRE DE CADA PERSONA].\n\nPara cada rol armá una fila con:\n- A quién le responde\n- Qué le toca: 2 o 3 tareas concretas que empiecen con un verbo\n- Qué se espera: un resultado, no una tarea\n- Cómo se mide: un solo número que se pueda mirar todas las semanas\n\nDespués decime qué tareas quedaron repetidas entre dos personas y cuáles no tiene nadie."
+    },
+    {
+     "t": "Plan de 3 meses",
+     "prompt": "Voy a armar los objetivos de los próximos 3 meses junto con mi equipo. Los roles son: [ROLES]. Lo más importante para el negocio en este trimestre es: [QUÉ TIENE QUE PASAR].\n\nPreparame:\n1. Un mensaje corto para invitarlos a la reunión, pidiendo que cada uno traiga una propuesta de objetivo.\n2. Una guía de 60 minutos para llevar la reunión, con preguntas para que hablen ellos y no yo.\n3. Una tabla vacía con: objetivo, quién lo propuso, responsable, mes 1, mes 2, mes 3 y cuándo está cumplido."
+    },
+    {
+     "t": "Tablero de objetivos",
+     "prompt": "Estos son los objetivos de mi equipo: [PEGÁ LOS OBJETIVOS].\n\nConvertí cada uno en algo que se pueda medir con un número: meta, punto de partida de hoy, un solo responsable y fecha límite. Si un objetivo es confuso o tiene dos responsables, avisame y proponé cómo arreglarlo.\nNo inventes las metas: si no tenés el dato, preguntámelo."
+    },
+    {
+     "t": "Planilla semanal",
+     "prompt": "Tengo un negocio de [QUÉ VENDÉS] y quiero mirar pocos números todas las semanas. Ya tengo ventas, cobros y entregas.\n\nProponeme hasta 3 números más que importen en mi negocio. Para cada uno decime: qué muestra, de dónde se saca, quién lo tendría que cargar y qué hago si baja. Descartá los que no me sirvan para tomar una decisión."
+    },
+    {
+     "t": "Reunión semanal",
+     "prompt": "Estos son el tablero de objetivos y los números de esta semana de mi equipo: [PEGÁ LAS DOS TABLAS].\n\nPreparame la reunión semanal de 45 minutos:\n- Qué objetivos vienen bien y cuáles están trabados\n- Los números que quedaron abajo de la meta y una pregunta para cada responsable, sin tono de reto\n- Los wins para destacar de cada persona\n- Los acuerdos que quedaron pendientes de la semana pasada: [PEGALOS]\n\nTodo en una sola página, para leerla antes de entrar."
+    }
+   ],
+   "costo_titulo": "La reunión, minuto a minuto",
+   "costo": [
+    [
+     "15 minutos",
+     "Tablero de objetivos: cada responsable cuenta su avance"
+    ],
+    [
+     "10 minutos",
+     "Números: solo los que quedaron en rojo"
+    ],
+    [
+     "10 minutos",
+     "Wins de cada persona"
+    ],
+    [
+     "10 minutos",
+     "Acuerdos: qué, quién y para cuándo"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por el organigrama.",
+     "Sin roles claros, los objetivos quedan sin dueño."
+    ],
+    [
+     "Un responsable por objetivo.",
+     "Si hay dos, cada uno espera que lo haga el otro."
+    ],
+    [
+     "Pocos números.",
+     "Es mejor mirar 4 todas las semanas que 20 una vez por mes."
+    ],
+    [
+     "No cargues vos los avances.",
+     "Si lo hacés vos, volvés a perseguir a todos."
+    ],
+    [
+     "Los ejemplos son inventados.",
+     "Las filas grises que dicen \"Ejemplo\" están para mostrarte cómo se usa. Borralas o escribí encima."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-22"
+}
