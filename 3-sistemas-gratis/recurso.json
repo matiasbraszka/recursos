@@ -1,0 +1,135 @@
+{
+ "slug": "3-sistemas-gratis",
+ "tipo": "Guía gratis",
+ "titulo": "3 sistemas gratis para ordenar tu empresa",
+ "resaltar": "gratis",
+ "bajada": "Un CRM, un ERP y agentes de IA que cargan todo solos. Qué hace cada uno, qué trae gratis, sus límites y cómo instalarlo con Claude.",
+ "puntos": [
+  "Twenty, Odoo Community y n8n, explicados sin vueltas",
+  "4 textos para que Claude te guíe en la instalación",
+  "Tu primer agente: califica contactos y los carga en el CRM"
+ ],
+ "archivo": "E:/reels/EST-0204/lead-magnet/3-sistemas-gratis.zip",
+ "boton": "Descargar los pedidos y el agente (ZIP)",
+ "portada": "E:/reels/EST-0204/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés estos sistemas funcionando en tu empresa?",
+ "cta_bajada": "Si querés que tu equipo deje de cargar todo a mano, escribime por WhatsApp y vemos cómo armarlo.",
+ "wa_interes": "ordenar mi empresa con un CRM, un ERP y agentes de IA",
+ "palabra": "ARM",
+ "contenido": {
+  "slug": "3-sistemas-gratis",
+  "carpeta": "E:/reels/EST-0204/lead-magnet",
+  "p1": {
+   "h2": "Los 3 sistemas, <em>uno por uno</em>",
+   "opciones": [
+    {
+     "k": "CRM · Twenty",
+     "t": "Antes de la venta",
+     "p": "Quién te pidió presupuesto, a quién tenés que llamar y a quién le falta seguimiento."
+    },
+    {
+     "k": "ERP · Odoo",
+     "t": "Cuando vendés",
+     "p": "Facturas, stock, cobros y pagos en un solo lugar."
+    },
+    {
+     "k": "ARM · n8n",
+     "t": "Agentes que cargan solos",
+     "p": "Responden, califican, hacen seguimiento y actualizan el CRM sin que nadie cargue a mano."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Twenty · el CRM",
+     "p": "<b>Qué resuelve:</b> ordena todo lo que pasa antes de la venta. Cada contacto, empresa y oportunidad en un tablero, con su etapa, sus tareas y sus notas. Ves el panorama completo de un vistazo.<br><br><b>Qué trae gratis:</b> contactos, empresas, oportunidades en un embudo por etapas, tareas, notas, vistas a tu medida, usuarios para tu equipo y conexión con otros sistemas por API. Instalado en tu servidor, no pagás licencia por usuario.<br><br><b>Sus límites:</b> lo tenés que instalar y mantener vos (o Claude). Tiene menos integraciones listas que los CRM pagos, y conectar el correo de Gmail u Outlook pide configuración extra cuando está en tu servidor.<br><br><a href=\"https://github.com/twentyhq/twenty\">github.com/twentyhq/twenty</a>",
+     "ok": "tu equipo ve el embudo con los contactos cargados"
+    },
+    {
+     "t": "Odoo Community · el ERP",
+     "p": "<b>Qué resuelve:</b> ordena lo que pasa cuando vendés: qué se facturó, qué hay en stock, qué se cobró y qué falta pagar.<br><br><b>Qué trae gratis:</b> facturación, inventario, compras, ventas, punto de venta, sitio web y más apps que activás según lo que necesites.<br><br><b>Sus límites:</b> <b>no trae la contabilidad completa</b>: esa app viene en la versión paga (Enterprise). Tampoco trae soporte oficial. Si necesitás factura electrónica de tu país, revisalo antes con tu contador.<br><br><a href=\"https://github.com/odoo/odoo\">github.com/odoo/odoo</a>",
+     "ok": "cargaste un producto, una venta y su factura"
+    },
+    {
+     "t": "n8n · los agentes (ARM)",
+     "p": "<b>Qué resuelve:</b> conecta tus sistemas y les suma agentes de IA que hacen el trabajo repetitivo: responder, calificar, hacer seguimiento y actualizar el CRM. Tu equipo deja de trabajar para el sistema.<br><br><b>Qué trae gratis:</b> flujos y agentes ilimitados en tu servidor, cientos de conexiones (WhatsApp, Gmail, Sheets, Twenty y más) y nodos de IA para usar Claude.<br><br><b>Sus límites:</b> <b>es gratis para usar dentro de tu empresa, no para revenderlo</b> ni ofrecerlo como servicio a otros. Algunas funciones para equipos grandes son pagas. La IA que use el agente se paga aparte.<br><br><a href=\"https://github.com/n8n-io/n8n\">github.com/n8n-io/n8n</a>",
+     "ok": "entrás a tu n8n y podés crear un flujo"
+    },
+    {
+     "t": "Tu primer agente: califica y carga en Twenty",
+     "p": "Viene armado en la carpeta (<b>agente-arm-n8n.json</b>). Hace esto, solo, con cada contacto nuevo:<br><br><b>1.</b> Recibe el contacto (nombre, email, teléfono y su mensaje) desde tu formulario.<br><b>2.</b> Claude lo califica como <b>caliente, tibio o frío</b>, con el motivo y el siguiente paso, según tu cliente ideal.<br><b>3.</b> Lo carga en Twenty con su calificación.<br><br>Lo importás en n8n, cargás tus dos claves (Claude y Twenty) y cambiás los datos de tu negocio. El pedido 4 hace que Claude te guíe en todo.",
+     "ok": "mandaste un contacto de prueba y apareció en Twenty con su calificación"
+    }
+   ],
+   "aviso": "<b>Los programas son gratis, pero no todo es gratis:</b> el servidor donde los instalás se paga por mes y la IA que usa el agente se paga por uso. n8n es gratis para tu propia empresa, no para revenderlo. Odoo Community no trae la contabilidad completa.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code, con acceso a tu servidor. Cambiá lo que está entre [corchetes]. Instalá de a uno: primero el que más te duele.",
+   "pasos": [
+    {
+     "t": "Instalar Twenty (CRM)",
+     "prompt": "Quiero que me instales Twenty, el CRM de código abierto, en mi servidor. Mis datos:\n- Servidor: [IP DEL SERVIDOR], usuario [USUARIO], acceso por SSH con [MI CLAVE / MI CONTRASEÑA].\n- Dominio: [tudominio.com] (voy a apuntar el subdominio a la IP del servidor).\n- Dirección: crm.[tudominio.com]\n\nRepositorio: https://github.com/twentyhq/twenty\n\nCómo quiero que trabajes:\n- Antes de instalar, leé el README y la guía oficial para autoalojarlo (self-hosting) y seguí esa. No inventes configuraciones.\n- Revisá primero que el servidor tenga recursos suficientes y avisame si no alcanza antes de seguir.\n- Instalalo con Docker y un proxy inverso (por ejemplo Caddy) para que tenga su subdominio con HTTPS.\n- Decime qué registro DNS tengo que crear y esperá a que te confirme que está.\n- Generá contraseñas seguras (no uses las de ejemplo) y guardalas en un archivo del servidor que solo pueda leer root.\n- Dejalo configurado para que arranque solo si el servidor se reinicia, con un respaldo diario de la base de datos.\n- No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n\nAl final, dame la dirección, cómo creo mi usuario administrador y cómo invito a mi equipo. Después ayudame a dejar armado el embudo de ventas con estas etapas: [CONSULTA NUEVA / CONTACTADO / PRESUPUESTO ENVIADO / GANADO / PERDIDO]."
+    },
+    {
+     "t": "Instalar Odoo Community (ERP)",
+     "prompt": "Quiero que me instales Odoo Community (la versión gratis) en mi servidor. Mis datos:\n- Servidor: [IP DEL SERVIDOR], usuario [USUARIO], acceso por SSH con [MI CLAVE / MI CONTRASEÑA].\n- Dominio: [tudominio.com] (voy a apuntar el subdominio a la IP del servidor).\n- Dirección: erp.[tudominio.com]\n- País y moneda de mi empresa: [ARGENTINA, PESOS]\n\nRepositorio: https://github.com/odoo/odoo · Imagen oficial de Docker: https://hub.docker.com/_/odoo\n\nCómo quiero que trabajes:\n- Antes de instalar, leé el README y la guía oficial para autoalojarlo (self-hosting) y seguí esa. No inventes configuraciones.\n- Revisá primero que el servidor tenga recursos suficientes y avisame si no alcanza antes de seguir.\n- Instalalo con Docker y un proxy inverso (por ejemplo Caddy) para que tenga su subdominio con HTTPS.\n- Decime qué registro DNS tengo que crear y esperá a que te confirme que está.\n- Generá contraseñas seguras (no uses las de ejemplo) y guardalas en un archivo del servidor que solo pueda leer root.\n- Dejalo configurado para que arranque solo si el servidor se reinicia, con un respaldo diario de la base de datos.\n- No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n- Usá la última versión estable de Odoo Community, con su base de datos PostgreSQL.\n\nAl final, dame la dirección y el usuario administrador. Después ayudame a activar solo estas apps: [FACTURACIÓN, INVENTARIO, COMPRAS, VENTAS]. Decime qué partes de la contabilidad de mi país no vienen en la versión gratis para que yo lo revise con mi contador."
+    },
+    {
+     "t": "Instalar n8n (agentes)",
+     "prompt": "Quiero que me instales n8n en mi servidor para armar agentes y automatizaciones para mi propia empresa. Mis datos:\n- Servidor: [IP DEL SERVIDOR], usuario [USUARIO], acceso por SSH con [MI CLAVE / MI CONTRASEÑA].\n- Dominio: [tudominio.com] (voy a apuntar el subdominio a la IP del servidor).\n- Dirección: n8n.[tudominio.com]\n- Zona horaria: [AMERICA/ARGENTINA/BUENOS_AIRES]\n\nRepositorio: https://github.com/n8n-io/n8n · Documentación para instalarlo: https://docs.n8n.io/hosting/\n\nCómo quiero que trabajes:\n- Antes de instalar, leé el README y la guía oficial para autoalojarlo (self-hosting) y seguí esa. No inventes configuraciones.\n- Revisá primero que el servidor tenga recursos suficientes y avisame si no alcanza antes de seguir.\n- Instalalo con Docker y un proxy inverso (por ejemplo Caddy) para que tenga su subdominio con HTTPS.\n- Decime qué registro DNS tengo que crear y esperá a que te confirme que está.\n- Generá contraseñas seguras (no uses las de ejemplo) y guardalas en un archivo del servidor que solo pueda leer root.\n- Dejalo configurado para que arranque solo si el servidor se reinicia, con un respaldo diario de la base de datos.\n- No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n- Usá PostgreSQL como base de datos, no la que viene por defecto.\n\nAl final, dame la dirección, cómo creo mi usuario y cómo importo un flujo desde un archivo JSON."
+    },
+    {
+     "t": "Armar tu primer agente",
+     "prompt": "Quiero armar en mi n8n un agente que reciba los contactos nuevos, los califique con Claude y los cargue en mi Twenty.\n- Mi n8n: https://n8n.[tudominio.com]\n- Mi Twenty: https://crm.[tudominio.com]\n- Mi negocio: [QUÉ VENDÉS Y A QUIÉN]\n- Cliente ideal: [CÓMO ES EL CLIENTE QUE MÁS TE CONVIENE]\n- De dónde llegan los contactos: [FORMULARIO DE MI WEB / ANUNCIOS / WHATSAPP]\n\nTengo el archivo agente-arm-n8n.json (viene en la carpeta del recurso). Ayudame paso a paso:\n1. Importarlo en n8n.\n2. Crear en Twenty los campos \"Calificacion\" y \"Motivo\" (texto) en Personas, y una clave de API en Configuración > Developers (con un rol que tenga ese permiso).\n3. Conseguir mi clave de la API de Claude en console.anthropic.com y cargar las dos claves como credenciales de n8n (Header Auth): x-api-key para Claude y Authorization con \"Bearer [CLAVE]\" para Twenty.\n4. Cambiar en el flujo las direcciones y los datos de mi negocio que están entre corchetes.\n5. Revisar en la documentación de la API de Twenty que los nombres de los campos coincidan con mi versión, y que si el contacto ya existe lo actualice en vez de dar error.\n6. Probarlo con un contacto de ejemplo y mostrarme que aparece en Twenty con su calificación.\n7. Conectarlo a [MI FORMULARIO] para que cada contacto nuevo entre solo.\n\nNo soy programador: explicame cada paso en una línea y esperá mi OK antes de pasar al siguiente."
+    },
+    {
+     "t": "Probar el agente con un contacto de ejemplo",
+     "prompt": "Probá mi agente de n8n. Mandá este contacto de prueba a https://n8n.[tudominio.com]/webhook-test/nuevo-contacto (con el flujo abierto y el botón de prueba activado):\n- nombre: Ana\n- apellido: Pérez\n- email: ana@ejemplo.com\n- telefono: +5491100000000\n- mensaje: Tengo una distribuidora y quiero ordenar los pedidos. ¿Cuánto sale?\n\nDespués mostrame qué calificación le puso Claude y si Ana apareció en mi Twenty. Si algo falla, leé el error del flujo y decime qué cambiar."
+    }
+   ],
+   "costo_titulo": "Qué es gratis y qué no",
+   "costo": [
+    [
+     "Twenty, Odoo Community y n8n",
+     "Gratis, instalados en tu servidor"
+    ],
+    [
+     "Servidor",
+     "Se paga por mes. Para los tres juntos, conviene 8 GB de memoria"
+    ],
+    [
+     "Dominio",
+     "Se paga por año, si no tenés uno"
+    ],
+    [
+     "IA para el agente (API de Claude)",
+     "Se paga por uso: cada contacto calificado cuesta poco, pero no es cero"
+    ],
+    [
+     "Claude Code para instalar",
+     "Necesita un plan pago de Claude"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por uno.",
+     "Si lo que más te duele son los presupuestos sin seguimiento, arrancá por Twenty y el agente. Odoo puede esperar."
+    ],
+    [
+     "Que lo use tu equipo desde el primer día.",
+     "Un CRM que nadie abre no ordena nada: definí quién mira el embudo y cuándo."
+    ],
+    [
+     "Hacé respaldos.",
+     "Al estar en tu servidor, los datos son tuyos y el cuidado también. El pedido ya le pide a Claude un respaldo diario."
+    ],
+    [
+     "Leé las licencias.",
+     "Son de código abierto o de uso libre. Si los vas a modificar o usar para clientes, revisá la licencia de cada uno."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-22"
+}
