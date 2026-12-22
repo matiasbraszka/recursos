@@ -1,0 +1,169 @@
+{
+ "slug": "claude-opus-5-6",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Opus 5.6: 9 videos y 7 pedidos para tu negocio",
+ "resaltar": "7 pedidos para tu negocio",
+ "bajada": "Todo lo que puede hacer el nuevo Claude, en video, y los pedidos para probarlo hoy con tu negocio.",
+ "puntos": [
+  "9 videos oficiales de lo que hizo Opus 5.6",
+  "7 pedidos listos para copiar",
+  "Qué tenés gratis y qué necesita un plan pago"
+ ],
+ "archivo": "E:/reels/EST-0200/lead-magnet/pedidos-opus-5-6.zip",
+ "boton": "Descargar los pedidos (ZIP)",
+ "portada": "E:/reels/EST-0200/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés usar Claude en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas te conviene pasarle primero.",
+ "wa_interes": "usar Claude en mi negocio",
+ "palabra": "OPUS",
+ "contenido": {
+  "slug": "claude-opus-5-6",
+  "carpeta": "E:/reels/EST-0200/lead-magnet",
+  "p1": {
+   "opciones": [
+    {
+     "k": "Video · 20 segundos",
+     "t": "Un comercial de producto",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/jarabe.jpg\" src=\"https://assets.claude.com/fd81d5a3f1ed6c78a02acce34937b73f81b33e5b.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Programó desde cero cómo cae el jarabe y cómo le pega la luz. No usó ningún archivo externo."
+    },
+    {
+     "k": "Video · 54 segundos",
+     "t": "Un puente en 3D, a mouse y teclado",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/puente.jpg\" src=\"https://assets.claude.com/886fae760071841226c7635869d644ba76ba9bb4.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Lo armó en Blender, un programa de diseño 3D, sin usar código. La parte del armado está acelerada."
+    },
+    {
+     "k": "Video · 1 minuto y medio",
+     "t": "De un bosque a los átomos",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/zoom.jpg\" src=\"https://assets.claude.com/41839f58e9e72ffb9c0ffb1ec8ef8e0c980db56b.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Un solo zoom, sin cortes, desde un bosque de secuoyas hasta los átomos de una hoja."
+    },
+    {
+     "k": "Video · 38 segundos",
+     "t": "Cámara lenta simulada",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/camara-lenta.jpg\" src=\"https://assets.claude.com/56f152ed1cfec9bdf8a3d724d41d9d93144bb199.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Un globo de agua que explota, leche que salpica, un fósforo y pochoclos."
+    },
+    {
+     "k": "Video · 31 segundos",
+     "t": "La web de una panadería",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/panaderia.jpg\" src=\"https://assets.claude.com/b0e57d4b3bbf2acb768e19e975f4ea9d4a3fb615.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Hizo cinco diseños distintos, con menú y pedidos, para compararlos y elegir."
+    },
+    {
+     "k": "Video · 35 segundos",
+     "t": "De un dibujo a una app",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/pizarra.jpg\" src=\"https://assets.claude.com/0bc227448a6ad92d0580025db696688fb48b975a.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Partió de un boceto de pizarra y entregó un prototipo que funciona."
+    },
+    {
+     "k": "Video · 27 segundos",
+     "t": "Una planilla que se ve",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/huerta.jpg\" src=\"https://assets.claude.com/bdd928268da115daf9270b5080ef71a453d215f6.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Planificó una huerta semana por semana. A la izquierda Opus 5.5, a la derecha Opus 5.6."
+    },
+    {
+     "k": "Video · 31 segundos",
+     "t": "Botones y controles animados",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/controles.jpg\" src=\"https://assets.claude.com/813913c80bc5bd873ff2390a4cd75c5879cf0b32.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Rediseñó 12 controles de todos los días: calendario, contraseña, reloj y más."
+    },
+    {
+     "k": "Video · 1 minuto",
+     "t": "Un rompecabezas con el mouse",
+     "p": "<video controls playsinline preload=\"none\" poster=\"img/rompecabezas.jpg\" src=\"https://assets.claude.com/8da90e9347304ca67c474bbd4408e14457f4c501.mp4\" style=\"width:100%;border-radius:12px;display:block;margin:4px 0 12px;background:#000\"></video>Lo terminó 5 de 5 veces, sin ver la imagen de guía. Opus 5.5 no terminó ninguno."
+    }
+   ],
+   "h2": "Cómo probarlo <em>hoy</em>",
+   "pasos": [
+    {
+     "t": "Entrá a Claude",
+     "p": "Abrí <b>claude.ai</b> o la app en el celular o la computadora."
+    },
+    {
+     "t": "Elegí el modelo",
+     "p": "Tocá el nombre del modelo, al lado del cuadro donde escribís.<br><br><b>Opus 5.6</b> está en todos los planes pagos. Con el plan gratis tenés <b>Sonnet 5.6</b>, que también es nuevo.",
+     "ok": "ves el 5.6 en el nombre del modelo."
+    },
+    {
+     "t": "Copiá un pedido de esta guía",
+     "p": "Cambiá lo que está entre corchetes por los datos de tu negocio. Cuanto más concreto seas, mejor sale."
+    },
+    {
+     "t": "Pedile que se revise",
+     "p": "Cuando termine, escribile: <b>revisá tu trabajo, decime qué no te convence y corregilo</b>. Después cambiá una sola cosa por vez."
+    }
+   ],
+   "aviso": "<b>Todos los videos son del anuncio oficial de Anthropic</b>, la empresa que hace Claude. Opus 5.6 no genera video directamente: escribe el código que lo dibuja. <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" target=\"_blank\" rel=\"noopener\">Ver el anuncio completo (en inglés)</a>."
+  },
+  "p2": {
+   "h1": "7 pedidos <em>para copiar</em>",
+   "sub": "Los escribí a partir de lo que mostró Anthropic, para usarlos en un negocio. No son los pedidos originales de los videos.",
+   "pasos": [
+    {
+     "t": "Un comercial de tu producto",
+     "prompt": "Haceme un comercial animado de mi producto, todo con código, en un solo archivo que pueda abrir en el navegador.\n\n- Producto: [QUÉ ES, MATERIAL, COLOR Y TAMAÑO]\n- Lo que quiero que se sienta: [POR EJEMPLO: FRESCO, ARTESANAL, DE LUJO]\n- Duración: [15] segundos, en [VERTICAL 9:16 / HORIZONTAL 16:9]\n- Frase final en pantalla: [TU FRASE]\n\nAntes de programar, proponeme 3 ideas de una línea cada una y esperá que elija.\nDespués armalo con un movimiento de cámara lento, luz de estudio y el producto siempre en el centro. Al terminar, miralo cuadro por cuadro, corregí lo que se vea raro y recién ahí entregámelo."
+    },
+    {
+     "t": "Un modelo en 3D",
+     "prompt": "Quiero un modelo 3D de [OBJETO] para [MOSTRARLO A CLIENTES / IMPRIMIRLO EN 3D].\n\n- Medidas: [ALTO x ANCHO x PROFUNDIDAD, EN CENTÍMETROS]\n- Material y color: [MATERIAL Y COLOR]\n- Detalles que no pueden faltar: [DETALLES]\n\nPrimero haceme las preguntas que necesites. Después armalo como un modelo que pueda girar con el mouse. Decime qué partes inventaste para que yo las confirme."
+    },
+    {
+     "t": "Tu página web en 5 diseños",
+     "prompt": "Haceme la página web de mi negocio: [QUÉ VENDÉS, EN QUÉ CIUDAD Y A QUIÉN].\n\nQuiero 5 diseños bien distintos entre sí, en un solo archivo y con un botón arriba para pasar de uno a otro. Cada uno con:\n- Lo que ofrezco: [PRODUCTOS O SERVICIOS CON PRECIO]\n- Un botón para escribirme por WhatsApp al [NÚMERO]\n- Horarios y dirección: [DATOS]\n\nTiene que verse bien en el celular. No inventes reseñas, precios ni datos: si te falta algo, preguntame. Al final, decime en una línea para qué tipo de cliente sirve cada diseño."
+    },
+    {
+     "t": "De un dibujo a una app",
+     "prompt": "Te adjunto la foto de un boceto que hice a mano: [ADJUNTÁ LA FOTO].\nEs una app para [QUÉ RESUELVE Y PARA QUIÉN].\n\n1. Contame en una lista qué entendiste de cada pantalla y de cada flecha.\n2. Preguntame lo que no se lea bien.\n3. Con mi OK, armá un prototipo que pueda tocar en el celular, con datos de ejemplo.\n\nRespetá mi dibujo. Si se te ocurre una mejora, proponela aparte."
+    },
+    {
+     "t": "Un tablero con tus números",
+     "prompt": "Te paso los datos de mi negocio: [PEGÁ O ADJUNTÁ LA PLANILLA].\nArmame un tablero donde pueda elegir [EL MES / EL PRODUCTO / EL VENDEDOR] y ver cómo cambian los números y los gráficos.\n\nArriba de todo quiero la respuesta a esta pregunta: [POR EJEMPLO: QUÉ PRODUCTO ME DEJA MÁS GANANCIA].\nRevisá los datos antes de usarlos y mostrame los que parezcan repetidos, vacíos o mal cargados. No completes nada por tu cuenta."
+    },
+    {
+     "t": "Encontrar errores en un documento",
+     "prompt": "Leé completo este documento: [ADJUNTÁ EL CONTRATO, PRESUPUESTO O INFORME].\nBuscá errores: números que no coinciden, fechas que se contradicen, cosas repetidas y partes que no se entienden.\n\nDame una tabla con: página, qué dice, cuál es el problema y cómo lo corregirías. Ordenala de más grave a menos grave.\nSi de algo no estás seguro, marcalo como \"a confirmar\" en vez de darlo por hecho."
+    },
+    {
+     "t": "Una tarea en tu computadora",
+     "prompt": "Usá mi computadora para hacer esta tarea: [POR EJEMPLO: PASAR ESTOS 20 PEDIDOS DEL CORREO A MI PLANILLA].\n\n- Programa o página donde se hace: [NOMBRE]\n- Cómo me doy cuenta de que está bien: [EJEMPLO DE UN CASO TERMINADO]\n\nHacé primero uno solo y mostrame cómo quedó. Con mi OK, seguí con el resto.\nNo borres, no pagues y no mandes nada sin preguntarme antes."
+    }
+   ],
+   "costo_titulo": "Los números oficiales",
+   "costo": [
+    [
+     "Programación (FrontierCode)",
+     "Opus 5.6: 57,6 % · Opus 5.5: 47,3 % · GPT-6.3 Astra: 44,1 %"
+    ],
+    [
+     "Inteligencia general (AA)",
+     "Opus 5.6: 65 · Opus 5.5: 55 · GPT-6.3 Astra: 61"
+    ],
+    [
+     "Tareas de negocio (AutomationBench)",
+     "Opus 5.6: 63 % · Opus 5.5: 27 % · Gemini 4 Neon: 71 %"
+    ],
+    [
+     "Precio para programadores",
+     "Igual que Opus 5.5: 4 dólares por millón de tokens de entrada y 20 de salida"
+    ]
+   ],
+   "tips": [
+    [
+     "Son pruebas publicadas por Anthropic.",
+     "En tareas de negocio, Gemini 4 Neon le gana. Probalo con un trabajo tuyo antes de decidir."
+    ],
+    [
+     "Hasta el 3 de enero hay más uso.",
+     "Anthropic subió hasta el doble los límites en planes Pro, Max, Ultra, Team y Enterprise que cumplan las condiciones."
+    ],
+    [
+     "El pedido 7 necesita un plan pago.",
+     "Claude maneja tu computadora desde la app de escritorio o Claude Code, con Pro, Max o Ultra."
+    ],
+    [
+     "Los modelos 3D se pueden bajar.",
+     "Claude 3D Builds es nuevo: describís el objeto, lo ajustás y lo exportás para fabricarlo o imprimirlo en 3D."
+    ],
+    [
+     "Para el día a día alcanza Sonnet 5.6.",
+     "Dejá Opus 5.6 para lo difícil: diseño, 3D, documentos largos y programación."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-22"
+}
