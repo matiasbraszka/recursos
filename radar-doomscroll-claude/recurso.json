@@ -1,0 +1,132 @@
+{
+ "slug": "radar-doomscroll-claude",
+ "tipo": "Guía gratis",
+ "titulo": "Radar con Claude: lo que importa de 6 redes, sin scrollear",
+ "resaltar": "sin scrollear",
+ "bajada": "La guía para instalar Doomscroll en Claude Code y 5 pedidos listos: tu industria, tus competidores, ideas de contenido y el resumen de cada mañana.",
+ "puntos": [
+  "La instalación en 4 pasos",
+  "5 pedidos para copiar y completar",
+  "Qué se paga y cómo cuidar el gasto"
+ ],
+ "archivo": "E:/reels/EST-0179/lead-magnet/radar-doomscroll.zip",
+ "boton": "Descargar la guía (ZIP)",
+ "portada": "E:/reels/EST-0179/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés un radar así para tu negocio?",
+ "cta_bajada": "Escribime y vemos qué te conviene vigilar y automatizar.",
+ "wa_interes": "armar un radar con IA para mi negocio",
+ "palabra": "RADAR",
+ "contenido": {
+  "slug": "radar-doomscroll-claude",
+  "carpeta": "E:/reels/EST-0179/lead-magnet",
+  "p1": {
+   "h2": "Instalalo <em>en 4 pasos</em>",
+   "opciones": [
+    {
+     "k": "Doomscroll",
+     "t": "La que scrollea",
+     "p": "Es una skill: las instrucciones que le enseñan a Claude a buscar, descartar lo repetido y quedarse con lo que vale la pena."
+    },
+    {
+     "k": "Treg",
+     "t": "La que abre las redes",
+     "p": "Le da acceso a X, TikTok, YouTube, Reddit, Hacker News y Product Hunt sin que saques una clave en cada una. Necesitás una cuenta y se paga por uso."
+    },
+    {
+     "k": "Claude Code",
+     "t": "El que decide",
+     "p": "Lee los posteos, los agrupa por tema y te arma el resumen con los links."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Creá tu cuenta de Treg",
+     "p": "Entrá a <b>treg.to</b> y registrate con GitHub, con Google o con un código que te llega por mail. No hay suscripción: cada búsqueda descuenta de tu saldo.",
+     "ok": "ves tu cuenta y tu saldo"
+    },
+    {
+     "t": "Conectá Treg a Claude Code",
+     "p": "Abrí Claude Code y escribí, de a una:<br><b style=\"word-break:break-word\">/plugin marketplace add superdesigndev/treg</b><br><b>/plugin install treg@treg</b><br><br>Después escribí <b>/mcp</b>, elegí treg e iniciá sesión.",
+     "ok": "treg figura como conectado en /mcp"
+    },
+    {
+     "t": "Instalá Doomscroll",
+     "p": "En la terminal pegá:<br><b style=\"word-break:break-word\">npx skills add superdesigndev/treg <span style=\"white-space:nowrap\">--skill doomscroll</span></b><br><br>Necesitás tener Node.js instalado. Si no sabés si lo tenés, pedile a Claude Code que lo revise.",
+     "ok": "la skill aparece como instalada"
+    },
+    {
+     "t": "Hacé tu primera búsqueda",
+     "p": "Cerrá y volvé a abrir Claude Code. Pedile: <b>usá doomscroll y contame qué se publicó sobre [tu tema] en las últimas 24 horas</b>.",
+     "ok": "te llega el resumen con los links y lo que costó"
+    }
+   ],
+   "aviso": "<b>¿Preferís no tocar nada?</b> Pegá en Claude Code el primer pedido de la próxima página y te va guiando.",
+   "capturas": [
+    {
+     "img": "doomscroll-web.jpg",
+     "capt": "La página oficial de Doomscroll."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code. Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalarlo y hacer la primera prueba",
+     "prompt": "Quiero usar la skill Doomscroll del proyecto Treg (https://github.com/superdesigndev/treg) en Claude Code. No soy programador: explicame cada paso en una línea y pedime permiso antes de instalar algo.\n\n1. Instalá la skill con: npx skills add superdesigndev/treg --skill doomscroll\n2. Fijate si Treg ya está conectado. Si no, leé https://treg.to/llms.txt y decime cómo conectarlo y entrar con mi cuenta.\n3. Mostrame cuánto saldo tengo en Treg antes de la primera búsqueda.\n4. Hacé una prueba corta: qué se publicó sobre [TU TEMA] en las últimas 24 horas. Al final decime cuánto costó."
+    },
+    {
+     "t": "Resumen de tu industria",
+     "prompt": "Usá doomscroll con este tema: [TU INDUSTRIA, POR EJEMPLO GIMNASIOS].\nPeríodo: últimas 24 horas. Buscá en español y en inglés.\n\nDejame solo lo que vale la pena:\n1. Las 5 noticias o historias más importantes, con el link y una línea de por qué importan.\n2. Los 3 videos que tengo que mirar.\n3. Qué está opinando la gente, con un comentario real.\nDescartá promociones, sorteos y lo reposteado. Al final decime cuánto costó."
+    },
+    {
+     "t": "Vigilar a tus competidores",
+     "prompt": "Usá doomscroll para vigilar a mis competidores: [COMPETIDOR 1], [COMPETIDOR 2] y [COMPETIDOR 3].\nPeríodo: últimos 7 días.\n\nPara cada uno decime:\n1. Qué lanzó, anunció o cambió.\n2. Cuál fue su publicación con más interacción, con el link.\n3. De qué se queja la gente en los comentarios.\nCerrá con 3 acciones concretas para mi negocio, que vende [LO QUE VENDÉS]. Si de alguno no hay nada nuevo, decilo en una línea."
+    },
+    {
+     "t": "Ideas de contenido con lo de hoy",
+     "prompt": "Usá doomscroll con el tema [TU TEMA], últimas 48 horas.\nCon lo que encuentres, dame 5 ideas de contenido para mi cuenta, que le habla a [TU PÚBLICO].\nPara cada idea: el gancho en una frase, el dato o la noticia de donde sale con su link, y por qué puede funcionar ahora.\nNo inventes datos: si algo no está en los posteos que leíste, no lo pongas."
+    },
+    {
+     "t": "Recibirlo todas las mañanas",
+     "prompt": "Quiero que esto corra solo todas las mañanas a las [HORA], hora de [TU CIUDAD]:\nUsá doomscroll con el tema [TU TEMA], últimas 24 horas, y guardá lo que ya me mostraste para no repetirlo.\nMandame un resumen de una pantalla: lo nuevo, los links y cuánto costó. Si no hay nada que valga la pena, decímelo en una línea.\n\nArmá la tarea programada, decime si mi computadora tiene que estar prendida y hacé una prueba ahora."
+    }
+   ],
+   "costo_titulo": "Lo que se paga",
+   "costo": [
+    [
+     "La skill Doomscroll",
+     "Gratis y de código abierto"
+    ],
+    [
+     "Treg",
+     "Por uso, sin suscripción. En la prueba que publican, leer 272 posteos costó US$ 0,02"
+    ],
+    [
+     "Claude Code",
+     "Va con tu plan de Claude"
+    ]
+   ],
+   "tips": [
+    [
+     "Mirá el costo de cada búsqueda.",
+     "Aparece al principio del resumen. Una búsqueda común hace entre 15 y 30 consultas: probá una vez antes de programarla."
+    ],
+    [
+     "Un tema concreto rinde más.",
+     "\"Software para gimnasios\" trae mejores resultados que \"negocios\"."
+    ],
+    [
+     "Abrí el link antes de repetir un dato.",
+     "Son posteos de redes: que algo tenga muchos me gusta no quiere decir que sea cierto."
+    ],
+    [
+     "Si una red falla, sigue con las demás.",
+     "Al final te dice cuántos posteos leyó en cada una."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-23"
+}
