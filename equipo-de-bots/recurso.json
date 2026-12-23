@@ -1,0 +1,185 @@
+{
+ "slug": "equipo-de-bots",
+ "tipo": "Guía gratis",
+ "titulo": "Tu equipo de 10 agentes para crear contenido",
+ "resaltar": "10 agentes",
+ "bajada": "El mapa completo del equipo: qué hace cada agente, a quién le pasa el trabajo y el pedido para armarlo.",
+ "puntos": [
+  "El recorrido de una idea hasta que se publica",
+  "10 pedidos listos para copiar, uno por agente",
+  "Una carpeta para usarlos en Claude Code"
+ ],
+ "archivo": "E:/carruseles/ejercito-bots/lead-magnet/equipo-de-bots.zip",
+ "boton": "Descargar los 10 agentes (ZIP)",
+ "portada": "E:/carruseles/ejercito-bots/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés este equipo trabajando en tu negocio?",
+ "cta_bajada": "Escribime y vemos por qué agente te conviene empezar.",
+ "wa_interes": "armar un equipo de agentes para mi contenido",
+ "palabra": "BOTS",
+ "contenido": {
+  "slug": "equipo-de-bots",
+  "carpeta": "E:/carruseles/ejercito-bots/lead-magnet",
+  "p1": {
+   "h2": "El mapa <em>del equipo</em>",
+   "opciones": [
+    {
+     "k": "Pensar",
+     "t": "Radar y Director",
+     "p": "El radar trae los temas. El director elige, arma la semana y evita repetir."
+    },
+    {
+     "k": "Crear",
+     "t": "Guionista, Editor, Carruseles y Portadas",
+     "p": "Cada tema aprobado se convierte en un guion, un video o un carrusel, con su portada."
+    },
+    {
+     "k": "Publicar",
+     "t": "Distribuidor, Publicador y Respuestas",
+     "p": "Se adapta a cada red, se controla, se programa y se contesta a quien comenta la palabra."
+    },
+    {
+     "k": "Mejorar",
+     "t": "Analista",
+     "p": "Mira qué funcionó y se lo pasa al director para la semana siguiente."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Completá la ficha de tu marca",
+     "p": "Es el primer pedido de abajo. La usan los 10 agentes, así que tomate 10 minutos. Lo más importante es pegar <b>textos tuyos de verdad</b>: de ahí sale tu forma de hablar.",
+     "ok": "tenés la ficha completa, sin corchetes"
+    },
+    {
+     "t": "Empezá con tres: Radar, Director y Guionista",
+     "p": "Abrí un chat, pegá la ficha y después el pedido del agente. Lo que entrega uno se lo pasás al siguiente. No armes los 10 el primer día.",
+     "ok": "tenés un guion que dirías en voz alta"
+    },
+    {
+     "t": "Sumá un agente por vez",
+     "p": "Agregá el que te saque más tiempo de encima. Si grabás mucho, el Editor. Si te cuesta estar en varias redes, el Distribuidor.",
+     "ok": "dejaste de hacer una tarea a mano"
+    },
+    {
+     "t": "Quedate con el OK final",
+     "p": "Ningún agente publica sin tu aprobación. Vos mirás los datos, el tono y las promesas. La IA amplifica lo que hay: si el contenido es malo, vas a publicar más contenido malo.",
+     "ok": "aprobaste o corregiste cada pieza"
+    }
+   ],
+   "aviso": "<b>Qué hace falta aparte.</b> Los pedidos piensan y escriben. Para publicar solo hace falta un programador, como Meta Business Suite, que es gratis para Instagram y Facebook. Para mandar el recurso por privado hace falta una herramienta de respuestas automáticas, como ManyChat.",
+   "capturas": []
+  },
+  "p2": {
+   "h1": "Los 10 agentes <em>para copiar</em>",
+   "sub": "Pegá primero la ficha y después el pedido. Cambiá lo que está entre [corchetes]. Funcionan en Claude, ChatGPT o Gemini.",
+   "prompt_completo": {
+    "t": "La ficha <em>de tu marca</em>",
+    "sub": "Completala una vez y pegala antes de cada agente.",
+    "texto": "# Ficha de mi marca\n\n- Negocio o marca: [NOMBRE]\n- Qué vendo y a quién: [PRODUCTO O SERVICIO, CLIENTE]\n- Problema que resuelvo: [PROBLEMA]\n- Temas de los que hablo: [3 A 5 TEMAS]\n- Temas que no toco: [TEMAS]\n- Redes donde publico: [REDES]\n- Cuántas piezas puedo revisar por semana: [NÚMERO]\n- Cómo hablo: [PEGÁ 3 TEXTOS TUYOS, TAL COMO LOS ESCRIBISTE]\n- Palabras que nunca uso: [PALABRAS]"
+   },
+   "pasos": [
+    {
+     "t": "Director de contenido",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi director de contenido. Armá el plan de la semana.\n\nTemas disponibles: [PEGÁ LOS TEMAS DEL RADAR]\nLo que publiqué en los últimos 30 días: [PEGÁ LOS TÍTULOS]\n\n1. Descartá los temas que repitan algo ya publicado y decime cuál repiten.\n2. Elegí los mejores según mi cliente, no según lo que esté de moda.\n3. Entregá una tabla: día, hora, red, formato, tema, objetivo (llegar a gente nueva, generar confianza o vender).\n4. No pongas dos piezas seguidas con el mismo tema ni el mismo formato.\n5. No superes la cantidad de piezas que puedo revisar.\n\nEsperá mi OK antes de pasarle nada al guionista."
+    },
+    {
+     "t": "Radar de ideas",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi radar de ideas. Buscá qué está funcionando esta semana en mi rubro.\n\nMis referentes: [5 A 10 CUENTAS O CANALES]\nPublicaciones que me llamaron la atención: [LINKS O TEXTOS]\n\nDame 10 temas en una tabla: tema, por qué está funcionando, qué puedo aportar yo que no esté dicho, fuente con link y fecha.\nSi no pudiste abrir una fuente, decilo. No inventes números ni vistas.\nOrdenalos por utilidad para mi cliente. No copies textos de nadie: usá la idea, no las palabras."
+    },
+    {
+     "t": "Guionista",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi guionista. Escribí un guion de [45] segundos sobre: [TEMA APROBADO].\n\n1. La primera frase tiene que hacer que alguien deje de deslizar. Dame 3 opciones.\n2. Una idea por frase. Frases cortas, para decir en voz alta.\n3. Usá mi forma de hablar, la de los textos de la ficha. Nada de palabras que yo no diría.\n4. Un ejemplo concreto en el medio.\n5. Cerrá con: comentá \"[PALABRA]\" y te mando [RECURSO].\n\nAl final, listá cada dato que usaste y de dónde salió. Si un dato no tiene fuente, sacalo."
+    },
+    {
+     "t": "Agente de respuestas",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi agente de respuestas. Cuando alguien comente \"[PALABRA]\" le voy a mandar este recurso: [LINK].\n\nEscribime:\n1. Cinco respuestas públicas distintas para el comentario, de menos de 10 palabras.\n2. El primer mensaje privado, con un botón para pedir el recurso.\n3. El mensaje con el link.\n4. Un solo recordatorio, para quien tocó el botón y no abrió el link.\n5. Qué contestar a las 5 preguntas más probables sobre este tema.\n\nTono cercano, sin insistir. No le escribas a quien no comentó."
+    },
+    {
+     "t": "Distribuidor",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi distribuidor. Tengo esta pieza terminada: [PEGÁ EL GUION O EL TEXTO].\n\nAdaptala a cada una de mis redes:\n- Instagram y Facebook: descripción con la palabra para comentar.\n- YouTube Shorts: título de menos de 60 caracteres y descripción.\n- X: un posteo que se entienda sin ver el video.\n- LinkedIn: tono profesional, contando qué aprendí.\n\nNo pegues el mismo texto en todas. Si algo no sirve para una red, decime que no la publique ahí."
+    },
+    {
+     "t": "Experto en carruseles",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi experto en carruseles. Convertí esto en un carrusel: [PEGÁ EL GUION O LA IDEA].\n\nEntregá una tabla: número de lámina, título, explicación, qué se ve.\n- Lámina 1: solo el gancho.\n- Una idea por lámina, hasta 35 palabras.\n- Anteúltima: un ejemplo o una advertencia útil.\n- Última: comentá \"[PALABRA]\" y qué va a recibir.\n\nQue se lea en un celular sin hacer zoom. Si una lámina no suma nada, sacala."
+    },
+    {
+     "t": "Editor",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi editor. Este es el guion con los segundos de cada frase: [PEGÁ LA TRANSCRIPCIÓN CON TIEMPOS].\n\nArmá el mapa de edición en una tabla: segundo, frase, qué se ve, texto en pantalla, sonido.\n- Lo que se ve tiene que mostrar lo que digo en ese momento.\n- No repitas dos veces la misma imagen.\n- Marcá silencios, muletillas y frases repetidas para cortar.\n- Avisame qué capturas o tomas me faltan."
+    },
+    {
+     "t": "Portadas",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi diseñador de portadas. El gancho de la pieza es: [GANCHO].\n\nDame 3 ideas distintas. Para cada una: texto de hasta 4 palabras, protagonista, fondo y color.\n- Se tiene que entender en el tamaño de una uña.\n- No repitas las últimas: [DESCRIBÍ TUS 3 ÚLTIMAS PORTADAS].\n- No prometas algo que la pieza no muestra.\nDecime cuál elegirías y por qué, en una línea."
+    },
+    {
+     "t": "Publicador",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi publicador. Revisá esta pieza antes de programarla: [PIEZA, TEXTOS, LINK DEL RECURSO, DÍA Y HORA].\n\nContestá sí o no a cada punto:\n1. ¿La aprobé yo?\n2. ¿El texto de cada red es el correcto?\n3. ¿El link del recurso abre?\n4. ¿La palabra del video, la descripción y la respuesta automática es la misma?\n5. ¿Hay otra pieza a esa hora?\n6. Si se hizo con IA y parece real, ¿lleva la etiqueta?\n\nCon un solo \"no\", no se programa. Decime qué falta."
+    },
+    {
+     "t": "Analista",
+     "prompt": "Leé primero mi ficha de marca. Si falta un dato, preguntámelo: no lo inventes.\n\nSos mi analista. Estos son los números de la semana: [PEGÁ LA TABLA: PIEZA, RED, VISTAS, GUARDADOS, COMENTARIOS, SEGUIDORES NUEVOS].\n\n1. Compará cada pieza con el promedio de mi cuenta, no con cuentas ajenas.\n2. Decime las 3 mejores y qué tienen en común.\n3. Decime las 3 peores y una causa posible. Aclarame qué es dato y qué es suposición.\n4. Proponé una sola cosa para repetir, una para probar y una para dejar de hacer.\n\nPasale esas tres cosas al director para el próximo plan."
+    }
+   ],
+   "costo_titulo": "Quién le pasa el trabajo a quién",
+   "costo": [
+    [
+     "Director de contenido",
+     "Recibe los temas del radar y lo ya publicado. Entrega el plan de la semana."
+    ],
+    [
+     "Radar de ideas",
+     "Recibe tus referentes. Entrega 10 temas ordenados."
+    ],
+    [
+     "Guionista",
+     "Recibe un tema aprobado. Entrega un guion para leer en voz alta."
+    ],
+    [
+     "Agente de respuestas",
+     "Recibe la palabra y el recurso. Entrega los mensajes para tu automatización."
+    ],
+    [
+     "Distribuidor",
+     "Recibe una pieza terminada. Entrega el texto de cada red."
+    ],
+    [
+     "Experto en carruseles",
+     "Recibe un guion o una idea. Entrega el texto de cada lámina."
+    ],
+    [
+     "Editor",
+     "Recibe el guion y la grabación. Entrega el mapa de cortes."
+    ],
+    [
+     "Portadas",
+     "Recibe el gancho. Entrega 3 ideas de portada."
+    ],
+    [
+     "Publicador",
+     "Recibe la pieza y tu OK. Entrega el control final y la hora."
+    ],
+    [
+     "Analista",
+     "Recibe tus números. Entrega qué repetir y qué cortar."
+    ]
+   ],
+   "tips": [
+    [
+     "Un chat por agente.",
+     "Si mezclás todos los papeles en el mismo chat, se confunden. En Claude podés crear un proyecto por agente y dejar la ficha adentro."
+    ],
+    [
+     "Corregí por escrito.",
+     "Cuando algo no te guste, sumá la corrección a la ficha. La próxima ya sale mejor."
+    ],
+    [
+     "Pedí siempre la fuente.",
+     "El radar y el guionista pueden equivocarse. Abrí el link antes de publicar un dato."
+    ],
+    [
+     "Para usarlos en Claude Code.",
+     "Descargá la carpeta, copiala en tu proyecto y pedile: Usá el agente director para armar mi semana."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-23"
+}
