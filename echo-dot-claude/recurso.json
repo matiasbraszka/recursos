@@ -1,0 +1,164 @@
+{
+ "slug": "echo-dot-claude",
+ "tipo": "Guía gratis",
+ "titulo": "Tu Echo Dot viejo con Claude en vez de Alexa",
+ "resaltar": "con Claude en vez de Alexa",
+ "bajada": "Qué Echo sirve, qué necesitás y los pasos para que tu Echo Dot responda con Claude o ChatGPT a través de Home Assistant.",
+ "puntos": [
+  "Los modelos compatibles y cómo reconocer el tuyo",
+  "Lo que necesitás antes de empezar",
+  "5 pedidos listos para copiar en Claude"
+ ],
+ "archivo": "E:/reels/EST-0201/lead-magnet/echo-dot-claude.zip",
+ "boton": "Descargar la lista y las instrucciones (ZIP)",
+ "portada": "E:/reels/EST-0201/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés usar IA así en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué te conviene automatizar.",
+ "wa_interes": "usar IA para automatizar mi negocio",
+ "palabra": "PARLANTE",
+ "contenido": {
+  "slug": "echo-dot-claude",
+  "carpeta": "E:/reels/EST-0201/lead-magnet",
+  "p1": {
+   "h2": "Cómo funciona <em>en 3 piezas</em>",
+   "opciones": [
+    {
+     "k": "Echo Dot Assist",
+     "t": "El proyecto que cambia el Echo",
+     "p": "Es gratis y de código abierto, en GitHub. Saca a Alexa y convierte el Echo en un parlante de voz de Home Assistant. El Echo deja de hablar con Amazon."
+    },
+    {
+     "k": "Home Assistant",
+     "t": "El cerebro de tu casa",
+     "p": "Es gratis. Hace falta la versión 2026.8 o más nueva, con Assist funcionando. Sin Home Assistant esto no anda."
+    },
+    {
+     "k": "Claude o ChatGPT",
+     "t": "El que contesta",
+     "p": "Se conectan como agente de conversación de Home Assistant. Su API se paga aparte, según lo que uses."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fijate si tu Echo sirve",
+     "p": "Mirá el código en la etiqueta de abajo del Echo. Tienen instalación guiada:<br><br><b>Echo Dot 2.ª generación</b> (2016, RS03QR): por micro-USB, sin soldar.<br><b>Echo Dot 3.ª generación</b> (2018, D9N29T): hay que abrirlo y conectar cables.<br><b>Echo 2.ª generación</b> (2017, XC56PY): hay que abrirlo y soldar.<br><b>Echo Show 5 y Echo Show 8</b>, 1.ª y 2.ª generación: por micro-USB.<br><b>Echo Input</b> (2018): por micro-USB, no tiene parlante.<br><br>Echo Dot 4, Echo Dot 5 y Echo 4 están en desarrollo, solo con instalación manual. Los demás Echo no sirven.",
+     "ok": "tu modelo está en la lista"
+    },
+    {
+     "t": "No lo dejes actualizar",
+     "p": "Cada actualización de Amazon puede cerrar el camino para desbloquearlo. <b>No lo configures con la app de Alexa</b> y <b>no lo conectes al wifi</b>: lo conecta la instalación al final.",
+     "ok": "el Echo sigue sin configurar"
+    },
+    {
+     "t": "Prepará una compu con Linux de verdad",
+     "p": "El desbloqueo necesita USB directo. Tiene que ser Linux funcionando en la máquina: <b>no sirve Mac, ni una máquina virtual, ni WSL</b>. Si no tenés Linux, sirve un <b>pendrive booteable</b> que arranca la compu sin borrar nada. Sumá un cable micro-USB que pase datos.",
+     "ok": "la compu arranca con Linux"
+    },
+    {
+     "t": "Tené Home Assistant listo",
+     "p": "Necesitás <b>Home Assistant 2026.8 o más nuevo</b> con <b>Assist</b> funcionando: voz a texto, agente de conversación y texto a voz. Tu wifi tiene que usar WPA2.",
+     "ok": "Assist te responde desde la app"
+    },
+    {
+     "t": "Desbloquealo vos, a mano",
+     "p": "El desbloqueo es de R0rt1z2 y se hace <b>a mano, siguiendo el hilo de XDA</b> de tu modelo, que el proyecto te indica. Ni el proyecto ni Claude Code lo hacen por vos: su autor pide que siempre se haga así. En el Echo Dot 2, pará cuando aparezca el anillo blanco.",
+     "ok": "el Echo quedó desbloqueado"
+    },
+    {
+     "t": "Corré la instalación guiada",
+     "p": "Descargá el proyecto (Claude Code te puede ayudar con el pedido 2) y corré <b>scripts/setup.sh</b>. Te guía en lo que falta, te pide los pasos a mano cuando tocan y te avisa antes de cada uno. <b>Borra todo lo que tenía el Echo</b>.",
+     "ok": "Home Assistant encuentra el Echo"
+    },
+    {
+     "t": "Conectá Claude o ChatGPT",
+     "p": "En Home Assistant agregá la integración de <b>Anthropic</b> (Claude) o de <b>OpenAI</b> (ChatGPT) con tu clave de API y elegila como <b>agente de conversación</b> de Assist. Esa API se paga aparte. Decí \"Alexa\" y pedile algo.",
+     "ok": "te contesta Claude o ChatGPT"
+    }
+   ],
+   "aviso": "<b>Es un proyecto experimental y sin garantía.</b> Su autor avisa que puede dejar el Echo inutilizable. Hacelo con un Echo viejo que no necesites.",
+   "capturas": [
+    {
+     "img": "repo-github.jpg",
+     "capt": "El proyecto Echo Dot Assist en GitHub."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. El 2 es para Claude Code; el resto funciona en cualquier chat de Claude.",
+   "prompt_completo": {
+    "t": "Las instrucciones <em>para Claude Code</em>",
+    "sub": "Vienen en la carpeta como CLAUDE.md. Abrí Claude Code en esa carpeta y te acompaña paso a paso.",
+    "texto": "# Guía para acompañar la instalación de Echo Dot Assist\n\nLa persona no es programadora. Hablale en español simple y explicá cada paso en una línea.\n\n## Lo que hacés\n1. Descargá el proyecto: git clone https://github.com/Gamer92000/echo-dot-assist\n2. Leé el README y el de su modelo en devices/<código>/README.md. Lo que diga el proyecto manda sobre esta guía.\n3. Revisá con ella la lista de requisitos antes de empezar (abajo) y esperá su OK en cada uno.\n4. Ayudala a correr scripts/setup.sh y a entender cada mensaje.\n\n## Lo que NO hacés\n- No corras el desbloqueo. Lo hace la persona a mano, siguiendo el hilo de XDA de R0rt1z2 que nombra el proyecto. Es un pedido expreso del autor del desbloqueo.\n- No inventes pasos ni comandos que no estén en el proyecto o en el hilo.\n- No le digas que alcanza con enchufarlo ni que funciona en cualquier Echo.\n\n## Requisitos\n- Un Echo de la tabla de modelos compatibles del README.\n- Que el Echo no se haya actualizado: sin configurarlo con la app de Alexa y sin wifi hasta que la instalación lo conecte.\n- Una compu con Linux funcionando en la máquina (no Mac, no máquina virtual, no WSL). Sirve un pendrive booteable.\n- Home Assistant 2026.8 o más nuevo, con Assist funcionando (voz a texto, agente de conversación, texto a voz).\n- Wifi con WPA2.\n- Para que responda Claude o ChatGPT: su integración en Home Assistant como agente de conversación. La API se paga aparte.\n\n## Aviso\nEs un proyecto experimental, sin garantía. Puede dejar el Echo inutilizable. Recomendá usar uno viejo que no necesite.\n"
+   },
+   "pasos": [
+    {
+     "t": "Saber si tu Echo sirve",
+     "prompt": "Tengo un Echo y abajo dice: [LO QUE DICE LA ETIQUETA, POR EJEMPLO RS03QR].\nSegún la tabla de modelos de github.com/Gamer92000/echo-dot-assist, decime qué modelo es, si tiene instalación guiada y cómo se entra (por micro-USB o abriendo la carcasa). Si no estás seguro, decime cómo identificarlo."
+    },
+    {
+     "t": "Descargar el proyecto con Claude Code",
+     "prompt": "Descargá el proyecto github.com/Gamer92000/echo-dot-assist en una carpeta nueva.\nLeé el README y el de mi modelo en devices/[CÓDIGO, POR EJEMPLO biscuit]/README.md y armame la lista de lo que necesito antes de empezar, en orden.\nNo corras ningún paso del desbloqueo: ese lo hago yo a mano, con el hilo de XDA."
+    },
+    {
+     "t": "Armar el pendrive con Linux",
+     "prompt": "Quiero arrancar mi compu con Linux desde un pendrive, sin borrar lo que tengo, para un proyecto que necesita USB directo (no sirve una máquina virtual ni WSL).\nTengo [WINDOWS / MAC CON CHIP INTEL] y un pendrive de [8] GB. Explicame paso a paso cómo armar el pendrive de Ubuntu y cómo arrancar la compu desde él."
+    },
+    {
+     "t": "Conectar Claude o ChatGPT a Home Assistant",
+     "prompt": "Tengo Home Assistant [VERSIÓN] y quiero que mi asistente de voz responda con [CLAUDE / CHATGPT].\nExplicame paso a paso cómo agregar la integración oficial, dónde saco la clave de API, cómo la elijo como agente de conversación en Assist y cómo pongo un límite de gasto."
+    },
+    {
+     "t": "Cuando algo falla",
+     "prompt": "Estoy instalando echo-dot-assist en un [MODELO]. Iba en este paso: [PASO].\nEl Echo hizo esto: [QUÉ HIZO, POR EJEMPLO EL ANILLO QUEDÓ EN ROJO] y esta es la salida: [PEGÁ EL MENSAJE].\nExplicame en simple qué significa. Si es del desbloqueo, ayudame a escribir la consulta para el hilo de XDA con mis palabras, sin inventar pasos."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Echo Dot Assist",
+     "Gratis, código abierto (licencia MIT)"
+    ],
+    [
+     "Home Assistant",
+     "Gratis, versión 2026.8 o más nueva"
+    ],
+    [
+     "El Echo",
+     "Uno viejo que tengas o uno usado de un modelo compatible"
+    ],
+    [
+     "Compu con Linux",
+     "La tuya, arrancada desde un pendrive si hace falta"
+    ],
+    [
+     "API de Claude o ChatGPT",
+     "Se paga aparte, según lo que uses"
+    ]
+   ],
+   "tips": [
+    [
+     "La palabra para hablarle sigue siendo \"Alexa\".",
+     "También podés elegir otras desde Home Assistant."
+    ],
+    [
+     "Usá el firmware exacto que pide el proyecto.",
+     "La instalación solo acepta ese archivo, aunque tu Echo tenga uno más nuevo."
+    ],
+    [
+     "Si te trabás en el desbloqueo.",
+     "Preguntá en el hilo de XDA contando qué hizo el Echo, con tus palabras, y pegá lo que mostró la compu."
+    ],
+    [
+     "El Echo deja de hablar con Amazon.",
+     "La instalación le pone un bloqueo para que no se conecte a sus servidores."
+    ],
+    [
+     "Lo que diga el proyecto manda.",
+     "Se actualiza seguido: antes de empezar, leé el README de tu modelo."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-23"
+}
