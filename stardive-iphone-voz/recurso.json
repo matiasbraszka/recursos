@@ -1,0 +1,146 @@
+{
+ "slug": "stardive-iphone-voz",
+ "tipo": "Guía gratis",
+ "titulo": "Stardive: manejá tu iPhone con la voz",
+ "resaltar": "con la voz",
+ "bajada": "El link y la guía para instalar Stardive: qué necesitás, cómo firmarlo con tu cuenta de Apple y cómo poner tu clave de OpenRouter.",
+ "puntos": [
+  "Lo que necesitás antes de empezar",
+  "La instalación en 6 pasos, con Mac y Xcode",
+  "Pedidos para que Claude Code te guíe si algo falla"
+ ],
+ "archivo": "E:/reels/EST-0181/lead-magnet/stardive-guia.zip",
+ "boton": "Descargar la guía (ZIP)",
+ "portada": "E:/reels/EST-0181/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés agentes de IA trabajando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué tareas te conviene automatizar.",
+ "wa_interes": "automatizar tareas de mi negocio con IA",
+ "palabra": "VOZ",
+ "contenido": {
+  "slug": "stardive-iphone-voz",
+  "carpeta": "E:/reels/EST-0181/lead-magnet",
+  "p1": {
+   "h2": "Instalalo <em>en 6 pasos</em>",
+   "opciones": [
+    {
+     "k": "Stardive",
+     "t": "La app de voz",
+     "p": "Es código abierto y gratis. Está en <b>github.com/DanielOu1208/stardive</b>. No está en la App Store y no es de OpenAI."
+    },
+    {
+     "k": "El runner",
+     "t": "El que toca la pantalla",
+     "p": "Es una segunda app que lee la pantalla y hace los toques, el tecleo y los deslizamientos."
+    },
+    {
+     "k": "OpenRouter",
+     "t": "El cerebro",
+     "p": "Con tu propia clave elegís el modelo de IA que decide qué tocar. Pagás solo lo que usás."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Prepará la Mac",
+     "p": "Necesitás una <b>Mac con Xcode 27</b>. Abrí Xcode → <b>Settings → Accounts</b> y entrá con tu cuenta de Apple: con ella se firman las dos apps.<br><br>Instalá Homebrew (brew.sh) y después, en la Terminal: <b>brew install xcodegen libusbmuxd</b>.",
+     "ok": "tu cuenta de Apple aparece en Xcode"
+    },
+    {
+     "t": "Prepará el iPhone",
+     "p": "Tiene que tener <b>iOS 27</b>. Activá <b>Ajustes → Privacidad y seguridad → Modo de desarrollador</b> y reiniciá.<br><br>Conectalo a la Mac con cable, desbloqueado, y tocá <b>Confiar</b>. En Xcode abrí una vez <b>Window → Devices and Simulators</b>.",
+     "ok": "el iPhone aparece en Xcode"
+    },
+    {
+     "t": "Bajá el código",
+     "p": "En la Terminal: <b style=\"word-break:break-all\">git clone https://github.com/DanielOu1208/stardive.git</b> y después <b>cd stardive</b>.<br><br>Si no querés compilar, el proyecto también publica las dos apps listas (archivos IPA) en su sección de versiones. Igual hay que firmarlas con tu cuenta de Apple.",
+     "ok": "tenés la carpeta stardive en tu Mac"
+    },
+    {
+     "t": "Instalá el runner y conectalo",
+     "p": "Es la parte técnica: buscás el <b>UDID</b> de tu iPhone, compilás el runner con tu prefijo (por ejemplo <b>com.tunombre.stardive</b>), lo instalás y lo emparejás con la Mac. Los comandos exactos están en <b>Build from source</b>, pasos 2 y 3 del proyecto.<br><br>Si iOS dice que el desarrollador no es de confianza: <b>Ajustes → General → VPN y gestión de dispositivos</b>.",
+     "ok": "el iPhone muestra el pedido de autorización y tocás Permitir"
+    },
+    {
+     "t": "Firmá e instalá la app",
+     "p": "Copiá <b>Config/Local.xcconfig.example</b> como <b>Config/Local.xcconfig</b>, poné tu prefijo y tu equipo de firma, y corré <b>tools/run_on_phone.sh</b>.",
+     "ok": "Stardive aparece en tu iPhone"
+    },
+    {
+     "t": "Poné tu clave y hablá",
+     "p": "Creá tu clave en <b>openrouter.ai</b> (Settings → Keys) y cargale saldo. En Stardive tocá el engranaje → <b>API Keys → OpenRouter</b>, pegala y tocá <b>Save Key</b>.<br><br>Elegí el modelo, tocá <b>Talk</b>, permití el micrófono, salí de la app y decile lo que querés.",
+     "ok": "Stardive hace tu primera tarea"
+    }
+   ],
+   "aviso": "<b>¿Te trabás en un paso?</b> Abrí Claude Code en tu Mac y pegá el pedido 1 de la próxima página: te guía comando por comando.",
+   "capturas": [
+    {
+     "img": "stardive-readme.jpg",
+     "capt": "La página oficial de Stardive."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Para usar con Claude Code en tu Mac. Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Que Claude Code te guíe en la instalación",
+     "prompt": "Quiero instalar Stardive en mi iPhone desde mi Mac. Es el proyecto de código abierto de https://github.com/DanielOu1208/stardive\nNo soy programador: explicame cada paso en una línea, decime qué tengo que tocar en el iPhone y pedime permiso antes de instalar algo.\n\n1. Revisá que tenga Xcode 27 y que mi cuenta de Apple esté en Xcode → Settings → Accounts. Si falta algo, decime qué hacer y esperá.\n2. Revisá si tengo Homebrew. Si está, instalá: brew install xcodegen libusbmuxd\n3. Bajá el código con git clone y entrá a la carpeta.\n4. Seguí la sección \"Build from source\" del README del proyecto, paso por paso: el runner, la conexión con iproxy, el emparejamiento y la firma de la app.\n5. Cuando haga falta el UDID de mi iPhone o mi prefijo (com.minombre), buscalo vos o preguntame.\n\nAntes de cada comando, leé el README actual del proyecto por si cambió. Si algo falla, leé el error, explicámelo simple y arreglalo antes de seguir."
+    },
+    {
+     "t": "Si te sale un error",
+     "prompt": "Estoy instalando Stardive en mi iPhone y me salió este error:\n[PEGÁ EL ERROR]\n\nEstaba en este paso: [POR EJEMPLO, EMPAREJAR EL RUNNER].\nDecime en una línea qué significa y qué tengo que hacer. Si es un comando, dámelo listo para copiar."
+    },
+    {
+     "t": "Tareas para probar",
+     "prompt": "Ideas para probar Stardive (decilas en voz alta después de tocar Talk):\n- Multiplicá 5 por 5 en la calculadora.\n- Abrí Notas y escribí la lista del súper: leche, pan y café.\n- Poné una alarma mañana a las 7.\n- Mandale a [CONTACTO] por WhatsApp que llego en 10 minutos.\nAntes de enviar, pagar o borrar algo, Stardive te da 3 segundos para cancelar."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Mac con Xcode 27",
+     "Xcode es gratis en la Mac App Store"
+    ],
+    [
+     "iPhone con iOS 27",
+     "Con el modo de desarrollador activado"
+    ],
+    [
+     "Cuenta de Apple",
+     "Para firmar las dos apps"
+    ],
+    [
+     "Clave de OpenRouter",
+     "Se paga el uso: depende del modelo que elijas"
+    ],
+    [
+     "Stardive",
+     "Gratis y de código abierto"
+    ]
+   ],
+   "tips": [
+    [
+     "Es experimental.",
+     "Un modelo decide los toques y se puede equivocar. Mirá lo que hace las primeras veces."
+    ],
+    [
+     "Los 3 segundos para cancelar.",
+     "Antes de enviar, publicar, pagar o borrar, aparece una cuenta regresiva. No la desactives en Ajustes → Safety."
+    ],
+    [
+     "Si reiniciás el iPhone.",
+     "El runner se apaga: volvé a lanzarlo desde la Mac con el comando del paso 2 del proyecto."
+    ],
+    [
+     "Tus claves quedan en el iPhone.",
+     "Se guardan en el llavero del teléfono, no en una cuenta de Stardive."
+    ],
+    [
+     "Sin Mac todavía no.",
+     "La instalación desde Windows o Linux no está probada por el proyecto."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-23"
+}
