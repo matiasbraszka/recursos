@@ -1,20 +1,186 @@
 {
  "slug": "widgets-claude",
- "tipo": "Guía de prompts",
- "titulo": "Prompts para crear widgets con Claude",
- "resaltar": "widgets",
- "bajada": "12 prompts listos para crear tus propias mini apps en la pantalla del celular, sin programar.",
+ "tipo": "Guía de prompts · PDF",
+ "titulo": "12 prompts de widgets para la productividad de tu día",
+ "resaltar": "la productividad de tu día",
+ "bajada": "Copiás el prompt, cambiás lo que está entre corchetes y Claude te arma el widget. Sin programar.",
  "puntos": [
-  "12 prompts para copiar y pegar: reuniones, ventas, mails, hábitos, juegos y más",
+  "12 prompts listos: reuniones, mails, clientes, ventas, gastos, entregas y hábitos",
   "Paso a paso para ponerlos en la pantalla de tu iPhone o Android",
-  "La fórmula para inventar los tuyos y los límites que conviene conocer"
+  "Con cuáles 3 empezar y los límites que conviene conocer"
  ],
- "wa_interes": "usar Claude en mi negocio",
- "archivo": "E:/reels/EST-0138/lead-magnet/guia.pdf",
- "boton": "Descargar los prompts gratis",
- "portada": "E:/reels/EST-0138/lead-magnet/portada.jpg",
+ "archivo": "E:\\reels\\EST-0214\\lead-magnet\\widgets-claude.pdf",
+ "boton": "Descargar la guía gratis",
+ "portada": "E:\\reels\\EST-0214\\lead-magnet\\portada.jpg",
  "cta_titulo": "¿Querés usar Claude en tu negocio?",
- "cta_bajada": "Escribime por WhatsApp y vemos qué conviene armar primero.",
- "palabra": "WIDGETS",
+ "cta_bajada": "Contame qué hacés y vemos qué conviene armar primero.",
+ "wa_interes": "usar Claude en mi negocio",
+ "contenido": {
+  "carpeta": "E:/reels/EST-0214/lead-magnet",
+  "slug": "widgets-claude",
+  "tema": "widgets de Claude",
+  "revisada": "2026-12-23",
+  "css": ".box{font-size:14.8px;line-height:1.5}.pr{margin-bottom:6mm}.pr .h b{font-size:17px}.cap{max-height:95mm}.pa b{font-size:17px}.pa p{font-size:15px}.linea{gap:8mm}.aviso,.tip,.cost{font-size:14.5px}",
+  "tipo_pagina": "Guía de prompts · PDF",
+  "titulo": "12 prompts de widgets para la productividad de tu día",
+  "resaltar": "la productividad de tu día",
+  "titulo_html": "12 widgets de Claude para <em>tu&nbsp;día</em>",
+  "bajada": "Copiás el prompt, cambiás lo que está entre corchetes y Claude te arma el widget. Sin programar.",
+  "puntos": [
+   "12 prompts listos: reuniones, mails, clientes, ventas, gastos, entregas y hábitos",
+   "Paso a paso para ponerlos en la pantalla de tu iPhone o Android",
+   "Con cuáles 3 empezar y los límites que conviene conocer"
+  ],
+  "p1": {
+   "h2": "Tu primer widget en <em>5 pasos</em>",
+   "opciones": [
+    {
+     "t": "Menos abrir apps",
+     "p": "Reuniones, mails y pendientes a la vista apenas mirás el celular."
+    },
+    {
+     "t": "Con botones",
+     "p": "Tachás, sumás o archivás sin entrar a ninguna app."
+    }
+   ],
+   "capturas": [
+    {
+     "img": "tablero.jpg",
+     "capt": "Ejemplo de una pantalla de inicio con cuatro widgets. Los datos son inventados."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Abrí un chat en la app de Claude",
+     "p": "Uno normal: en modo incógnito no funciona."
+    },
+    {
+     "t": "Pegá un prompt de esta guía",
+     "p": "Antes, cambiá todo lo que está [entre corchetes]."
+    },
+    {
+     "t": "Tocá \"Permitir\"",
+     "p": "Solo si el widget usa tu calendario, tu mail o tu Drive. Tienen que estar conectados en Claude."
+    },
+    {
+     "t": "Corregilo en el mismo chat",
+     "p": "\"Agrandá el número\", \"sacá lo que sobra\", \"usá mis colores\"."
+    },
+    {
+     "t": "Ponelo en la pantalla de inicio",
+     "p": "iPhone: dejá presionada la pantalla → Editar → Agregar widget → Claude → elegí el tuyo. Android: tocá \"Agregar a la pantalla de inicio\" desde el chat.",
+     "ok": "lo ves en tu pantalla con tus datos."
+    }
+   ],
+   "aviso": "Empezá con 3: Las 3 cosas de hoy, Tu próxima reunión y Mails que esperan tu respuesta. Si los usás una semana, sumá otro."
+  },
+  "p2": {
+   "h1": "Los 12 <em>prompts</em>",
+   "sub": "Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Las 3 cosas de hoy",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget con las 3 cosas que sí o sí tengo que terminar hoy: [TAREA 1], [TAREA 2] y [TAREA 3].\n\nLa primera va en letra grande; las otras dos, más chicas abajo.\nAl tocar una se tacha y la siguiente pasa a ser la grande.\nCuando termine las 3, mostrá \"Listo por hoy\".\nNo me dejes sumar una cuarta."
+    },
+    {
+     "t": "Tu próxima reunión",
+     "etiqueta": "PROMPT · USA GOOGLE CALENDAR",
+     "prompt": "Haceme un widget con mi próxima reunión. Usá mi Google Calendar.\n\nMostrá en grande cuánto falta y, abajo, la hora, el título y con quién es.\nAgregá un botón \"Entrar\" que abra el link de la videollamada.\nSi hoy no me queda ninguna, mostrá la primera del próximo día hábil."
+    },
+    {
+     "t": "Tus huecos libres",
+     "etiqueta": "PROMPT · USA GOOGLE CALENDAR",
+     "prompt": "Haceme un widget que me diga cuándo puedo trabajar sin interrupciones hoy. Usá mi Google Calendar.\n\nTrabajo de [9] a [18]. Buscá los huecos de 45 minutos o más entre reuniones.\nMostrá en grande el hueco más largo que me queda y abajo los otros, con hora de inicio y fin.\nAl final, el total de horas libres del día."
+    },
+    {
+     "t": "Mails que esperan tu respuesta",
+     "etiqueta": "PROMPT · USA GMAIL",
+     "prompt": "Haceme un widget con los mails de los últimos 2 días que necesitan una respuesta mía. Usá mi Gmail.\n\nDejá afuera newsletters, promociones y avisos automáticos.\nMostrá hasta 4, del más urgente al menos: quién escribe y qué necesita, en menos de 8 palabras.\nAl lado de cada uno, un botón para archivarlo.\nSi no hay ninguno, mostrá \"Bandeja al día\"."
+    },
+    {
+     "t": "Tengo un rato: ¿qué hago?",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget que me diga qué hacer según el tiempo que tengo.\n\nPoné 3 botones: \"10 min\", \"30 min\" y \"1 hora\". Al tocar uno, mostrame en grande una sola tarea de esa lista y un botón \"Hecha\" que la saque y traiga otra.\n10 min: [TAREAS CORTAS].\n30 min: [TAREAS MEDIANAS].\n1 hora: [TAREAS LARGAS]."
+    },
+    {
+     "t": "Lo que estás esperando de otros",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget con lo que otras personas me tienen que entregar.\n\nArrancá con: [QUÉ] de [QUIÉN], pedido el [FECHA]. [SUMÁ LOS QUE QUIERAS].\nMostrá quién, qué y cuántos días pasaron, del más viejo al más nuevo.\nPintá de rojo los que pasaron los [5] días.\nUn botón \"Llegó\" en cada uno para sacarlo."
+    },
+    {
+     "t": "Clientes para escribir hoy",
+     "etiqueta": "PROMPT · USA GOOGLE DRIVE",
+     "prompt": "Haceme un widget con los clientes a los que tengo que escribirles hoy. Usá mi planilla de Google \"[NOMBRE]\".\n\nLas columnas son: nombre, último contacto y próximo paso.\nMostrá hasta 4 que lleven más de [7] días sin contacto, primero el que más lleva.\nDe cada uno: nombre, días que pasaron y próximo paso.\nArriba, en grande, cuántos son en total."
+    },
+    {
+     "t": "Ventas del mes contra tu meta",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget para seguir mis ventas del mes. Mi meta es [MONTO].\n\nMostrá en grande lo vendido, una barra con el porcentaje de la meta y cuánto tengo que vender por día para llegar.\nPoné botones para sumar [MONTO 1], [MONTO 2] y [MONTO 3], y uno para deshacer.\nEl día 1 de cada mes arrancá de cero."
+    },
+    {
+     "t": "Gastos del mes",
+     "etiqueta": "PROMPT · USA GOOGLE DRIVE",
+     "prompt": "Haceme un widget con mis gastos del mes. Usá mi planilla de Google \"[NOMBRE]\"; las columnas son fecha, concepto y monto.\n\nMi tope es [MONTO]. Mostrá en grande lo gastado, una barra contra el tope y cuánto puedo gastar por día hasta fin de mes.\nAbajo, los 3 gastos más grandes.\nVerde si voy bien, rojo si a este ritmo me paso."
+    },
+    {
+     "t": "Días que faltan para una entrega",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget con la cuenta regresiva de [PROYECTO], que se entrega el [FECHA].\n\nA la izquierda, los días hábiles que faltan, en grande.\nA la derecha, las etapas con casillas para tachar: [ETAPA 1], [ETAPA 2], [ETAPA 3].\nSi me queda menos tiempo que etapas, avisame en rojo."
+    },
+    {
+     "t": "Hábitos con racha",
+     "etiqueta": "PROMPT · SIN CONECTAR NADA",
+     "prompt": "Haceme un widget para seguir [ENTRENAR], [LEER] y [DORMIR 7 HORAS].\n\nCada uno con un botón para marcarlo hoy y los días seguidos en grande.\nAbajo, los últimos 7 días en circulitos: lleno si lo hice, vacío si no.\nSi un día no lo marco, la racha vuelve a cero."
+    },
+    {
+     "t": "Cierre del día",
+     "etiqueta": "PROMPT · USA GOOGLE CALENDAR",
+     "prompt": "Haceme un widget para cerrar el día. Usá mi Google Calendar.\n\nA partir de las [18], mostrame cómo viene el próximo día hábil: a qué hora empiezo, cuántas reuniones tengo y cuál necesita preparación.\nCalculá a qué hora me conviene salir o sentarme, con [30] minutos de margen.\nAntes de esa hora, mostrá solo cuántas reuniones me quedan hoy."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Plan de Claude",
+     "Pro, Max o Ultra"
+    ],
+    [
+     "iPhone y iPad",
+     "iOS 26.4 o más nuevo"
+    ],
+    [
+     "Android",
+     "12 o más nuevo"
+    ],
+    [
+     "Estado",
+     "En beta: puede cambiar"
+    ]
+   ],
+   "tips": [
+    [
+     "Una app conectada por widget.",
+     "Si querés calendario y mail, hacé dos."
+    ],
+    [
+     "No se actualizan al segundo.",
+     "Suelen traer datos nuevos cada 15 a 60 minutos."
+    ],
+    [
+     "Lo que cargás a mano queda en ese celular.",
+     "No lo uses como único registro de ventas o gastos."
+    ]
+   ]
+  },
+  "portada": {
+   "titulo_html": "12 widgets para tu día"
+  },
+  "cta": {
+   "titulo": "¿Querés usar Claude en tu negocio?",
+   "bajada": "Contame qué hacés y vemos qué conviene armar primero.",
+   "wa_interes": "usar Claude en mi negocio"
+  }
+ },
  "fecha": "2026-12-16"
 }
