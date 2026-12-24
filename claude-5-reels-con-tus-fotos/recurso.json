@@ -41,7 +41,7 @@
    "pasos": [
     {
      "t": "Conectá Higgsfield a Claude",
-     "p": "Higgsfield tiene un conector para Claude en <b>https://mcp.higgsfield.ai/mcp</b>. En Claude entrá a <b>Configuración &gt; Conectores &gt; Agregar conector personalizado</b>, pegá esa dirección y tocá <b>Conectar</b>. Te va a pedir que entres con tu cuenta de Higgsfield.<br><br><b>Ojo:</b> nosotros no pudimos probar esta conexión todavía. Si en tu cuenta no aparece la opción o no te deja conectar, saltá al paso 5 en modo manual: funciona igual.",
+     "p": "Entrá a <b>claude.ai/customize/connectors</b> y tocá <b>Agregar conector personalizado</b>. Ponele de nombre <b>Higgsfield</b> y pegá esta dirección: <b>mcp.higgsfield.ai/mcp</b>. Tocá <b>Agregar</b>, después <b>Conectar</b>, y entrá con tu cuenta de Higgsfield.<br><br>Son los pasos de la página oficial (higgsfield.ai/mcp). Si en tu cuenta no aparece la opción o no te deja conectar, saltá al paso 5 en modo manual: funciona igual.",
      "ok": "Higgsfield aparece en tus conectores"
     },
     {
@@ -132,8 +132,8 @@
      "Si cambiás tres cosas juntas, no sabés cuál arregló el problema."
     ],
     [
-     "Lo que no pudimos probar.",
-     "La conexión de Higgsfield con Claude no la probamos todavía. Si falla, el modo manual te da los mismos 5 reels."
+     "Si Muse Video 2 no aparece en el chat.",
+     "Higgsfield decide qué modelos ofrece por el conector. Si no está, el modo manual te da los mismos 5 reels."
     ],
     [
      "Tu cara, tu permiso.",
