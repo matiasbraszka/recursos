@@ -46,7 +46,7 @@
     },
     {
      "t": "Cargá la skill",
-     "p": "Descargá el ZIP de esta página. En Claude entrá a <b>Configuración &gt; Capacidades &gt; Skills</b> y subí la carpeta <b>fabrica-reels</b> comprimida en ZIP. Activala.",
+     "p": "Descargá el ZIP de esta página. En Claude entrá a <b>Configuración &gt; Capacidades &gt; Skills</b> y subí el ZIP <b>fabrica-reels</b> tal cual, sin descomprimirlo. Activala.",
      "ok": "fabrica-reels aparece en tu lista de skills"
     },
     {
