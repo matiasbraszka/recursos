@@ -1,0 +1,146 @@
+{
+ "slug": "claude-5-reels-con-tus-fotos",
+ "tipo": "Guía gratis",
+ "titulo": "Claude te arma 5 reels con tus fotos",
+ "resaltar": "5 reels con tus fotos",
+ "bajada": "La skill para Claude y el paso a paso: conectar Higgsfield, subir tus fotos y pedir 5 reels en 5 formatos.",
+ "puntos": [
+  "La skill de Claude lista para subir",
+  "Los 5 pasos, del conector al primer reel",
+  "5 pedidos para copiar, incluidos los cambios"
+ ],
+ "archivo": "E:/reels/EST-0208/lead-magnet/fabrica-reels.zip",
+ "boton": "Descargar la skill (ZIP)",
+ "portada": "E:/reels/EST-0208/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esta fábrica de contenido funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué parte de tus reels puede hacer la IA.",
+ "wa_interes": "instalar la fábrica de reels con IA en mi negocio o marca personal",
+ "palabra": "TALLER",
+ "contenido": {
+  "slug": "claude-5-reels-con-tus-fotos",
+  "carpeta": "E:/reels/EST-0208/lead-magnet",
+  "p1": {
+   "h2": "De tus fotos a 5 reels <em>en 5 pasos</em>",
+   "opciones": [
+    {
+     "k": "Muse Video 2",
+     "t": "El que hace el video",
+     "p": "Es el modelo de video con IA de Meta. Se usa dentro de Higgsfield y se paga con sus créditos."
+    },
+    {
+     "k": "Higgsfield",
+     "t": "Donde funciona",
+     "p": "La plataforma de video con IA donde está Muse Video 2."
+    },
+    {
+     "k": "Claude",
+     "t": "El que dirige",
+     "p": "Con la skill, arma las ideas, escribe los pedidos y aplica tus cambios."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Conectá Higgsfield a Claude",
+     "p": "Higgsfield tiene un conector para Claude en <b>https://mcp.higgsfield.ai/mcp</b>. En Claude entrá a <b>Configuración &gt; Conectores &gt; Agregar conector personalizado</b>, pegá esa dirección y tocá <b>Conectar</b>. Te va a pedir que entres con tu cuenta de Higgsfield.<br><br><b>Ojo:</b> nosotros no pudimos probar esta conexión todavía. Si en tu cuenta no aparece la opción o no te deja conectar, saltá al paso 5 en modo manual: funciona igual.",
+     "ok": "Higgsfield aparece en tus conectores"
+    },
+    {
+     "t": "Cargá la skill",
+     "p": "Descargá el ZIP de esta página. En Claude entrá a <b>Configuración &gt; Capacidades &gt; Skills</b> y subí la carpeta <b>fabrica-reels</b> comprimida en ZIP. Activala.",
+     "ok": "fabrica-reels aparece en tu lista de skills"
+    },
+    {
+     "t": "Revisá que Muse Video 2 esté disponible",
+     "p": "Abrí un chat nuevo y pegá el <b>pedido 1</b>. Claude te dice si ve las herramientas de Higgsfield y si está Muse Video 2. Si no está, la skill trabaja en modo manual.",
+     "ok": "sabés si Claude puede generar o te va a dar los pedidos"
+    },
+    {
+     "t": "Subí tus fotos y pedí los 5 reels",
+     "p": "Pegá el <b>pedido 2</b> y subí de 2 a 5 fotos: cara de frente, buena luz. Claude te muestra una tabla con los 5 reels: cabeza hablando, outfit, rutina, unboxing y tendencia. Dale el OK y genera uno primero para que lo veas.<br><br>Antes de generar, mirá cuántos créditos cuesta: empezá con 10 segundos.",
+     "ok": "ves tu primer reel"
+    },
+    {
+     "t": "Pedí cambios",
+     "p": "Con los <b>pedidos 3 a 5</b> cambiás una cosa por vez, sumás gráficos o le pasás tus propias ideas.<br><br><b>Modo manual:</b> si no hay conector, Claude te escribe los 5 pedidos. Entrá a <b>higgsfield.ai</b>, elegí <b>Muse Video 2</b>, subí tus fotos, pegá el pedido y generá.",
+     "ok": "tenés tus 5 reels listos para revisar"
+    }
+   ],
+   "aviso": "<b>Antes de publicar:</b> la IA vuelve a generar la imagen. Revisá tu cara, tus manos y que los textos estén bien escritos.",
+   "capturas": [
+    {
+     "img": "meta-anuncio.jpg",
+     "capt": "El anuncio oficial de Meta sobre sus modelos Muse."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes. Usalos en un chat con la skill fabrica-reels activa.",
+   "prompt_completo": {
+    "t": "Las instrucciones <em>de la skill</em>",
+    "sub": "Ya vienen en el ZIP. Si no podés subir skills, pegá esto al principio de un chat con Claude.",
+    "texto": "# Fábrica de reels con Muse Video 2\n\nLa persona no es programadora. Hablale en español simple, con frases cortas.\n\n## Antes de arrancar\n1. Fijate si tenés herramientas de Higgsfield conectadas y si entre sus modelos está Muse Video 2.\n   - Si están: decilo en una línea y seguí.\n   - Si no están: decile que el conector no está activo y trabajá en modo manual (abajo). No inventes que generaste algo.\n2. Pedí solo lo que falte:\n   - De 2 a 5 fotos suyas: cara de frente, buena luz, sin anteojos de sol.\n   - De qué trata su cuenta y a quién le habla.\n   - Si tiene, un reel de referencia con la edición que le gusta.\n\n## Los 5 formatos\n1. Cabeza hablando: la persona a cámara, cortes cada 2 segundos y textos cortos.\n2. Outfit: se prepara y cambia de ropa con un corte en cada cambio.\n3. Rutina: un día o un proceso en planos de 1 a 2 segundos.\n4. Unboxing: abre un producto o una herramienta de su nicho y reacciona.\n5. Tendencia: un formato que esté de moda, adaptado a su tema.\n\n## Cómo trabajás\n1. Mostrá una tabla con los 5 reels: formato, idea en una línea y duración (10 segundos para la primera prueba). Esperá el OK.\n2. Con el OK, escribí el pedido de cada reel en inglés y, abajo, la traducción al español. Vertical 9:16.\n3. Antes de generar, decí cuánto cuesta si la herramienta lo informa. Generá UNO primero, mostralo y esperá el OK antes de los otros 4.\n4. Cuando estén los 5, mostralos en una lista con su formato.\n\n## Cómo se escribe cada pedido\n- Qué se ve, qué hace la persona, dónde, la luz, los cortes y el estilo de los textos.\n- Mantené su cara, su pelo y su ropa iguales en todos los planos, salvo en el de outfit.\n- Textos en pantalla en español, cortos y sin tapar la cara.\n- Nunca uses caras, nombres ni marcas de otras personas sin permiso.\n\n## Cambios\nCuando la persona pida un cambio, cambiá UNA sola cosa por vez y repetí el mismo reel. Decile qué cambiaste.\n\n## Modo manual (sin conector)\nEscribí los 5 pedidos igual. La persona los pega en higgsfield.ai, en Muse Video 2, y sube sus fotos ahí.\n\n## Antes de publicar\nRecordale que revise su cara, sus manos y que los textos estén bien escritos: la IA vuelve a generar la imagen."
+   },
+   "pasos": [
+    {
+     "t": "Revisar la conexión",
+     "prompt": "¿Tenés conectadas herramientas de Higgsfield? Decime en una lista corta qué modelos de video podés usar y si está Muse Video 2. No generes nada todavía."
+    },
+    {
+     "t": "Pedir los 5 reels",
+     "prompt": "Usá la skill fabrica-reels. Te subo mis fotos.\n\n- Mi cuenta trata de: [TU TEMA]\n- Le hablo a: [TU PÚBLICO]\n- Reel de referencia: [PEGÁ EL LINK O ESCRIBÍ \"NO TENGO\"]\n\nArmame los 5 reels en los 5 formatos. Primero mostrame la tabla y esperá mi OK."
+    },
+    {
+     "t": "Cambiar una cosa",
+     "prompt": "En el reel [NÚMERO], cambiá solo esto: [POR EJEMPLO, QUE EL TEXTO DEL SEGUNDO 3 DIGA \"ESTO\"]. Todo lo demás queda igual. Decime qué cambiaste."
+    },
+    {
+     "t": "Sumar gráficos en movimiento",
+     "prompt": "Al reel [NÚMERO] sumale gráficos en movimiento: [POR EJEMPLO, UNA FLECHA QUE SEÑALE EL PRODUCTO Y UN CONTADOR]. Que no tapen mi cara."
+    },
+    {
+     "t": "Usar tu propia idea",
+     "prompt": "Tengo esta idea de reel: [CONTALA EN UNA O DOS LÍNEAS].\nElegí cuál de los 5 formatos le queda mejor, explicame por qué en una línea y armalo igual que los otros."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude",
+     "Una cuenta con Skills y conectores"
+    ],
+    [
+     "Higgsfield",
+     "Una cuenta con créditos"
+    ],
+    [
+     "Tus fotos",
+     "De 2 a 5, de frente y con buena luz"
+    ]
+   ],
+   "tips": [
+    [
+     "Mirá el costo.",
+     "En Higgsfield, los créditos de cada video aparecen en el botón antes de generar."
+    ],
+    [
+     "Empezá corto.",
+     "Un reel de 10 segundos sale más barato y la IA sigue mejor el pedido."
+    ],
+    [
+     "Un cambio por vez.",
+     "Si cambiás tres cosas juntas, no sabés cuál arregló el problema."
+    ],
+    [
+     "Lo que no pudimos probar.",
+     "La conexión de Higgsfield con Claude no la probamos todavía. Si falla, el modo manual te da los mismos 5 reels."
+    ],
+    [
+     "Tu cara, tu permiso.",
+     "Usá solo tus fotos o las de alguien que te dio permiso."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-24"
+}

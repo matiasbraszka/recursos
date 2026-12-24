@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Claude te arma 5 reels con tus fotos · Matías Braszka</title><meta name="description" content="La skill para Claude y el paso a paso: conectar Higgsfield, subir tus fotos y pedir 5 reels en 5 formatos."><link rel="canonical" href="https://recursos.matiasbraszka.com/claude-5-reels-con-tus-fotos/"><meta property="og:type" content="article"><meta property="og:title" content="Claude te arma 5 reels con tus fotos · Matías Braszka"><meta property="og:description" content="La skill para Claude y el paso a paso: conectar Higgsfield, subir tus fotos y pedir 5 reels en 5 formatos."><meta property="og:url" content="https://recursos.matiasbraszka.com/claude-5-reels-con-tus-fotos/"><meta property="og:image" content="https://recursos.matiasbraszka.com/claude-5-reels-con-tus-fotos/portada.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Prompt:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap"><style>
+:root{--fondo:#FFFFFF;--texto:#0A1118;--mut:#4A5866;--suave:#6B7785;--linea:#E4E8EE;--caja:#F6F8FB;--azul:#2D68C4;--azul2:#1F4F9E;--celeste:#66A3E0;--noche:#0F212E;--crema:#FEF4E1}
+*{box-sizing:border-box}code{overflow-wrap:anywhere}html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--texto);background:var(--fondo);min-height:100vh;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--azul)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.angosto{max-width:740px;margin:0 auto}
+header{padding:14px 0;border-bottom:1px solid var(--linea);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header img{height:30px;display:block}
+.volver{font-size:14px;font-weight:700;text-decoration:none;color:var(--suave)}.volver:hover{color:var(--texto)}
+.tipo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul)}
+h1{font-family:'Prompt',sans-serif;font-size:42px;line-height:1.1;margin:10px 0 14px;font-weight:800;letter-spacing:-.6px;color:var(--texto)}
+h2{font-family:'Prompt',sans-serif;font-size:28px;line-height:1.18;margin:0 0 18px;font-weight:800;letter-spacing:-.4px}
+h1 em,h2 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--azul);font-size:1.12em;letter-spacing:0}
+h3{font-family:'Prompt',sans-serif;font-size:18px;line-height:1.3;margin:0 0 4px;font-weight:700}
+.bajada{font-size:19px;color:var(--mut);margin:0 0 22px;line-height:1.55}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}.btn.prim{background:var(--azul);color:#fff;box-shadow:0 6px 18px rgba(45,104,196,.25)}.btn.prim:hover{background:var(--azul2)}
+.btn.sec{background:#fff;color:var(--texto);border:1px solid var(--linea)}.btn.sec:hover{border-color:#C9D3E0}
+.botones{display:flex;flex-wrap:wrap;gap:10px}
+ul.puntos{list-style:none;padding:0;margin:0 0 26px}
+ul.puntos li{position:relative;padding:6px 0 6px 30px;font-size:16.5px;line-height:1.5}
+ul.puntos li::before{content:"";position:absolute;left:3px;top:13px;width:10px;height:10px;border-radius:3px;transform:rotate(45deg);background:var(--azul)}
+.mini{padding:44px 0 10px;border-bottom:1px solid var(--linea)}
+.indice{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 26px}
+.indice a{font-size:14px;font-weight:700;text-decoration:none;color:var(--texto);background:var(--caja);border:1px solid var(--linea);padding:8px 14px;border-radius:30px;transition:border-color .15s}
+.indice a:hover{border-color:var(--azul)}.indice a span{color:var(--azul);margin-right:6px}
+section.blq{padding:48px 0 6px;scroll-margin-top:76px}
+.num{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:8px}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tj{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px;box-shadow:0 1px 2px rgba(10,17,24,.04)}
+.tj .k{font-size:11.5px;font-weight:700;color:var(--azul);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.tj p{margin:4px 0 0;color:var(--mut);font-size:15px;line-height:1.5}
+.linea{position:relative;padding-left:50px;display:flex;flex-direction:column;gap:28px}
+.linea::before{content:"";position:absolute;left:17px;top:10px;bottom:10px;width:2px;background:var(--linea)}
+.pa{position:relative}.pa .k{position:absolute;left:-50px;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--azul);color:#fff;font:800 15px Prompt;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #fff}
+.pa p{margin:0;color:var(--mut)}.pa p b,.pa p strong{color:var(--texto)}
+.pa .ok{color:#1F7A4D;font-size:15px;margin-top:8px;padding:8px 12px;background:#EEF8F2;border-radius:8px;display:inline-block}
+.aviso{margin-top:28px;background:var(--crema);border:1px solid #F0DCB4;border-radius:14px;padding:16px 18px;color:#5A4512;font-size:16px}
+.aviso b{color:#3E2F0B}
+.cap{margin:28px 0 0}.cap img{width:100%;border-radius:14px;border:1px solid var(--linea);display:block;box-shadow:0 8px 24px rgba(10,17,24,.08)}.cap figcaption{font-size:14px;color:var(--suave);margin-top:8px}
+.prompt{position:relative;background:var(--caja);border:1px solid #DCE4F0;border-left:3px solid var(--azul);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.prompt .t{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul);margin-bottom:10px}
+.prompt pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:'DM Sans',sans-serif;font-size:15.5px;line-height:1.65;color:var(--texto)}
+.cor{color:var(--azul2);font-weight:700;background:#E8F0FC;border-radius:4px;padding:0 3px}
+.copiar{font:700 13px 'DM Sans';letter-spacing:0;text-transform:none;background:var(--azul);color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;flex-shrink:0}
+.copiar.ok{background:#1F7A4D}
+.sub{color:var(--mut);margin:-8px 0 20px}
+.costo{width:100%;border-collapse:collapse;font-size:15.5px}.costo td{padding:10px 0;border-bottom:1px dashed var(--linea)}.costo td:last-child{text-align:right;font-weight:700}
+.costo tr:last-child td{border:0;color:var(--azul)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tip{margin:10px 0 0;color:var(--mut);font-size:15px}.tip b{display:block;font-family:Prompt;font-size:16px;color:var(--texto)}
+.cta{background:var(--noche);color:#fff;border-radius:18px;padding:32px;margin:56px 0;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font-family:'Prompt',sans-serif;font-size:22px;font-weight:700;max-width:600px;line-height:1.3}
+.cta span{display:block;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:400;color:#B9C6D3;margin-top:6px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;text-decoration:none;color:var(--texto);background:#fff;border:1px solid var(--linea);border-radius:16px;overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(10,17,24,.10);border-color:#C9D3E0}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--caja)}
+.card .c{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:17px;line-height:1.25}.card p{margin:0;font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .ir{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--azul)}
+.buscar{width:100%;max-width:420px;padding:13px 16px;border-radius:12px;border:1px solid var(--linea);background:var(--caja);color:var(--texto);font:500 15px 'DM Sans';margin:0 0 26px;outline:none}
+.buscar:focus{border-color:var(--azul);background:#fff}
+.candado{display:flex;flex-wrap:wrap;gap:10px;max-width:460px}.candado .buscar{margin:0;flex:1;min-width:200px}.err{width:100%;color:#C03A3A;font-size:14px;margin:0}
+footer{text-align:center;font-size:13px;color:var(--suave);padding:10px 0 34px}footer img{height:24px;display:block;margin:0 auto 8px;opacity:.9}
+@media (max-width:760px){
+ body{font-size:16.5px}h1{font-size:31px}h2{font-size:24px}.bajada{font-size:17.5px}
+ .botones{flex-direction:column}.btn{text-align:center}.tarjetas,.dos{grid-template-columns:1fr}
+ .grilla{grid-template-columns:1fr 1fr;gap:12px}.card .c{padding:10px 12px 12px}.card h3{font-size:15px}.card p{display:none}
+ .cta{padding:24px;margin:44px 0}.cta p{font-size:19px}.prompt{padding:14px 14px}.prompt pre{font-size:15px}
+ .linea{padding-left:46px}.pa .k{left:-46px;width:32px;height:32px;font-size:14px}.linea::before{left:15px}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Claude te arma 5 reels con tus fotos", "description": "La skill para Claude y el paso a paso: conectar Higgsfield, subir tus fotos y pedir 5 reels en 5 formatos.", "image": "https://recursos.matiasbraszka.com/claude-5-reels-con-tus-fotos/portada.jpg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@type": "Person", "name": "Matías Braszka", "url": "https://www.instagram.com/mati_bsz/"}, "step": [{"@type": "HowToStep", "name": "Conectá Higgsfield a Claude", "text": "Higgsfield tiene un conector para Claude en https://mcp.higgsfield.ai/mcp . En Claude entrá a Configuración &gt; Conectores &gt; Agregar conector personalizado , pegá esa dirección y tocá Conectar . Te va a pedir que entres con tu cuenta de Higgsfield.  Ojo: nosotros no pudimos probar esta conexión todavía. Si en tu cuenta no aparece la opción o no te deja conectar, saltá al paso 5 en modo manual: funciona igual."}, {"@type": "HowToStep", "name": "Cargá la skill", "text": "Descargá el ZIP de esta página. En Claude entrá a Configuración &gt; Capacidades &gt; Skills y subí la carpeta fabrica-reels comprimida en ZIP. Activala."}, {"@type": "HowToStep", "name": "Revisá que Muse Video 2 esté disponible", "text": "Abrí un chat nuevo y pegá el pedido 1 . Claude te dice si ve las herramientas de Higgsfield y si está Muse Video 2. Si no está, la skill trabaja en modo manual."}, {"@type": "HowToStep", "name": "Subí tus fotos y pedí los 5 reels", "text": "Pegá el pedido 2 y subí de 2 a 5 fotos: cara de frente, buena luz. Claude te muestra una tabla con los 5 reels: cabeza hablando, outfit, rutina, unboxing y tendencia. Dale el OK y genera uno primero para que lo veas. Antes de generar, mirá cuántos créditos cuesta: empezá con 10 segundos."}, {"@type": "HowToStep", "name": "Pedí cambios", "text": "Con los pedidos 3 a 5 cambiás una cosa por vez, sumás gráficos o le pasás tus propias ideas.  Modo manual: si no hay conector, Claude te escribe los 5 pedidos. Entrá a higgsfield.ai , elegí Muse Video 2 , subí tus fotos, pegá el pedido y generá."}]}</script></head><body><header><div class="wrap"><a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener"><img src="/assets/mb-marca-noche.png" alt="Matías Braszka"></a><a class="volver" href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></div></header><main class="wrap"><div class="angosto"><section class="mini"><div class="tipo">Guía gratis · 6 min de lectura</div><h1>Claude te arma <em>5 reels con tus fotos</em></h1><p style="margin:10px 0 14px;font-size:13px;line-height:1.45;color:#8a94a0">Publicada el 24 de diciembre de 2026</p><p class="bajada">La skill para Claude y el paso a paso: conectar Higgsfield, subir tus fotos y pedir 5 reels en 5 formatos.</p><ul class="puntos"><li>La skill de Claude lista para subir</li><li>Los 5 pasos, del conector al primer reel</li><li>5 pedidos para copiar, incluidos los cambios</li></ul><nav class="indice"><a href="#descargas"><span>1</span>Lo que vas a usar</a><a href="#logras"><span>2</span>Qué vas a lograr</a><a href="#pasos"><span>3</span>Los pasos</a><a href="#prompt"><span>4</span>El prompt completo</a><a href="#de-a-uno"><span>5</span>De a uno</a><a href="#arrancar"><span>6</span>Antes de arrancar</a></nav></section><section class="blq" id="descargas"><div class="num">1 · Lo que vas a usar</div><h2>Lo que vas a <em>usar</em></h2><div class="botones"><a class="btn prim" href="fabrica-reels.zip" target="_blank" rel="noopener">Descargar la skill (ZIP)</a></div></section><section class="blq" id="logras"><div class="num">2 · Qué vas a lograr</div><h2>Qué vas a <em>lograr</em></h2><div class="tarjetas"><div class="tj"><div class="k">Muse Video 2</div><h3>El que hace el video</h3><p>Es el modelo de video con IA de Meta. Se usa dentro de Higgsfield y se paga con sus créditos.</p></div><div class="tj"><div class="k">Higgsfield</div><h3>Donde funciona</h3><p>La plataforma de video con IA donde está Muse Video 2.</p></div><div class="tj"><div class="k">Claude</div><h3>El que dirige</h3><p>Con la skill, arma las ideas, escribe los pedidos y aplica tus cambios.</p></div></div></section><section class="blq" id="pasos"><div class="num">3 · Los pasos</div><h2>De tus fotos a 5 reels <em>en 5 pasos</em></h2><div class="linea"><div class="pa"><span class="k">1</span><h3>Conectá Higgsfield a Claude</h3><p>Higgsfield tiene un conector para Claude en <b>https://mcp.higgsfield.ai/mcp</b>. En Claude entrá a <b>Configuración &gt; Conectores &gt; Agregar conector personalizado</b>, pegá esa dirección y tocá <b>Conectar</b>. Te va a pedir que entres con tu cuenta de Higgsfield.<br><br><b>Ojo:</b> nosotros no pudimos probar esta conexión todavía. Si en tu cuenta no aparece la opción o no te deja conectar, saltá al paso 5 en modo manual: funciona igual.</p><p class="ok">Listo cuando: Higgsfield aparece en tus conectores</p></div><div class="pa"><span class="k">2</span><h3>Cargá la skill</h3><p>Descargá el ZIP de esta página. En Claude entrá a <b>Configuración &gt; Capacidades &gt; Skills</b> y subí la carpeta <b>fabrica-reels</b> comprimida en ZIP. Activala.</p><p class="ok">Listo cuando: fabrica-reels aparece en tu lista de skills</p></div><div class="pa"><span class="k">3</span><h3>Revisá que Muse Video 2 esté disponible</h3><p>Abrí un chat nuevo y pegá el <b>pedido 1</b>. Claude te dice si ve las herramientas de Higgsfield y si está Muse Video 2. Si no está, la skill trabaja en modo manual.</p><p class="ok">Listo cuando: sabés si Claude puede generar o te va a dar los pedidos</p></div><div class="pa"><span class="k">4</span><h3>Subí tus fotos y pedí los 5 reels</h3><p>Pegá el <b>pedido 2</b> y subí de 2 a 5 fotos: cara de frente, buena luz. Claude te muestra una tabla con los 5 reels: cabeza hablando, outfit, rutina, unboxing y tendencia. Dale el OK y genera uno primero para que lo veas.<br><br>Antes de generar, mirá cuántos créditos cuesta: empezá con 10 segundos.</p><p class="ok">Listo cuando: ves tu primer reel</p></div><div class="pa"><span class="k">5</span><h3>Pedí cambios</h3><p>Con los <b>pedidos 3 a 5</b> cambiás una cosa por vez, sumás gráficos o le pasás tus propias ideas.<br><br><b>Modo manual:</b> si no hay conector, Claude te escribe los 5 pedidos. Entrá a <b>higgsfield.ai</b>, elegí <b>Muse Video 2</b>, subí tus fotos, pegá el pedido y generá.</p><p class="ok">Listo cuando: tenés tus 5 reels listos para revisar</p></div></div><div class="aviso"><b>Antes de publicar:</b> la IA vuelve a generar la imagen. Revisá tu cara, tus manos y que los textos estén bien escritos.</div><figure class="cap"><img src="img/meta-anuncio.jpg" alt="El anuncio oficial de Meta sobre sus modelos Muse." loading="lazy"><figcaption>El anuncio oficial de Meta sobre sus modelos Muse.</figcaption></figure></section><section class="blq" id="prompt"><div class="num">4 · El prompt completo</div><h2>Las instrucciones <em>de la skill</em></h2><p class="sub">Ya vienen en el ZIP. Si no podés subir skills, pegá esto al principio de un chat con Claude.</p><div class="prompt"><div class="t"><span>Prompt completo</span><button class="copiar" type="button">Copiar</button></div><pre># Fábrica de reels con Muse Video 2
+
+La persona no es programadora. Hablale en español simple, con frases cortas.
+
+## Antes de arrancar
+1. Fijate si tenés herramientas de Higgsfield conectadas y si entre sus modelos está Muse Video 2.
+   - Si están: decilo en una línea y seguí.
+   - Si no están: decile que el conector no está activo y trabajá en modo manual (abajo). No inventes que generaste algo.
+2. Pedí solo lo que falte:
+   - De 2 a 5 fotos suyas: cara de frente, buena luz, sin anteojos de sol.
+   - De qué trata su cuenta y a quién le habla.
+   - Si tiene, un reel de referencia con la edición que le gusta.
+
+## Los 5 formatos
+1. Cabeza hablando: la persona a cámara, cortes cada 2 segundos y textos cortos.
+2. Outfit: se prepara y cambia de ropa con un corte en cada cambio.
+3. Rutina: un día o un proceso en planos de 1 a 2 segundos.
+4. Unboxing: abre un producto o una herramienta de su nicho y reacciona.
+5. Tendencia: un formato que esté de moda, adaptado a su tema.
+
+## Cómo trabajás
+1. Mostrá una tabla con los 5 reels: formato, idea en una línea y duración (10 segundos para la primera prueba). Esperá el OK.
+2. Con el OK, escribí el pedido de cada reel en inglés y, abajo, la traducción al español. Vertical 9:16.
+3. Antes de generar, decí cuánto cuesta si la herramienta lo informa. Generá UNO primero, mostralo y esperá el OK antes de los otros 4.
+4. Cuando estén los 5, mostralos en una lista con su formato.
+
+## Cómo se escribe cada pedido
+- Qué se ve, qué hace la persona, dónde, la luz, los cortes y el estilo de los textos.
+- Mantené su cara, su pelo y su ropa iguales en todos los planos, salvo en el de outfit.
+- Textos en pantalla en español, cortos y sin tapar la cara.
+- Nunca uses caras, nombres ni marcas de otras personas sin permiso.
+
+## Cambios
+Cuando la persona pida un cambio, cambiá UNA sola cosa por vez y repetí el mismo reel. Decile qué cambiaste.
+
+## Modo manual (sin conector)
+Escribí los 5 pedidos igual. La persona los pega en higgsfield.ai, en Muse Video 2, y sube sus fotos ahí.
+
+## Antes de publicar
+Recordale que revise su cara, sus manos y que los textos estén bien escritos: la IA vuelve a generar la imagen.</pre></div></section><section class="blq" id="de-a-uno"><div class="num">5 · De a uno</div><h2>Pedidos <em>para copiar</em></h2><p class="sub">Cambiá lo que está entre corchetes. Usalos en un chat con la skill fabrica-reels activa.</p><div class="prompt"><div class="t"><span>1 · Revisar la conexión</span><button class="copiar" type="button">Copiar</button></div><pre>¿Tenés conectadas herramientas de Higgsfield? Decime en una lista corta qué modelos de video podés usar y si está Muse Video 2. No generes nada todavía.</pre></div><div class="prompt"><div class="t"><span>2 · Pedir los 5 reels</span><button class="copiar" type="button">Copiar</button></div><pre>Usá la skill fabrica-reels. Te subo mis fotos.
+
+- Mi cuenta trata de: <span class="cor">[TU TEMA]</span>
+- Le hablo a: <span class="cor">[TU PÚBLICO]</span>
+- Reel de referencia: <span class="cor">[PEGÁ EL LINK O ESCRIBÍ &quot;NO TENGO&quot;]</span>
+
+Armame los 5 reels en los 5 formatos. Primero mostrame la tabla y esperá mi OK.</pre></div><div class="prompt"><div class="t"><span>3 · Cambiar una cosa</span><button class="copiar" type="button">Copiar</button></div><pre>En el reel <span class="cor">[NÚMERO]</span>, cambiá solo esto: <span class="cor">[POR EJEMPLO, QUE EL TEXTO DEL SEGUNDO 3 DIGA &quot;ESTO&quot;]</span>. Todo lo demás queda igual. Decime qué cambiaste.</pre></div><div class="prompt"><div class="t"><span>4 · Sumar gráficos en movimiento</span><button class="copiar" type="button">Copiar</button></div><pre>Al reel <span class="cor">[NÚMERO]</span> sumale gráficos en movimiento: <span class="cor">[POR EJEMPLO, UNA FLECHA QUE SEÑALE EL PRODUCTO Y UN CONTADOR]</span>. Que no tapen mi cara.</pre></div><div class="prompt"><div class="t"><span>5 · Usar tu propia idea</span><button class="copiar" type="button">Copiar</button></div><pre>Tengo esta idea de reel: <span class="cor">[CONTALA EN UNA O DOS LÍNEAS]</span>.
+Elegí cuál de los 5 formatos le queda mejor, explicame por qué en una línea y armalo igual que los otros.</pre></div></section><section class="blq" id="arrancar"><div class="num">6 · Antes de arrancar</div><h2>Antes de <em>arrancar</em></h2><div class="dos"><div class="tj"><div class="k">Lo que necesitás</div><table class="costo"><tr><td>Claude</td><td>Una cuenta con Skills y conectores</td></tr><tr><td>Higgsfield</td><td>Una cuenta con créditos</td></tr><tr><td>Tus fotos</td><td>De 2 a 5, de frente y con buena luz</td></tr></table></div><div class="tj"><div class="k">Tips</div><p class="tip"><b>Mirá el costo.</b>En Higgsfield, los créditos de cada video aparecen en el botón antes de generar.</p><p class="tip"><b>Empezá corto.</b>Un reel de 10 segundos sale más barato y la IA sigue mejor el pedido.</p><p class="tip"><b>Un cambio por vez.</b>Si cambiás tres cosas juntas, no sabés cuál arregló el problema.</p><p class="tip"><b>Lo que no pudimos probar.</b>La conexión de Higgsfield con Claude no la probamos todavía. Si falla, el modo manual te da los mismos 5 reels.</p><p class="tip"><b>Tu cara, tu permiso.</b>Usá solo tus fotos o las de alguien que te dio permiso.</p></div></div></section></div><section class="cta"><p>¿Querés esta fábrica de contenido funcionando en tu negocio?<span>Escribime y vemos qué parte de tus reels puede hacer la IA.</span></p><a class="btn prim" href="https://wa.me/5492923514625?text=Hola%20Mat%C3%ADas%2C%20vengo%20del%20recurso%20%C2%ABClaude%20te%20arma%205%20reels%20con%20tus%20fotos%C2%BB%20y%20me%20interesa%20instalar%20la%20f%C3%A1brica%20de%20reels%20con%20IA%20en%20mi%20negocio%20o%20marca%20personal." target="_blank" rel="noopener">Escribime por WhatsApp</a></section></main><footer><img src="/assets/mb-marca-noche.png" alt="Matías Braszka">Recursos gratis de IA para tu negocio · <a href="https://www.instagram.com/mati_bsz/" target="_blank" rel="noopener">@mati_bsz</a></footer><script>
+document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',()=>{
+ const t=b.closest('.prompt').querySelector('pre').innerText;
+ navigator.clipboard.writeText(t).then(()=>{b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)});
+}));
+const q=document.querySelector('.buscar');
+if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(v)?'':'none')});
+</script><script>(function(){try{
+var slug=location.pathname.split('/').filter(Boolean)[0];if(!slug)return;
+var ua=navigator.userAgent||'',ref=document.referrer||'',r=(new URLSearchParams(location.search).get('r')||'').toLowerCase();
+if(/bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|headless/i.test(ua))return;
+var t=new URLSearchParams(location.search).get('t')||'';if(/^[\w-]{6,64}$/.test(t)){fetch('https://cgdwieoxjoexzlfbxrfc.supabase.co/functions/v1/ig-automatizaciones?s=1&c='+t,{mode:'no-cors',keepalive:true}).catch(function(){});history.replaceState(null,'',location.pathname);}
+var f=/^(ig|tt|yt|fb|x|li|wa)$/.test(r)?r:/Instagram/i.test(ua)||/instagram\.com/i.test(ref)?'ig':/musical_ly|BytedanceWebview|TikTok/i.test(ua)||/tiktok\.com/i.test(ref)?'tt':
+/youtube\.com|youtu\.be/i.test(ref)?'yt':/FBAN|FBAV|FB_IAB/i.test(ua)||/facebook\.com|fb\.me/i.test(ref)?'fb':/(^|\/\/)(t\.co|x\.com|twitter\.com)/i.test(ref)?'x':
+/linkedin/i.test(ua+ref)?'li':/WhatsApp/i.test(ua)||/whatsapp/i.test(ref)?'wa':(ref&&ref.indexOf(location.host)<0)?'otro':'directo';
+var id=localStorage.getItem('mb_v');if(!id){id=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random().toString(36).slice(2));localStorage.setItem('mb_v',id);}
+fetch('https://cgdwieoxjoexzlfbxrfc.supabase.co/rest/v1/rpc/recurso_visita',{method:'POST',keepalive:true,headers:{'apikey':'sb_publishable_qmvwijEpqxgNqRr8lXsI1A_UT94NitP','Content-Type':'application/json'},
+body:JSON.stringify({p_slug:slug,p_fuente:f,p_visitante:id,p_ref:ref.slice(0,200),p_movil:/Mobi|Android|iPhone/i.test(ua)})});
+}catch(e){}})();</script></body></html>
