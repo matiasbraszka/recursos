@@ -1,0 +1,150 @@
+{
+ "slug": "claude-code-limpia-reglas-viejas",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Code limpia tus reglas viejas",
+ "resaltar": "limpia tus reglas viejas",
+ "bajada": "El paso a paso de /doctor prompt-audit: Claude revisa tu CLAUDE.md, tus skills y tus agentes, y te propone qué sacar para Opus 5.6.",
+ "puntos": [
+  "Cómo actualizar Claude Code y correr el comando",
+  "Las 3 cosas que busca y cómo leer el informe",
+  "6 pedidos para copiar, incluido el de la API"
+ ],
+ "archivo": "E:/reels/EST-0210/lead-magnet/limpiar-reglas.zip",
+ "boton": "Descargar los pedidos (ZIP)",
+ "portada": "E:/reels/EST-0210/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés tu Claude Code configurado y funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar Claude Code configurado y funcionando en mi negocio",
+ "palabra": "REGLAS",
+ "contenido": {
+  "slug": "claude-code-limpia-reglas-viejas",
+  "carpeta": "E:/reels/EST-0210/lead-magnet",
+  "p1": {
+   "h2": "Tus reglas viejas, <em>limpias en 5 pasos</em>",
+   "opciones": [
+    {
+     "k": "/doctor prompt-audit",
+     "t": "Para Claude Code",
+     "p": "Revisa tus instrucciones: CLAUDE.md, CLAUDE.local.md, AGENTS.md, y las reglas, skills, comandos, subagentes y estilos de las carpetas .claude."
+    },
+    {
+     "k": "/claude-api",
+     "t": "Para la API",
+     "p": "Es el comando de la guía oficial de Opus 5.6 para quien arma aplicaciones que llaman a la API."
+    },
+    {
+     "k": "Vos",
+     "t": "El que decide",
+     "p": "Claude te muestra los cambios que propone y no toca nada hasta que le digas que sí."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Actualizá Claude Code",
+     "p": "En la terminal escribí <b>claude --version</b>. El comando necesita la versión <b>2.1.283</b> o una más nueva. Si tenés una anterior, escribí <b>claude update</b>.",
+     "ok": "tenés la versión 2.1.283 o más nueva"
+    },
+    {
+     "t": "Corré la revisión",
+     "p": "Abrí Claude Code en la carpeta de tu proyecto y pegá el <b>pedido 1</b>: <b>/doctor prompt-audit</b>. Si querés revisar una sola carpeta o un archivo, agregá la ruta al final (<b>pedido 2</b>).",
+     "ok": "Claude empieza a leer tus archivos"
+    },
+    {
+     "t": "Leé el informe",
+     "p": "Claude busca tres cosas:<br><b>1.</b> Instrucciones escritas para modelos viejos.<br><b>2.</b> Archivos o comandos que nombrás y ya no existen.<br><b>3.</b> Reglas que se contradicen entre archivos.<br><br>Para cada una te propone un cambio. Con el <b>pedido 3</b> te explica cada uno en simple.",
+     "ok": "sabés qué propone cambiar y por qué"
+    },
+    {
+     "t": "Decí que sí solo a lo que entiendas",
+     "p": "Tus archivos no cambian hasta que le pidas que aplique los cambios. Con el <b>pedido 4</b> elegís cuáles, y Claude guarda una copia antes de tocar cada archivo.",
+     "ok": "se aplicaron solo los cambios que elegiste"
+    },
+    {
+     "t": "Probalo con una tarea real",
+     "p": "Pedile algo que le pedís seguido (<b>pedido 5</b>) y fijate si ahora lo hace más claro y sin dar vueltas. Si algo empeoró, volvé a la copia .bak de ese archivo.",
+     "ok": "Claude trabaja igual o mejor que antes"
+    }
+   ],
+   "aviso": "<b>Qué reglas sacar primero:</b> la guía oficial de Opus 5.6 dice que, si te cuesta seguir lo que escribe, saques las reglas de estilo viejas, como las que le piden recortar la gramática para escribir más corto.",
+   "capturas": [
+    {
+     "img": "doc-audit.jpg",
+     "capt": "La documentación oficial de Claude Code sobre la revisión de tus instrucciones."
+    },
+    {
+     "img": "doc-guia.jpg",
+     "capt": "La guía oficial de Anthropic para escribirle a Opus 5.6, con el comando para la API arriba de todo."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code, en orden. Cambiá lo que está entre corchetes.",
+   "prompt_completo": {
+    "t": "Si programás <em>con la API</em>",
+    "sub": "Es el comando que está arriba de todo en la guía oficial de Opus 5.6. Sirve para los prompts de tus aplicaciones, no para Claude Code.",
+    "texto": "/claude-api update my prompts for claude-opus-5-6 using https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6. Only fix behavior that I confirm."
+   },
+   "pasos": [
+    {
+     "t": "Revisar todas tus instrucciones",
+     "prompt": "/doctor prompt-audit"
+    },
+    {
+     "t": "Revisar una sola carpeta",
+     "prompt": "/doctor prompt-audit .claude/skills"
+    },
+    {
+     "t": "Entender los cambios",
+     "prompt": "Explicame en palabras simples cada cambio que proponés: qué dice hoy, qué querés poner y qué podría empeorar si lo aplico. No cambies nada todavía."
+    },
+    {
+     "t": "Aplicar solo los que querés",
+     "prompt": "Aplicá solo los cambios [NÚMEROS]. Los demás dejalos como están. Antes de tocar un archivo, guardá una copia con la extensión .bak. Al terminar, mostrame qué cambió en cada archivo."
+    },
+    {
+     "t": "Probar que anda mejor",
+     "prompt": "Hacé esta tarea como la hacés siempre: [UNA TAREA QUE LE PEDÍS SEGUIDO]. Después decime si alguna de mis instrucciones te hizo dudar o te obligó a hacer algo raro."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude Code",
+     "Versión 2.1.283 o más nueva"
+    ],
+    [
+     "Tu proyecto",
+     "La carpeta donde tenés tu CLAUDE.md, tus skills o tus agentes"
+    ],
+    [
+     "5 minutos",
+     "Lo que tarda en leer y proponer"
+    ]
+   ],
+   "tips": [
+    [
+     "Un cambio por vez.",
+     "Si aplicás todo junto y algo empeora, no sabés cuál fue."
+    ],
+    [
+     "Guardá las copias.",
+     "Los archivos .bak te dejan volver atrás en un segundo."
+    ],
+    [
+     "No borres lo que es tuyo.",
+     "Si una regla habla de tu negocio, tus clientes o tus datos, quedátela aunque suene vieja."
+    ],
+    [
+     "Repetilo cuando cambies de modelo.",
+     "Cada modelo nuevo entiende mejor: reglas que antes hacían falta pueden sobrar."
+    ],
+    [
+     "Si el comando no aparece.",
+     "Casi siempre es la versión: actualizá con claude update y abrí Claude Code de nuevo."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-24"
+}
