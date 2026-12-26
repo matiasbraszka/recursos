@@ -1,0 +1,154 @@
+{
+ "tipo": "Guía gratis",
+ "cta_titulo": "¿Querés Claude configurado y funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar Claude configurado y funcionando en mi negocio",
+ "portada": "E:\\reels\\EST-0231\\lead-magnet\\portada.jpg",
+ "slug": "linkedin-con-claude",
+ "palabra": "PERFIL",
+ "titulo": "Tu LinkedIn con Claude: 11 skills gratis",
+ "resaltar": "11 skills gratis",
+ "bajada": "El link del plugin, cómo instalarlo y qué hace cada una de las 11 skills.",
+ "puntos": [
+  "El link y la instalación",
+  "Las 11 skills, explicadas",
+  "Los pedidos para arrancar"
+ ],
+ "link": "https://github.com/Jakeschincariol/linkedin-agent-skill",
+ "boton": "Abrir LinkedIn Agent Skill",
+ "contenido": {
+  "slug": "linkedin-con-claude",
+  "carpeta": "E:/reels/EST-0231/lead-magnet",
+  "p1": {
+   "h2": "Las 11 skills, <em>una por una</em>",
+   "opciones": [
+    {
+     "k": "/li-profile",
+     "t": "Tu perfil",
+     "p": "Le pone un puntaje de 0 a 100 y reescribe primero lo más flojo."
+    },
+    {
+     "k": "/li-post",
+     "t": "Publicaciones",
+     "p": "Pasa una idea a una publicación, con 21 fórmulas de ganchos."
+    },
+    {
+     "k": "/li-comment",
+     "t": "Comentarios",
+     "p": "Escribe comentarios para las publicaciones de otros."
+    },
+    {
+     "k": "/li-reply",
+     "t": "Respuestas",
+     "p": "Ordena los comentarios que recibís y escribe las respuestas."
+    },
+    {
+     "k": "/li-human",
+     "t": "Humanizer",
+     "p": "Saca rayas largas, relleno y palabras típicas de la IA."
+    },
+    {
+     "k": "/li-plan",
+     "t": "Tu semana",
+     "p": "Qué publicar, cuándo y con quién interactuar."
+    },
+    {
+     "k": "/li-carousel",
+     "t": "Carruseles",
+     "p": "El texto de cada lámina y el PDF para subir."
+    },
+    {
+     "k": "/li-repurpose",
+     "t": "Reciclar",
+     "p": "Convierte un video o un newsletter en una semana de publicaciones."
+    },
+    {
+     "k": "/li-dm",
+     "t": "Mensajes",
+     "p": "La invitación, el primer mensaje y dos seguimientos."
+    },
+    {
+     "k": "/li-inbox",
+     "t": "Bandeja",
+     "p": "Separa clientes, reclutadores, pedidos y spam."
+    },
+    {
+     "k": "/li-audit",
+     "t": "Revisión",
+     "p": "Analiza lo que ya publicaste y qué funcionó."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Instalalo",
+     "p": "Abrí Claude Code y pegá el <b>pedido 1</b>.",
+     "ok": "el comando /li-post funciona"
+    },
+    {
+     "t": "Enseñale tu voz",
+     "p": "Pasale tres publicaciones tuyas con el <b>pedido 2</b>. Sin este paso, todo suena igual a lo de los demás.",
+     "ok": "Claude guardó tu forma de escribir"
+    },
+    {
+     "t": "Arrancá por tu perfil",
+     "p": "Copiá los textos de tu perfil y usá el <b>pedido 3</b>.",
+     "ok": "tenés tu puntaje y los textos nuevos"
+    },
+    {
+     "t": "Pegá vos los cambios",
+     "p": "Las skills escriben; vos revisás, copiás y pegás en LinkedIn.",
+     "ok": "tu perfil quedó actualizado"
+    }
+   ],
+   "aviso": "<b>No publica solo, y está bien así:</b> LinkedIn no permite manejar un perfil personal con robots y puede restringir la cuenta. Por eso cada texto te llega listo para pegar."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalar",
+     "prompt": "https://github.com/Jakeschincariol/linkedin-agent-skill\n\nInstalá esta skill y después confirmame que /li-post funciona."
+    },
+    {
+     "t": "Tu voz",
+     "prompt": "Escribí mi archivo voice.md a partir de estas tres publicaciones mías: [PEGÁ TRES TEXTOS]"
+    },
+    {
+     "t": "Tu perfil",
+     "prompt": "/li-profile\n\nEste es mi perfil: [TITULAR, ACERCA DE Y EXPERIENCIA]. Quiero que me contacten [TIPO DE CLIENTE]. Contestame en español."
+    },
+    {
+     "t": "Una publicación",
+     "prompt": "/li-post\n\nIdea: [QUÉ TE PASÓ O QUÉ APRENDISTE]. En español, con mi voz."
+    },
+    {
+     "t": "Que no parezca IA",
+     "prompt": "/li-human\n\n[PEGÁ EL TEXTO]"
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "El plugin",
+     "Gratis y de código abierto"
+    ],
+    [
+     "Claude Code",
+     "Lo usás con tu cuenta de Claude"
+    ]
+   ],
+   "tips": [
+    [
+     "Pedile en español.",
+     "Las skills están escritas en inglés: aclarale el idioma en cada pedido."
+    ],
+    [
+     "Datos reales.",
+     "No aceptes logros ni números que no sean tuyos."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-26"
+}

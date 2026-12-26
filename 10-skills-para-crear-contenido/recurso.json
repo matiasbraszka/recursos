@@ -1,0 +1,178 @@
+{
+ "tipo": "Guía gratis",
+ "cta_titulo": "¿Querés Claude configurado y funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar Claude configurado y funcionando en mi negocio",
+ "portada": "E:\\reels\\EST-0234\\lead-magnet\\portada.jpg",
+ "slug": "10-skills-para-crear-contenido",
+ "palabra": "KIT",
+ "titulo": "10 skills de Claude para crear contenido",
+ "resaltar": "para crear contenido",
+ "bajada": "Los 10 links en una sola lista, para qué sirve cada una y cómo instalarlas.",
+ "puntos": [
+  "Los 10 links oficiales",
+  "Cómo instalarlas, paso a paso",
+  "Un pedido listo para probar cada una"
+ ],
+ "link": "https://github.com/blader/humanizer",
+ "boton": "Abrir la primera skill",
+ "contenido": {
+  "slug": "10-skills-para-crear-contenido",
+  "carpeta": "E:/reels/EST-0234/lead-magnet",
+  "p1": {
+   "h2": "Las 10 skills, <em>con su link</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Humanizer",
+     "p": "Textos de IA que suenen a vos.<br><a href=\"https://github.com/blader/humanizer\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "2",
+     "t": "Copywriting",
+     "p": "Ganchos, biografías y páginas.<br><a href=\"https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "3",
+     "t": "Social",
+     "p": "Una idea, adaptada a cada red.<br><a href=\"https://github.com/coreyhaines31/marketingskills/tree/main/skills/social\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "4",
+     "t": "Content Strategy",
+     "p": "De un objetivo a un calendario.<br><a href=\"https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "5",
+     "t": "Marketing Psychology",
+     "p": "Principios reales de persuasión.<br><a href=\"https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "6",
+     "t": "Remotion",
+     "p": "Reels y animaciones con código.<br><a href=\"https://github.com/remotion-dev/skills\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "7",
+     "t": "Canvas Design",
+     "p": "Pósters y gráficas en PNG o PDF.<br><a href=\"https://github.com/anthropics/skills/tree/main/skills/canvas-design\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "8",
+     "t": "Theme Factory",
+     "p": "Un mismo estilo en todo.<br><a href=\"https://github.com/anthropics/skills/tree/main/skills/theme-factory\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "9",
+     "t": "Frontend Design",
+     "p": "Páginas que no parecen plantilla.<br><a href=\"https://github.com/anthropics/skills/tree/main/skills/frontend-design\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "10",
+     "t": "Skill Creator",
+     "p": "Tu forma de trabajar, hecha skill.<br><a href=\"https://github.com/anthropics/skills/tree/main/skills/skill-creator\">Abrir en GitHub</a>"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Elegí una sola para empezar",
+     "p": "No instales las 10 juntas: arrancá por la que resuelve lo que más te cuesta hoy. Si ya escribís con IA, empezá por <b>Humanizer</b>.",
+     "ok": "sabés cuál va primero"
+    },
+    {
+     "t": "Instalala",
+     "p": "Abrí Claude Code y pegá el <b>pedido 1</b> con el link de la skill. Si preferís la terminal, los comandos están más abajo (necesitás tener Node instalado).",
+     "ok": "Claude te confirma que quedó instalada"
+    },
+    {
+     "t": "Probala con algo tuyo",
+     "p": "Usá un texto, una idea o una página real de tu negocio. Con los pedidos de abajo ves enseguida si te sirve.",
+     "ok": "tenés un resultado que podés usar"
+    },
+    {
+     "t": "Sumá la siguiente",
+     "p": "Cuando la primera ya sea parte de tu semana, instalá otra. La última, <b>Skill Creator</b>, sirve para convertir tu propia forma de trabajar en una skill.",
+     "ok": "usás solo las que necesitás"
+    }
+   ],
+   "aviso": "<b>Son de terceros:</b> antes de instalar una skill, abrí el link y leé qué hace. En la app de Claude, las skills necesitan un plan pago."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes.",
+   "prompt_completo": {
+    "t": "Instalarlas <em>desde la terminal</em>",
+    "sub": "Copiá solo la línea de la skill que quieras.",
+    "texto": "npx skills add blader/humanizer\nnpx skills add coreyhaines31/marketingskills --skill copywriting\nnpx skills add coreyhaines31/marketingskills --skill social\nnpx skills add coreyhaines31/marketingskills --skill content-strategy\nnpx skills add coreyhaines31/marketingskills --skill marketing-psychology\nnpx skills add remotion-dev/skills\nnpx skills add anthropics/skills --skill canvas-design\nnpx skills add anthropics/skills --skill theme-factory\nnpx skills add anthropics/skills --skill frontend-design\nnpx skills add anthropics/skills --skill skill-creator"
+   },
+   "pasos": [
+    {
+     "t": "Instalar cualquiera",
+     "prompt": "Leé esta skill y contame en simple qué hace y qué archivos toca. Si está todo bien, instalala: [LINK DE LA SKILL]"
+    },
+    {
+     "t": "Humanizer",
+     "prompt": "Usá la skill humanizer con este texto. Que suene a mí, sin cambiar los datos: [TU TEXTO]"
+    },
+    {
+     "t": "Copywriting",
+     "prompt": "Usá la skill copywriting. Escribime 5 opciones de biografía para Instagram. Vendo [QUÉ] a [QUIÉN] y quiero que [ACCIÓN]."
+    },
+    {
+     "t": "Social",
+     "prompt": "Usá la skill social. Adaptá esta idea a Instagram, LinkedIn, X y TikTok, con un formato propio para cada una: [TU IDEA]"
+    },
+    {
+     "t": "Content Strategy",
+     "prompt": "Usá la skill content-strategy. Mi objetivo de este mes es [OBJETIVO]. Armame un calendario de 4 semanas con [NÚMERO] publicaciones por semana."
+    },
+    {
+     "t": "Marketing Psychology",
+     "prompt": "Usá la skill marketing-psychology. Revisá este gancho y esta oferta, y decime qué principio usarías para mejorarlos, sin exagerar ni mentir: [TEXTO]"
+    },
+    {
+     "t": "Remotion",
+     "prompt": "Usá la skill de Remotion. Armá una animación vertical de 10 segundos que muestre: [LO QUE QUERÉS CONTAR]"
+    },
+    {
+     "t": "Canvas Design",
+     "prompt": "Usá la skill canvas-design. Diseñá un póster vertical en PNG para [EVENTO O FRASE], con estos colores: [COLORES]"
+    },
+    {
+     "t": "Theme Factory",
+     "prompt": "Usá la skill theme-factory. Aplicá un mismo estilo a este documento y a esta presentación, con los colores de mi marca: [COLORES]"
+    },
+    {
+     "t": "Frontend Design",
+     "prompt": "Usá la skill frontend-design. Haceme la página del link de mi bio con estos botones: [BOTONES]"
+    },
+    {
+     "t": "Skill Creator",
+     "prompt": "Usá la skill skill-creator. Quiero convertir en una skill cómo hago [TAREA]. Haceme preguntas hasta entender mis pasos."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude",
+     "Con skills habilitadas"
+    ],
+    [
+     "Las 10 skills",
+     "Se descargan gratis desde GitHub"
+    ]
+   ],
+   "tips": [
+    [
+     "Una por vez.",
+     "Con muchas instaladas, a Claude le cuesta más elegir cuál usar."
+    ],
+    [
+     "Nombrala en el pedido.",
+     "Decir \"usá la skill X\" evita que trabaje sin ella."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-26"
+}

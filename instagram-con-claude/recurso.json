@@ -1,0 +1,118 @@
+{
+ "tipo": "Guía gratis",
+ "cta_titulo": "¿Querés Claude configurado y funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar Claude configurado y funcionando en mi negocio",
+ "portada": "E:\\reels\\EST-0235\\lead-magnet\\portada.jpg",
+ "slug": "instagram-con-claude",
+ "palabra": "ENCHUFE",
+ "titulo": "Conectá Instagram a Claude en 3 pasos",
+ "resaltar": "en 3 pasos",
+ "bajada": "Cómo conectar tu cuenta con un conector, sin darle tu contraseña a Claude, y qué pedirle después.",
+ "puntos": [
+  "Los 3 pasos para conectarlo",
+  "4 pedidos para copiar",
+  "Qué incluye el plan gratis"
+ ],
+ "link": "https://www.postzen.dev/mcp/instagram",
+ "boton": "Abrir el conector",
+ "contenido": {
+  "slug": "instagram-con-claude",
+  "carpeta": "E:/reels/EST-0235/lead-magnet",
+  "p1": {
+   "h2": "Instagram y Claude, <em>conectados</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Tus números",
+     "p": "Le preguntás qué publicación anduvo mejor y te contesta con tus datos."
+    },
+    {
+     "k": "2",
+     "t": "Todas tus redes",
+     "p": "Publica o programa en Instagram y en otras redes desde el mismo chat."
+    },
+    {
+     "k": "3",
+     "t": "Reels de prueba",
+     "p": "Sube un reel que primero ven los que no te siguen."
+    },
+    {
+     "k": "4",
+     "t": "Comentario a DM",
+     "p": "Alguien comenta tu palabra y le llega tu link por privado."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Conectá tu Instagram al conector",
+     "p": "En esta guía usamos <b>PostZen</b>, que documenta las cuatro funciones. Creá la cuenta en <a href=\"https://www.postzen.dev\">postzen.dev</a> y conectá tu Instagram. Tiene que ser una cuenta <b>de empresa o de creador</b>. Entrás desde la pantalla oficial de Instagram.",
+     "ok": "tu cuenta figura como conectada"
+    },
+    {
+     "t": "Sumá el conector a Claude",
+     "p": "En Claude, andá a la configuración de <b>conectores</b>, agregá uno personalizado y pegá esta dirección: <b>https://mcp.postzen.dev/mcp</b>. Se abre una ventana para que des permiso.",
+     "ok": "Claude muestra el conector activo"
+    },
+    {
+     "t": "Pedile que publique, programe o responda",
+     "p": "Empezá por el <b>pedido 1</b>, que solo lee tus números. Cuando veas que contesta bien, pasá a los otros.",
+     "ok": "te contesta con datos de tu cuenta"
+    }
+   ],
+   "aviso": "<b>Nunca le des tu contraseña a un chatbot.</b> Si una herramienta te la pide adentro del chat, no la uses. Y pedile siempre que te muestre lo que va a publicar antes de publicarlo."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Tus números, en vivo",
+     "prompt": "¿Qué publicación de mi Instagram anduvo mejor este mes? Mostrame alcance, guardados y compartidos, y decime qué tema volverías a publicar y por qué. No publiques nada."
+    },
+    {
+     "t": "Publicar en todas tus redes",
+     "prompt": "Prepará esta publicación para Instagram y para mis otras redes conectadas: [TEXTO O ARCHIVO]. Adaptá el texto a cada una, mostrámelas y esperá mi OK antes de publicar."
+    },
+    {
+     "t": "Probar un reel con desconocidos",
+     "prompt": "Subí este video como reel de prueba, para que primero lo vean los que no me siguen: [ARCHIVO]. No lo compartas con mis seguidores hasta que yo te diga."
+    },
+    {
+     "t": "Del comentario al DM",
+     "prompt": "Creá una automatización: cuando alguien comente \"[PALABRA]\" en [PUBLICACIÓN], mandale por privado este mensaje con este link: [MENSAJE Y LINK]. Mostrame cómo queda antes de activarla."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "Plan gratis",
+     "2 cuentas conectadas y 20 publicaciones por mes"
+    ],
+    [
+     "Planes pagos",
+     "Desde 29 dólares por mes, con publicaciones sin límite"
+    ],
+    [
+     "Precios",
+     "Vistos el 26/12/2026 en postzen.dev: pueden cambiar"
+    ]
+   ],
+   "tips": [
+    [
+     "Primero leer, después publicar.",
+     "Arrancá con pedidos que no cambian nada en tu cuenta."
+    ],
+    [
+     "Los reels de prueba dependen de Instagram.",
+     "No todas las cuentas los tienen habilitados."
+    ],
+    [
+     "Hay otros conectores.",
+     "Upload-Post, HeyMark y ReelDrop ofrecen algo parecido. Compará precios antes de pagar."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-26"
+}
