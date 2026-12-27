@@ -1,0 +1,132 @@
+{
+ "slug": "claude-meetings",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Meetings: sumá a Claude a tus reuniones",
+ "resaltar": "a tus reuniones",
+ "bajada": "El link oficial, cómo activarlo, qué pedirle durante la llamada y qué hacer si tu plan no lo tiene.",
+ "puntos": [
+  "El link oficial y los pasos",
+  "6 pedidos para copiar",
+  "La alternativa para Pro y Max"
+ ],
+ "archivo": "E:/reels/EST-0175/lead-magnet/claude-meetings.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0175/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "REUNION",
+ "contenido": {
+  "slug": "claude-meetings",
+  "carpeta": "E:/reels/EST-0175/lead-magnet",
+  "p1": {
+   "h2": "Cómo sumarlo, <em>paso a paso</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Toma notas",
+     "p": "Transcripción, resumen y tareas, sin que nadie escriba."
+    },
+    {
+     "k": "2",
+     "t": "Contesta",
+     "p": "Le preguntás en voz alta o por el chat y responde por escrito."
+    },
+    {
+     "k": "3",
+     "t": "Construye",
+     "p": "Arma documentos y pizarras mientras ustedes hablan."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revisá tu plan",
+     "p": "Está en beta para los planes <b>Team y Enterprise</b>. En Gratis, Pro y Max todavía no: para esos planes tenés el <b>pedido 6</b>.",
+     "ok": "sabés qué camino te toca"
+    },
+    {
+     "t": "Que esté activado",
+     "p": "En Team viene encendido. En Enterprise lo enciende un dueño de la organización, en <b>Organization settings › Products › Claude Meetings</b>.",
+     "ok": "ves Meetings dentro de Claude"
+    },
+    {
+     "t": "Conectá tu calendario",
+     "p": "Abrí <b>Meetings</b> en Claude y conectá Google Calendar. Un dueño de la organización tiene que haberlo habilitado antes.",
+     "ok": "aparecen tus próximas reuniones"
+    },
+    {
+     "t": "Sumá a Claude",
+     "p": "Elegí la reunión y tocá <b>Add Claude</b>. Para que entre solo: <b>Settings › Capabilities › Meetings › Auto-join</b>.",
+     "ok": "Claude aparece como un participante más"
+    },
+    {
+     "t": "Hablale",
+     "p": "Decí \"Claude\" y tu pedido, o escribilo en el chat de la reunión.",
+     "ok": "te contesta en el chat"
+    },
+    {
+     "t": "Abrí la página de la reunión",
+     "p": "Al terminar quedan ahí las notas, las tareas, la transcripción y todo lo que armó.",
+     "ok": "tenés el trabajo hecho"
+    }
+   ],
+   "aviso": "<b>Avisá antes:</b> todos tienen que estar de acuerdo con que se transcriba. Guarda la transcripción, no el audio. Por ahora funciona solo con Google Meet, y si hay invitados de afuera, Claude toma notas pero no contesta en el chat."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Los primeros cuatro son para decirlos en la llamada.",
+   "pasos": [
+    {
+     "t": "Armar el plan en vivo",
+     "prompt": "Claude, armá un documento con el plan que estamos discutiendo: objetivo, tareas, responsable y fecha de cada una. Lo que no esté definido, marcalo como pendiente."
+    },
+    {
+     "t": "Dibujar los tiempos",
+     "prompt": "Claude, hacé una pizarra con la línea de tiempo de lo que acabamos de acordar."
+    },
+    {
+     "t": "Buscar un dato",
+     "prompt": "Claude, buscá en [HERRAMIENTA CONECTADA] cuánto [DATO QUE NECESITÁS] y ponelo en el chat."
+    },
+    {
+     "t": "Cerrar la reunión",
+     "prompt": "Claude, antes de cortar: resumí qué decidimos, qué quedó abierto y qué le toca a cada uno."
+    },
+    {
+     "t": "Después: la propuesta",
+     "prompt": "Tomá las notas de la reunión con [CLIENTE] y armame una propuesta: qué necesita, qué le ofrecemos, pasos, plazos y precio [PRECIO]. No agregues nada que no se haya hablado: si falta un dato, preguntame."
+    },
+    {
+     "t": "Si tenés Pro o Max",
+     "prompt": "Te pego la transcripción de una reunión. Dame: 1) un resumen de cinco líneas, 2) las decisiones, 3) una tabla con tarea, responsable y fecha, 4) las preguntas que quedaron sin responder y 5) el mail de seguimiento listo para mandar. No inventes datos.\n\n[PEGÁ LA TRANSCRIPCIÓN]"
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "Notas y transcripción",
+     "Sin costo extra durante la beta, en Team y Enterprise"
+    ],
+    [
+     "Documentos y pizarras",
+     "Sin costo extra hasta el 10/02/2027"
+    ],
+    [
+     "Información oficial",
+     "<a href=\"https://claude.com/resources/articles/claude-meetings\">Anuncio de Anthropic</a> y <a href=\"https://support.claude.com/en/articles/18325154\">centro de ayuda</a>, vistos el 27/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá con una reunión interna.",
+     "Probalo con tu equipo antes de llevarlo a un cliente."
+    ],
+    [
+     "Podés frenarlo.",
+     "Pedile que deje de escuchar o sacalo desde la página de la reunión."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-27"
+}

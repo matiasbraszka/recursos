@@ -1,0 +1,127 @@
+{
+ "slug": "muse-conectar-instagram",
+ "tipo": "Guía gratis",
+ "titulo": "Conectá Muse a tu Instagram, paso a paso",
+ "resaltar": "paso a paso",
+ "bajada": "Las dos conexiones que hacen falta, los permisos que conviene dejar y 7 pedidos para copiar.",
+ "puntos": [
+  "Los 6 pasos para conectarlo",
+  "Qué permisos dejar en \"preguntar\"",
+  "7 pedidos listos para copiar"
+ ],
+ "archivo": "E:/reels/EST-0168/lead-magnet/muse-instagram.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0168/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "CONECTAR",
+ "contenido": {
+  "slug": "muse-conectar-instagram",
+  "carpeta": "E:/reels/EST-0168/lead-magnet",
+  "p1": {
+   "h2": "Son <em>dos conexiones</em>, no una",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Instagram",
+     "p": "Tu perfil, tus publicaciones, tus números y tus comentarios."
+    },
+    {
+     "k": "2",
+     "t": "Instagram Messages",
+     "p": "Tus mensajes privados y las solicitudes. Si no la conectás aparte, Muse no ve tu bandeja."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Entrá a Muse",
+     "p": "Abrí <a href=\"https://muse.ai\">muse.ai</a> e iniciá sesión con la cuenta de Meta donde está vinculado tu Instagram. Si entrás con otra, tu cuenta no aparece.",
+     "ok": "estás dentro del chat de Muse"
+    },
+    {
+     "t": "Abrí los conectores",
+     "p": "En el menú de la barra lateral: <b>Settings › Connectors</b>.",
+     "ok": "ves la lista de conectores"
+    },
+    {
+     "t": "Conectá Instagram",
+     "p": "Buscá \"Instagram\" y tocá <b>Connect</b>. Si dice <b>View</b>, ya estaba conectado.",
+     "ok": "pasa a la lista de conectados"
+    },
+    {
+     "t": "Confirmá que sea tu cuenta",
+     "p": "Meta te muestra tu @usuario. Miralo bien antes de aceptar, sobre todo si manejás más de una cuenta.",
+     "ok": "el @usuario es el correcto"
+    },
+    {
+     "t": "Conectá los mensajes",
+     "p": "Repetí la búsqueda con <b>Instagram Messages</b> y tocá <b>Connect</b>.",
+     "ok": "tenés las dos conexiones"
+    },
+    {
+     "t": "Revisá los permisos",
+     "p": "Entrá a <b>View</b> en cada una. Dejá la lectura permitida y todo lo que publica, responde o envía en <b>Ask</b>, para que siempre te pregunte.",
+     "ok": "nada sale sin tu aprobación"
+    }
+   ],
+   "aviso": "<b>Tené en cuenta:</b> al conectar los mensajes, Muse puede leer conversaciones con personas que no eligieron usarlo. Y no automatiza los mensajes al cien por ciento: prepara borradores y vos aprobás. Los nombres de los menús son los del 27/12/2026 y pueden cambiar."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Usalos en este orden y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Ver qué cuenta usa",
+     "prompt": "Decime qué cuentas de Instagram tenés conectadas y cuál vas a usar por defecto. Mostrame solo los @usuarios. No publiques ni mandes nada."
+    },
+    {
+     "t": "Comprobar que lee bien",
+     "prompt": "Leé la cuenta @TU_CUENTA y decime: cuántos seguidores tengo, mis últimas 5 publicaciones con su fecha y cuál anduvo mejor que mi promedio. Solo lectura."
+    },
+    {
+     "t": "Contarle de tu negocio",
+     "prompt": "Guardá esto para todo lo que hagamos con mi Instagram. Vendo [QUÉ VENDÉS]. Le hablo a [CLIENTE IDEAL]. Mi objetivo es [MÁS ALCANCE, MÁS CONSULTAS O MÁS VENTAS]. Hablo así: [TU FORMA DE HABLAR]. Repetime con tus palabras lo que entendiste."
+    },
+    {
+     "t": "Armar tu panel",
+     "prompt": "Armame un panel privado con los datos reales de @TU_CUENTA. Quiero ver: visitas, seguidores nuevos e interacciones de los últimos 7, 30 y 90 días; mis publicaciones ordenadas por visitas; y las que superaron el doble de mi promedio, con una explicación de por qué. Al final, tres cosas para repetir y una para dejar de hacer. Si un dato no está disponible, escribí \"sin dato\": no lo inventes."
+    },
+    {
+     "t": "Mirar a tu competencia",
+     "prompt": "Analizá estas cuentas públicas: [@CUENTA1, @CUENTA2, @CUENTA3]. Mostrame sus videos que más se destacaron frente al resto de esa misma cuenta y pasame 5 ideas adaptadas a mi negocio. Tomá la idea, no copies el texto."
+    },
+    {
+     "t": "Guardar ideas",
+     "prompt": "Te paso un video que me gustó: [LINK]. Guardalo en mi biblioteca con el tema, el gancho y por qué funciona. Después proponeme cómo haría yo ese video para mi público."
+    },
+    {
+     "t": "Ordenar comentarios y mensajes",
+     "prompt": "Mostrame los comentarios y mensajes que tengo sin responder, del más importante al menos importante. Escribime un borrador para cada uno. No mandes nada hasta que yo te diga \"dale\"."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Muse",
+     "Gratis, con tu cuenta de Meta"
+    ],
+    [
+     "Tu Instagram",
+     "Vinculado a esa misma cuenta"
+    ]
+   ],
+   "tips": [
+    [
+     "Un panel por vez.",
+     "Pedí el segundo en un chat nuevo: sale más prolijo."
+    ],
+    [
+     "Compará un número.",
+     "Antes de confiar en el panel, fijate que un dato coincida con el de Instagram."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-27"
+}

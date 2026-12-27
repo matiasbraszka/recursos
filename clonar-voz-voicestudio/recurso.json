@@ -1,0 +1,124 @@
+{
+ "slug": "clonar-voz-voicestudio",
+ "tipo": "Guía gratis",
+ "titulo": "Cloná tu voz gratis con VoiceStudio",
+ "resaltar": "gratis",
+ "bajada": "Cómo instalarlo, clonar tu propia voz y manejarlo desde Claude Code.",
+ "puntos": [
+  "El link y la instalación",
+  "Cómo grabar una buena muestra",
+  "5 pedidos para Claude Code"
+ ],
+ "archivo": "E:/reels/EST-0164/lead-magnet/clonar-voz.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0164/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "ECO",
+ "contenido": {
+  "slug": "clonar-voz-voicestudio",
+  "carpeta": "E:/reels/EST-0164/lead-magnet",
+  "p1": {
+   "h2": "Cómo instalarlo <em>y usarlo</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Clona tu voz",
+     "p": "Le das una grabación tuya y después lee cualquier texto con esa voz."
+    },
+    {
+     "k": "2",
+     "t": "Crea voces nuevas",
+     "p": "Describís cómo querés que suene y la arma."
+    },
+    {
+     "k": "3",
+     "t": "Habla otros idiomas",
+     "p": "También traduce y dobla videos."
+    },
+    {
+     "k": "4",
+     "t": "Trabaja con Claude Code",
+     "p": "Claude le pasa los textos y te devuelve los audios."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fijate si tu compu sirve",
+     "p": "Windows 10 u 11, o Mac con chip Apple y macOS 13.3 o más nuevo. Necesitás unos <b>10 GB libres</b>. Funciona sin placa de video, pero más lento.",
+     "ok": "cumplís los requisitos"
+    },
+    {
+     "t": "Instalalo",
+     "p": "Bajá el instalador de la <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\">página oficial</a>, o pegá el <b>pedido 1</b> en Claude Code y lo instala por vos.",
+     "ok": "VoiceStudio abre"
+    },
+    {
+     "t": "Grabá tu muestra",
+     "p": "Hablá natural, en un lugar silencioso, sin música ni eco. Una grabación corta y limpia funciona mejor que una larga con ruido.",
+     "ok": "se escucha solo tu voz"
+    },
+    {
+     "t": "Cloná tu voz",
+     "p": "Abrí <b>Voice cloning</b>, cargá la grabación, escribí un texto y generá. La primera vez te pide permiso para bajar el modelo, que pesa unos 2,3 GB.",
+     "ok": "escuchás tu voz leyendo ese texto"
+    },
+    {
+     "t": "Conectalo a Claude Code",
+     "p": "Con VoiceStudio abierto, usá el <b>pedido 2</b>. También podés copiar la conexión desde la sección <b>Integrations</b> de la aplicación.",
+     "ok": "Claude ve tus voces"
+    }
+   ],
+   "aviso": "<b>Ojo con la licencia:</b> el programa es gratis, pero el modelo de voz que trae por defecto no permite uso comercial. Si vas a usar los audios para vender, elegí otro en Model Manager y revisá su licencia. Y cloná solo tu voz, o la de alguien que te dio permiso."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalarlo con Claude Code",
+     "prompt": "Instalá la aplicación VoiceStudio en esta computadora y comprobá que funcione, siguiendo https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md\n\nExplicame cada paso en español. Antes de bajar un modelo de voz, decime cuánto pesa y si su licencia permite uso comercial."
+    },
+    {
+     "t": "Conectarlo a Claude Code",
+     "prompt": "VoiceStudio ya está abierto en mi computadora. Conectalo como servidor MCP usando http://localhost:3900/mcp/ y confirmame que podés ver mis voces."
+    },
+    {
+     "t": "Crear tu voz",
+     "prompt": "Usá VoiceStudio para crear una voz nueva con esta grabación mía: [RUTA DEL ARCHIVO]. Llamala \"Mi voz\" y generá una frase de prueba en español."
+    },
+    {
+     "t": "Generar una locución",
+     "prompt": "Usá VoiceStudio con \"Mi voz\" y pasá a audio este texto, en español y con pausas naturales entre párrafos: [TU TEXTO]"
+    },
+    {
+     "t": "Hacer varias de una vez",
+     "prompt": "En la carpeta [CARPETA] tengo un archivo de texto por video. Generá un audio de cada uno con \"Mi voz\", con el mismo nombre que el texto, y avisame si alguno salió mal."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "VoiceStudio",
+     "Gratis y de código abierto. Corre en tu compu, sin créditos"
+    ],
+    [
+     "Claude Code",
+     "Lo usás con tu cuenta de Claude. Para clonar tu voz desde la aplicación no hace falta"
+    ]
+   ],
+   "tips": [
+    [
+     "Escribí como hablás.",
+     "Frases cortas y puntuación clara: la voz sigue los signos."
+    ],
+    [
+     "Avisá que es IA.",
+     "Instagram pide marcar el audio realista hecho con IA."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-27"
+}
