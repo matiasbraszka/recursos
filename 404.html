@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Recurso · Matías Braszka</title>
+<!-- Puente con Ritmo: si acá no hay nada en esta dirección, se muestra el regalo de Ritmo que tenga ese nombre. No toca lo que ya está publicado.
+     Va como 404.html en la raíz del sitio, junto con ritmo.json. El original está en ecosistema-korex/app-ritmo/scripts/puente-404.html. -->
+<style>html,body{margin:0;height:100%;font:400 18px/1.5 system-ui,sans-serif;color:#14203a}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}p{max-width:30ch;margin:0 auto;padding:30vh 20px 0;text-align:center}</style></head>
+<body><p id="no" hidden>Este recurso ya no está disponible.</p>
+<script>
+(function () {
+  var ritmo = "https://ritmo-production-03b59cfa.up.railway.app", no = document.getElementById("no");
+  var r = decodeURIComponent(location.pathname).replace(/^\/+|\/+$/g, "").toLowerCase(), d = location.hostname;
+  function falta() { no.hidden = false; }
+  if (!/^[a-z0-9][a-z0-9._-]{0,60}$/.test(r)) return falta();
+  fetch(ritmo + "/api/sitio?d=" + d + "&r=" + encodeURIComponent(r)).then(function (x) { return x.json(); }).then(function (x) {
+    if (!x.titulo) return falta();
+    document.title = x.titulo;
+    var f = document.createElement("iframe"); f.title = x.titulo; f.allow = "clipboard-write";
+    f.src = ritmo + "/g/sitio/" + d + "/" + encodeURIComponent(r) + location.search; document.body.appendChild(f);
+  }).catch(falta);
+})();
+</script></body></html>
