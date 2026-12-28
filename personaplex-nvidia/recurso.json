@@ -1,0 +1,118 @@
+{
+ "slug": "personaplex-nvidia",
+ "tipo": "Guía gratis",
+ "titulo": "PersonaPlex, la IA de voz de NVIDIA: link y guía",
+ "resaltar": "link y guía",
+ "bajada": "El link oficial, qué computadora necesitás, los roles para probarla y cómo practicar en español.",
+ "puntos": [
+  "Los links oficiales",
+  "Dos roles listos para usar",
+  "La alternativa en español, sin instalar"
+ ],
+ "archivo": "E:/reels/EST-0223/lead-magnet/personaplex.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0223/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "ENTREVISTA",
+ "contenido": {
+  "slug": "personaplex-nvidia",
+  "carpeta": "E:/reels/EST-0223/lead-magnet",
+  "p1": {
+   "h2": "Probala, <em>de menos a más</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Escucha mientras habla",
+     "p": "La podés interrumpir en medio de una frase, como a una persona."
+    },
+    {
+     "k": "2",
+     "t": "Tiene un rol",
+     "p": "Se lo escribís: entrevistadora, cliente, recepcionista."
+    },
+    {
+     "k": "3",
+     "t": "Tiene voz",
+     "p": "Trae 18 voces y también acepta una muestra de audio."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Escuchá las demostraciones",
+     "p": "En la <a href=\"https://research.nvidia.com/labs/adlr/personaplex/\">página de NVIDIA</a> hay conversaciones reales. No hace falta instalar nada.",
+     "ok": "sabés si te sirve"
+    },
+    {
+     "t": "Fijate si tu compu alcanza",
+     "p": "Es un modelo pesado: está pensado para una placa NVIDIA de gama alta, con unos 24 GB de memoria. Usá el <b>pedido 1</b> para revisarlo.",
+     "ok": "Claude Code te dice sí o no"
+    },
+    {
+     "t": "Instalala",
+     "p": "Con el <b>pedido 2</b>. Tenés que aceptar la licencia en <a href=\"https://huggingface.co/nvidia/personaplex-7b-v1\">Hugging Face</a> con una cuenta gratis.",
+     "ok": "se abre una página en tu navegador"
+    },
+    {
+     "t": "Cargá un rol y hablale",
+     "p": "Pegá uno de los roles de abajo, elegí una voz y usá auriculares para que no se escuche a sí misma.",
+     "ok": "te contesta sin esperar turnos"
+    }
+   ],
+   "aviso": "<b>Por ahora conversa solo en inglés</b> y recuerda más o menos los últimos dos minutos y medio de charla. Si querés practicar en español, usá el <b>pedido 5</b> en el modo voz de ChatGPT o de Claude: no es lo mismo, pero sirve hoy."
+  },
+  "p2": {
+   "h1": "Pedidos y roles <em>para copiar</em>",
+   "sub": "Los roles van en inglés, porque es el idioma que entiende.",
+   "pasos": [
+    {
+     "t": "Ver si mi compu sirve",
+     "prompt": "Quiero instalar PersonaPlex de NVIDIA (https://github.com/NVIDIA/personaplex). Antes de instalar nada, revisá mi computadora: sistema, placa de video, memoria de la placa y espacio libre. Decime si puede correrlo bien, si conviene usar la opción --cpu-offload o si no vale la pena."
+    },
+    {
+     "t": "Instalarlo",
+     "prompt": "Mi computadora sirve. Instalá PersonaPlex siguiendo su README oficial. Avisame cuándo tengo que aceptar la licencia en Hugging Face y cómo cargar mi clave sin pegarla en el chat. Al final, abrí la página local para que lo pruebe."
+    },
+    {
+     "t": "Rol: entrevista de trabajo",
+     "prompt": "You work for [COMPANY] which is a [TYPE OF COMPANY] and your name is Laura Smith. You are a human resources manager interviewing a candidate for the position of [ROLE]. Information: Ask one question at a time. Ask for concrete examples. Be polite but demanding."
+    },
+    {
+     "t": "Rol: cliente difícil",
+     "prompt": "You enjoy having a good conversation. You are Mark, the owner of a small company. You are interested in [PRODUCT] but you think it is too expensive and you have been disappointed before. Ask hard questions before accepting anything."
+    },
+    {
+     "t": "Practicar en español, sin instalar nada",
+     "prompt": "Hacé de gerente de recursos humanos y entrevistame para el puesto de [PUESTO] en [TIPO DE EMPRESA]. Hacé una pregunta por vez y esperá mi respuesta. Pedime ejemplos concretos. Después de seis preguntas, cortá y decime qué respondí bien, qué sonó flojo y cómo mejorarías mis dos peores respuestas."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "PersonaPlex",
+     "Gratis y de código abierto"
+    ],
+    [
+     "La computadora",
+     "Una placa potente, o alquilar una por hora"
+    ],
+    [
+     "Información",
+     "<a href=\"https://github.com/NVIDIA/personaplex\">Repositorio de NVIDIA</a>, visto el 28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Pedile de a una pregunta.",
+     "Si el rol es muy largo, se pierde."
+    ],
+    [
+     "No clones voces ajenas.",
+     "Usá la tuya o las que trae."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

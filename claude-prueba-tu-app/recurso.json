@@ -1,0 +1,127 @@
+{
+ "slug": "claude-prueba-tu-app",
+ "tipo": "Guía gratis",
+ "titulo": "Claude prueba tu app en 20 celulares: cómo instalarlo",
+ "resaltar": "cómo instalarlo",
+ "bajada": "El link oficial, los pasos para arrancar con la demo y los pedidos para probar tu propia app.",
+ "puntos": [
+  "El link y la instalación",
+  "5 pedidos para copiar",
+  "Cuánto gasta de verdad"
+ ],
+ "archivo": "E:/reels/EST-0241/lead-magnet/claude-prueba-tu-app.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0241/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "CELULARES",
+ "contenido": {
+  "slug": "claude-prueba-tu-app",
+  "carpeta": "E:/reels/EST-0241/lead-magnet",
+  "p1": {
+   "h2": "De cero a <em>tu primer reporte</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Celulares virtuales",
+     "p": "Hasta 20 a la vez, entre Android y iPhone. Corren en GitHub, no en tu compu."
+    },
+    {
+     "k": "2",
+     "t": "Usuarios distintos",
+     "p": "Cada uno tiene su idioma, su tamaño de letra y su forma de usar la app."
+    },
+    {
+     "k": "3",
+     "t": "Reportes con capturas",
+     "p": "Te dice qué falló, en qué pantalla y cómo repetirlo."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Prepará lo que hace falta",
+     "p": "Una cuenta de GitHub, Claude Code y el código de tu app en un repositorio.",
+     "ok": "tenés las tres cosas"
+    },
+    {
+     "t": "Instalá el plugin",
+     "p": "Pegá las dos líneas del <b>pedido 1</b> en Claude Code.",
+     "ok": "aparece como instalado"
+    },
+    {
+     "t": "Hacé primero la demo",
+     "p": "Con el <b>pedido 2</b>. Prueba una app de ejemplo que trae errores puestos a propósito. Tarda unos 20 minutos.",
+     "ok": "recibís el primer resumen"
+    },
+    {
+     "t": "Probá tu app con pocos celulares",
+     "p": "Con el <b>pedido 3</b>. Arrancá con 4: si los reportes te sirven, subís a 20.",
+     "ok": "ves errores de tu app"
+    },
+    {
+     "t": "Ordená lo que encontró",
+     "p": "Con el <b>pedido 5</b>. Un reporte puede estar equivocado: confirmalo antes de arreglar.",
+     "ok": "sabés qué arreglar primero"
+    }
+   ],
+   "aviso": "<b>Antes de usar tu código:</b> los celulares son gratis solo si el repositorio es público, y ahí cualquiera puede ver lo que subas. En uno privado, GitHub cobra los minutos. No reemplaza las pruebas de pagos, ingreso ni seguridad."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalar el plugin",
+     "prompt": "/plugin marketplace add pierridotite/mobile-agent-testers\n/plugin install mobile-agent-testers@mobile-agent-testers"
+    },
+    {
+     "t": "Prepararlo y hacer la demo",
+     "prompt": "Quiero usar mobile-agent-testers (https://github.com/pierridotite/mobile-agent-testers). Ayudame a crear mi repositorio público a partir de su plantilla, configurar las claves y correr primero la demo, que usa 4 celulares. Explicame cada paso en español y esperá mi OK antes de crear algo en mi cuenta de GitHub."
+    },
+    {
+     "t": "Probar mi app",
+     "prompt": "La demo funcionó. Ahora quiero probar mi app. El repositorio es [USUARIO/APP] y el identificador es [com.miempresa.app]. Empezá con 2 celulares Android y 2 iPhone, elegí perfiles bien distintos y decime cuánto uso de mi plan calculás antes de arrancar."
+    },
+    {
+     "t": "Probar una sola función",
+     "prompt": "Quiero que todos los celulares prueben solo esto: [POR EJEMPLO: CREAR UNA CUENTA Y HACER UN PEDIDO]. Escribí la consigna, mostrámela y corré la prueba cuando te diga que sí."
+    },
+    {
+     "t": "Ordenar los reportes",
+     "prompt": "Leé los reportes de la última corrida. Juntá los repetidos, separá los errores reales de los que pueden ser del entorno de prueba y ordenalos por cuánto le complican la vida al usuario. Pasame los 5 primeros con su captura."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "El plugin",
+     "Gratis y de código abierto"
+    ],
+    [
+     "Los celulares",
+     "Gratis en GitHub con repositorio público"
+    ],
+    [
+     "Claude",
+     "Usa tu plan. Con API, el autor midió unos US$ 0,27 por celular"
+    ],
+    [
+     "Información",
+     "<a href=\"https://github.com/pierridotite/mobile-agent-testers\">Repositorio oficial</a>, visto el 28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Una versión terminada.",
+     "Probá una compilación lista para usuarios, no una a medio hacer."
+    ],
+    [
+     "Sin datos reales.",
+     "Usá cuentas de prueba, nunca datos de clientes."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

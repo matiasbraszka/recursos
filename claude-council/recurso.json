@@ -1,0 +1,124 @@
+{
+ "slug": "claude-council",
+ "tipo": "Guía gratis",
+ "titulo": "Claude Council: cinco asesores para tus decisiones",
+ "resaltar": "para tus decisiones",
+ "bajada": "El link de la skill, cómo instalarla y qué preguntarle antes de decidir algo importante.",
+ "puntos": [
+  "El link y la instalación",
+  "Los cinco asesores, explicados",
+  "Un pedido para usarla sin instalar nada"
+ ],
+ "archivo": "E:/reels/EST-0028/lead-magnet/claude-council.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0028/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "CONSEJO",
+ "contenido": {
+  "slug": "claude-council",
+  "carpeta": "E:/reels/EST-0028/lead-magnet",
+  "p1": {
+   "h2": "Cómo usarla <em>paso a paso</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "El que lleva la contra",
+     "p": "Busca lo que puede hacer fracasar tu idea."
+    },
+    {
+     "k": "2",
+     "t": "El de primeros principios",
+     "p": "Te pregunta qué estás tratando de resolver."
+    },
+    {
+     "k": "3",
+     "t": "El expansionista",
+     "p": "Muestra la oportunidad que no ves."
+    },
+    {
+     "k": "4",
+     "t": "El de afuera",
+     "p": "No conoce tu contexto: nota lo obvio."
+    },
+    {
+     "k": "5",
+     "t": "El ejecutor",
+     "p": "Solo le importa el próximo paso."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Instalala",
+     "p": "Pegá el <b>pedido 1</b> en Claude Code o en Claude Cowork.",
+     "ok": "Claude confirma que quedó instalada"
+    },
+    {
+     "t": "Elegí una decisión de verdad",
+     "p": "Sirve cuando hay dudas y equivocarse sale caro. Para un dato puntual o escribir un texto, no hace falta.",
+     "ok": "tenés una pregunta concreta"
+    },
+    {
+     "t": "Dale números",
+     "p": "Cuánto cuesta, cuánto tiempo tenés, qué pasa si sale mal. Sin eso, los cinco opinan en el aire.",
+     "ok": "tu pedido tiene datos"
+    },
+    {
+     "t": "Leé en qué no coinciden",
+     "p": "Los asesores se revisan entre ellos y un presidente arma el veredicto. Lo más útil suele estar en el desacuerdo.",
+     "ok": "tenés una recomendación y un próximo paso"
+    }
+   ],
+   "aviso": "<b>Los cinco son Claude:</b> cambian de mirada, pero comparten los mismos límites. Sirve para pensar mejor, no para pasarle la decisión. En temas legales, médicos o de inversión, hablá con un profesional."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalarlo",
+     "prompt": "Instalá esta skill de Claude: https://github.com/aiwithremy/claude-skills-llm-council\n\nEl archivo es SKILL.md. Primero contame en simple qué hace. Si necesitás algo de mí, guiame paso a paso."
+    },
+    {
+     "t": "Contratar o no",
+     "prompt": "Consultá al consejo: ¿contrato a una persona para [PUESTO]? Hoy esa tarea me lleva [HORAS] por semana, puedo pagar [MONTO] por mes y mi peor mes facturó [MONTO]. Contestame en español."
+    },
+    {
+     "t": "Elegir en qué enfocarme",
+     "prompt": "Consultá al consejo: tengo estas tres opciones para los próximos 90 días: [A], [B] y [C]. Mi objetivo es [OBJETIVO] y tengo [HORAS] por semana. ¿En cuál me concentro? Contestame en español."
+    },
+    {
+     "t": "Poner a prueba un precio",
+     "prompt": "Consultá al consejo: quiero pasar [PRODUCTO O SERVICIO] de [PRECIO ACTUAL] a [PRECIO NUEVO]. Le vendo a [CLIENTE] y hoy cierro [CUÁNTOS] por mes. ¿Qué puede salir mal y cómo lo pruebo sin arriesgar todo? Contestame en español."
+    },
+    {
+     "t": "Si no podés instalarla",
+     "prompt": "Quiero que analices una decisión desde cinco miradas, por separado y sin suavizar:\n1. El que lleva la contra: qué puede hacer que esto fracase.\n2. Primeros principios: qué problema estoy tratando de resolver en realidad.\n3. El expansionista: qué oportunidad no estoy viendo.\n4. El de afuera: qué te llama la atención si no sabés nada de mi negocio.\n5. El ejecutor: cuál es el primer paso concreto.\n\nDespués marcá en qué coinciden y en qué no, y cerrá con una sola recomendación y un próximo paso.\n\nMi decisión: [CONTÁ LA SITUACIÓN CON NÚMEROS]"
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "La skill",
+     "Gratis. La creó Ole Lehmann, sobre una idea de Andrej Karpathy"
+    ],
+    [
+     "Claude",
+     "La usás con tu cuenta. Trabajan varios agentes: gasta más que una pregunta común"
+    ]
+   ],
+   "tips": [
+    [
+     "No le digas qué querés oír.",
+     "Contá la situación sin adelantar tu opinión."
+    ],
+    [
+     "Guardá el veredicto.",
+     "Releelo a los 30 días y fijate quién tenía razón."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

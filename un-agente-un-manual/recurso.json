@@ -1,0 +1,124 @@
+{
+ "slug": "un-agente-un-manual",
+ "tipo": "Guía gratis",
+ "titulo": "Delegá en un solo agente: el manual y los prompts",
+ "resaltar": "el manual y los prompts",
+ "bajada": "Los tres pasos para que Claude o ChatGPT haga una tarea tuya de punta a punta, con los prompts listos.",
+ "puntos": [
+  "Los 3 prompts del reel, más 2 extra",
+  "Un manual en blanco para completar",
+  "Con qué tarea conviene empezar"
+ ],
+ "archivo": "E:/reels/EST-0242/lead-magnet/un-agente-un-manual.zip",
+ "boton": "Descargar prompts y manual",
+ "portada": "E:/reels/EST-0242/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "MANUAL",
+ "contenido": {
+  "slug": "un-agente-un-manual",
+  "carpeta": "E:/reels/EST-0242/lead-magnet",
+  "p1": {
+   "h2": "Delegá tu <em>primera tarea</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "La entrevista",
+     "p": "La IA te pregunta hasta entender cómo hacés la tarea y escribe el manual."
+    },
+    {
+     "k": "2",
+     "t": "La caja de herramientas",
+     "p": "Tus plantillas y ejemplos aprobados, atados al manual."
+    },
+    {
+     "k": "3",
+     "t": "La prueba",
+     "p": "Una lista de qué significa terminado, para que se revise sola."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Elegí una tarea chica y repetida",
+     "p": "Algo que hacés todas las semanas y siempre parecido: un informe, responder consultas, preparar una reunión.",
+     "ok": "tenés una sola tarea"
+    },
+    {
+     "t": "Dejá que te entreviste",
+     "p": "Con el <b>prompt 1</b>. Contestá hablando: sale más completo que escribiendo.",
+     "ok": "te dice que está listo para el manual"
+    },
+    {
+     "t": "Convertilo en manual",
+     "p": "Con el <b>prompt 2</b>. Leelo entero y corregí lo que no sea así.",
+     "ok": "alguien nuevo podría seguirlo"
+    },
+    {
+     "t": "Sumá tus herramientas",
+     "p": "Con el <b>prompt 3</b>. Alcanza con dos o tres archivos buenos.",
+     "ok": "usa tus plantillas en vez de inventar"
+    },
+    {
+     "t": "Definí qué es terminado",
+     "p": "Con el <b>prompt 4</b>.",
+     "ok": "te entrega el trabajo con la lista tildada"
+    },
+    {
+     "t": "Corregí el manual, no el chat",
+     "p": "Cada error se arregla con el <b>prompt 5</b>. Así no vuelve a pasar.",
+     "ok": "la segunda vez sale mejor que la primera"
+    }
+   ],
+   "aviso": "<b>Dónde guardarlo:</b> en Claude Code, el manual y la caja quedan en una carpeta de tu compu. En la app de Claude o en ChatGPT, creá un proyecto para esa tarea y subí el manual ahí. No cargues contraseñas ni datos privados de tus clientes."
+  },
+  "p2": {
+   "h1": "Los prompts <em>para copiar</em>",
+   "sub": "Usalos en orden y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "La entrevista",
+     "prompt": "Quiero delegarte esta tarea: [TAREA, POR EJEMPLO: PREPARAR EL INFORME SEMANAL DE VENTAS].\n\nEntrevistame hasta que puedas hacerla sin mí. Preguntame de a una cosa por vez y esperá mi respuesta. Cubrí: qué la dispara, qué necesito para empezar, los pasos en orden, las decisiones que tomo en el camino, los errores más comunes, quién la recibe y cómo sé que quedó bien. Si algo de lo que digo es ambiguo, repreguntá.\n\nCuando no te queden dudas, decime \"listo para el manual\"."
+    },
+    {
+     "t": "Convertirla en manual",
+     "prompt": "Con todo lo que te conté, escribí el manual de esta tarea en un archivo que se llame MANUAL-[TAREA].md, con estas partes:\n1. Para qué sirve y cuándo se hace\n2. Qué hace falta para empezar\n3. Los pasos, en orden\n4. Reglas para decidir (si pasa esto, hacé esto otro)\n5. Lo que nunca hay que hacer\n6. Caja de herramientas (vacía por ahora)\n7. Terminado significa\n\nUsá mis palabras. No agregues pasos que yo no te haya dicho: si falta algo, marcalo como pendiente."
+    },
+    {
+     "t": "La caja de herramientas",
+     "prompt": "Armemos la caja de herramientas de este manual. Te paso lo que ya uso: [PLANTILLAS, DOCUMENTOS, EJEMPLOS APROBADOS]. Guardá cada cosa en una carpeta \"herramientas\" y sumá al manual una regla por archivo: cuándo se usa y para qué. Desde ahora, antes de crear algo nuevo, fijate si ya está en la caja. Y cuando yo apruebe algo que sirva para la próxima, preguntame si lo guardamos."
+    },
+    {
+     "t": "La prueba",
+     "prompt": "Escribí la parte \"Terminado significa\" del manual: entre 5 y 8 condiciones que se puedan contestar con sí o no. Por ejemplo: \"los totales coinciden con la planilla\". Antes de entregarme el trabajo, revisalo contra esa lista. Si algo no cumple, corregilo. Entregame el resultado con la lista tildada y avisame lo que no pudiste comprobar."
+    },
+    {
+     "t": "Cuando se equivoca",
+     "prompt": "Esto salió mal: [QUÉ PASÓ]. No lo corrijas solo en este chat. Decime qué parte del manual lo permitió, proponeme el cambio en una línea y, cuando te diga que sí, actualizá el manual y volvé a hacer la tarea desde ahí."
+    }
+   ],
+   "costo_titulo": "Lo que necesitás",
+   "costo": [
+    [
+     "Claude o ChatGPT",
+     "Con la cuenta que ya usás"
+    ],
+    [
+     "Tiempo",
+     "El que te lleve contar bien una tarea"
+    ]
+   ],
+   "tips": [
+    [
+     "Un manual por tarea.",
+     "Si el manual habla de dos cosas, partilo en dos."
+    ],
+    [
+     "Las primeras veces, mirá todo.",
+     "Soltala cuando salga bien varias veces seguidas."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

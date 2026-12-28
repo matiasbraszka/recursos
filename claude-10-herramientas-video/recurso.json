@@ -1,0 +1,157 @@
+{
+ "slug": "claude-10-herramientas-video",
+ "tipo": "Guía gratis",
+ "titulo": "10 herramientas para editar videos con Claude",
+ "resaltar": "editar videos con Claude",
+ "bajada": "Los 10 links, qué hace cada una, por cuál empezar y los pedidos para usarlas.",
+ "puntos": [
+  "Los 10 links, verificados",
+  "Por cuál conviene empezar",
+  "5 pedidos listos para copiar"
+ ],
+ "archivo": "E:/reels/EST-0238/lead-magnet/herramientas-video-claude.zip",
+ "boton": "Descargar links y pedidos",
+ "portada": "E:/reels/EST-0238/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "MONTAJE",
+ "contenido": {
+  "slug": "claude-10-herramientas-video",
+  "carpeta": "E:/reels/EST-0238/lead-magnet",
+  "p1": {
+   "h2": "Por dónde <em>empezar</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Video Use",
+     "p": "Saca errores, silencios y repeticiones, y pone subtítulos.<br><a href=\"https://github.com/browser-use/video-use\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "2",
+     "t": "yt-dlp",
+     "p": "Baja un video de referencia para que Claude lo estudie.<br><a href=\"https://github.com/yt-dlp/yt-dlp\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "3",
+     "t": "Reverse Engineer",
+     "p": "Analiza cortes y ritmo de un video. No hay una oficial con ese nombre: usá Claude Video.<br><a href=\"https://github.com/bradautomates/claude-video\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "4",
+     "t": "Add Zooms",
+     "p": "Acerca la imagen en la palabra que importa.<br><a href=\"https://github.com/louisedesadeleer/add-zooms\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "5",
+     "t": "B-roll Finder",
+     "p": "Busca la imagen de apoyo para cada frase.<br><a href=\"https://github.com/louisedesadeleer/b-roll-finder\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "6",
+     "t": "Remotion",
+     "p": "Animaciones y textos en movimiento, hechos con código.<br><a href=\"https://github.com/remotion-dev/skills\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "7",
+     "t": "GL Transitions",
+     "p": "Colección abierta de transiciones entre clips.<br><a href=\"https://github.com/gl-transitions/gl-transitions\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "8",
+     "t": "Color Grade AI",
+     "p": "Le da el mismo color a todos tus clips.<br><a href=\"https://github.com/isaacrowntree/color-grade-ai\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "9",
+     "t": "Suggest Sound Effects",
+     "p": "Efectos de sonido en el momento justo. Tampoco hay una oficial: usá LA SFX.<br><a href=\"https://github.com/latentastronaut/la-sfx-skill\">Abrir en GitHub</a>"
+    },
+    {
+     "k": "10",
+     "t": "Audacity MCP",
+     "p": "Limpia el ruido de fondo desde Audacity.<br><a href=\"https://github.com/xDarkzx/Audacity-MCP\">Abrir en GitHub</a>"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Instalá Claude Code",
+     "p": "Es donde funcionan casi todas. Audacity MCP usa la app de Claude para escritorio y Audacity 3.",
+     "ok": "podés escribirle a Claude Code"
+    },
+    {
+     "t": "Empezá solo con Video Use",
+     "p": "Ya corta, pone subtítulos y exporta. Pegá el <b>pedido 1</b> con su link. Para escuchar lo que decís, necesita una clave de ElevenLabs, que se paga por uso.",
+     "ok": "cortó tu primer video"
+    },
+    {
+     "t": "Trabajá sobre una copia",
+     "p": "Creá una carpeta \"videos\" y dejá ahí una copia, nunca el original.",
+     "ok": "tu grabación está a salvo"
+    },
+    {
+     "t": "Sumá una por vez",
+     "p": "Primero zooms, después imágenes de apoyo, después color y sonido. Si algo falla, sabés cuál fue.",
+     "ok": "cada una anda antes de pasar a la siguiente"
+    }
+   ],
+   "aviso": "<b>Para tener en cuenta:</b> son proyectos de distintos autores, así que leé qué hace cada uno antes de instalarlo. Bajá solo videos tuyos, con licencia libre o con permiso del dueño. Y Remotion es gratis para personas y equipos chicos: las empresas más grandes necesitan licencia."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude Code y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Instalar cualquiera",
+     "prompt": "Quiero instalar esta herramienta: [LINK]\n\nAntes de instalar, leé sus instrucciones y contame en simple: qué hace, qué se instala en mi compu, si pide alguna clave y si tiene costo. Avisame si ves algo raro. Esperá mi OK. Después instalala siguiendo solo la guía oficial y hacé una prueba corta."
+    },
+    {
+     "t": "El primer corte",
+     "prompt": "Usá Video Use con [VIDEO.mp4]. Trabajá sobre una copia. Sacá los errores, los silencios largos y las frases repetidas, sin cambiar lo que digo. Antes de exportar, mostrame qué vas a cortar."
+    },
+    {
+     "t": "Copiar un ritmo, no un video",
+     "prompt": "Analizá este video de referencia: [ARCHIVO O LINK]. Decime cada cuánto corta, cuándo acerca la imagen, cómo entran los textos y dónde hay sonido. Escribí esas reglas en un archivo ESTILO.md para aplicarlas a mis videos. No copies su música, sus imágenes ni sus textos."
+    },
+    {
+     "t": "Zooms y apoyo",
+     "prompt": "Con el video ya cortado, sumá zooms solo en las 5 palabras más importantes. Después proponeme una imagen de apoyo para cada idea, en una lista con el segundo exacto. No agregues nada hasta que la apruebe."
+    },
+    {
+     "t": "Terminación",
+     "prompt": "Emparejá el color de todos los clips, poné transiciones suaves solo cuando cambia el tema y sumá efectos de sonido más bajos que mi voz. Exportá en vertical, 1080 x 1920."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "Las herramientas",
+     "Se descargan gratis"
+    ],
+    [
+     "Claude Code",
+     "Necesita un plan pago de Claude"
+    ],
+    [
+     "ElevenLabs",
+     "Solo para Video Use, se paga por uso"
+    ],
+    [
+     "Revisado",
+     "28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "No necesitás las 10.",
+     "Con dos o tres bien usadas ya se nota la diferencia."
+    ],
+    [
+     "Las claves, al archivo.",
+     "Nunca las pegues en el chat ni las muestres en una captura."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

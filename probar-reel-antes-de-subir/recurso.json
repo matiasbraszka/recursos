@@ -1,0 +1,128 @@
+{
+ "slug": "probar-reel-antes-de-subir",
+ "tipo": "Guía gratis",
+ "titulo": "Probá tu reel antes de subirlo con Virality Predictor",
+ "resaltar": "antes de subirlo",
+ "bajada": "Cómo conectarlo a Claude, qué significa cada puntaje y cómo usarlo para elegir tu mejor gancho.",
+ "puntos": [
+  "El link y la conexión con Claude",
+  "Qué mide cada puntaje",
+  "5 pedidos para comparar ganchos"
+ ],
+ "archivo": "E:/reels/EST-0236/lead-magnet/probar-reel.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0236/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "PREDECIR",
+ "contenido": {
+  "slug": "probar-reel-antes-de-subir",
+  "carpeta": "E:/reels/EST-0236/lead-magnet",
+  "p1": {
+   "h2": "Cómo <em>usarlo</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "Puntaje general",
+     "p": "De 0 a 100: qué potencial le ve a tu clip."
+    },
+    {
+     "k": "2",
+     "t": "Puntaje del gancho",
+     "p": "Con cuánta fuerza llama la atención el comienzo."
+    },
+    {
+     "k": "3",
+     "t": "Retención",
+     "p": "Si sostiene la atención después de su mejor momento."
+    },
+    {
+     "k": "4",
+     "t": "Mapa del cerebro",
+     "p": "Una estimación de cómo responden la vista, el oído, la atención y el lenguaje."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Entrá a Higgsfield",
+     "p": "Creá tu cuenta y abrí <a href=\"https://higgsfield.ai/apps/virality-predictor\">Virality Predictor</a>. Está incluido en los planes pagos y no gasta créditos.",
+     "ok": "podés subir un clip"
+    },
+    {
+     "t": "Conectalo a Claude",
+     "p": "En la app: <b>Personalizar › Conectores</b> y agregás la dirección https://mcp.higgsfield.ai/mcp. En Claude Code, pegá el <b>pedido 1</b> en la terminal.",
+     "ok": "Claude ve Higgsfield"
+    },
+    {
+     "t": "Recortá los primeros 15 segundos",
+     "p": "Es el máximo que acepta, con hasta 200 MB. Mejor: ahí se decide si se quedan.",
+     "ok": "tenés un clip corto"
+    },
+    {
+     "t": "Prepará dos o tres ganchos",
+     "p": "El mismo reel con otro comienzo. Analizalos con el <b>pedido 3</b>.",
+     "ok": "tenés los puntajes lado a lado"
+    },
+    {
+     "t": "Anotá qué pasó de verdad",
+     "p": "Guardá el puntaje y, a la semana, las visitas. Con diez reels ya sabés si en tu cuenta acierta.",
+     "ok": "tenés tu propia tabla"
+    }
+   ],
+   "aviso": "<b>Es una estimación, no una promesa:</b> está en beta y no mide el cerebro de nadie, lo calcula un modelo. La propia herramienta aclara que el resultado real puede ser distinto. Usalo para comparar versiones tuyas, no para decidir si publicás."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "El primero va en la terminal. Los demás, en Claude.",
+   "pasos": [
+    {
+     "t": "Conectarlo a Claude Code",
+     "prompt": "claude mcp add --transport http higgsfield https://mcp.higgsfield.ai/mcp"
+    },
+    {
+     "t": "Analizar un gancho",
+     "prompt": "Usá Virality Predictor de Higgsfield con este clip: [VIDEO, HASTA 15 SEGUNDOS]. Pasame el puntaje general, el del gancho y el de retención. Después explicame en simple cuál es el punto más flojo y qué cambiarías primero."
+    },
+    {
+     "t": "Comparar versiones",
+     "prompt": "Te paso tres versiones del mismo gancho: [CLIP A], [CLIP B] y [CLIP C]. Analizá las tres y armame una tabla con los puntajes. Decime cuál usarías, por qué, y si la diferencia es grande o casi un empate."
+    },
+    {
+     "t": "Pasar el resultado a cambios",
+     "prompt": "Con ese resultado, proponeme tres arreglos concretos para el gancho: uno en lo que digo, uno en lo que se ve y uno en el sonido. Ordenalos del más fácil al más difícil."
+    },
+    {
+     "t": "Comparar con la realidad",
+     "prompt": "Estos son los puntajes que me dio antes de publicar y las visitas que tuve después: [LISTA]. ¿Coinciden? Decime si en mi cuenta el puntaje sirve para elegir o si conviene no hacerle caso."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "Virality Predictor",
+     "Incluido en los planes pagos de Higgsfield"
+    ],
+    [
+     "Claude",
+     "Lo usás con tu cuenta"
+    ],
+    [
+     "Información",
+     "<a href=\"https://higgsfield.ai/apps/virality-predictor\">Página oficial</a>, vista el 28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Cambiá una sola cosa.",
+     "Si cambiás todo, no sabés qué mejoró."
+    ],
+    [
+     "Una diferencia chica es un empate.",
+     "Elegí el que más se parezca a vos."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

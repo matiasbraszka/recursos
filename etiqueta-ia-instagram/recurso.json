@@ -1,0 +1,111 @@
+{
+ "slug": "etiqueta-ia-instagram",
+ "tipo": "Guía gratis",
+ "titulo": "Cómo avisar que usaste IA en Instagram sin perder alcance",
+ "resaltar": "sin perder alcance",
+ "bajada": "Cuándo hay que poner la etiqueta, dónde está el botón y qué hacer con lo que ya publicaste.",
+ "puntos": [
+  "Qué lleva etiqueta y qué no",
+  "El paso a paso en la app",
+  "3 pedidos para revisar tu contenido"
+ ],
+ "archivo": "E:/reels/EST-0194/lead-magnet/etiqueta-ia.zip",
+ "boton": "Descargar la guía rápida",
+ "portada": "E:/reels/EST-0194/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "ETIQUETA",
+ "contenido": {
+  "slug": "etiqueta-ia-instagram",
+  "carpeta": "E:/reels/EST-0194/lead-magnet",
+  "p1": {
+   "h2": "Cómo ponerla, <em>en la app</em>",
+   "opciones": [
+    {
+     "k": "Sí",
+     "t": "Lleva etiqueta",
+     "p": "Imágenes, videos y voces hechos con IA que alguien podría creer reales. También un video tuyo con el fondo cambiado o personas agregadas."
+    },
+    {
+     "k": "No",
+     "t": "No hace falta",
+     "p": "Guiones y descripciones escritos con IA, dibujos y animaciones que se nota que lo son, y retoques chicos."
+    },
+    {
+     "k": "Duda",
+     "t": "Ponela igual",
+     "p": "Según Instagram, la etiqueta no te baja el alcance. No ponerla, sí puede."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Armá tu publicación o reel",
+     "p": "Como siempre, hasta la pantalla donde escribís la descripción.",
+     "ok": "ves el botón Compartir"
+    },
+    {
+     "t": "Buscá la etiqueta",
+     "p": "Se llama <b>Agregar etiqueta de IA</b> (Add AI label). Si no la ves, entrá a Más opciones o a Configuración avanzada.",
+     "ok": "encontraste el interruptor"
+    },
+    {
+     "t": "Activala y compartí",
+     "p": "En historias: tocá Más y después la opción de etiqueta de IA.",
+     "ok": "tu publicación dice que tiene IA"
+    },
+    {
+     "t": "¿Tu cuenta es de una persona creada con IA?",
+     "p": "Además, entrá a <b>Editar perfil</b> y activá <b>Perfil generado con IA</b>.",
+     "ok": "la etiqueta aparece en tu perfil"
+    },
+    {
+     "t": "Revisá tus avisos",
+     "p": "Si Instagram deja de recomendar algo tuyo, te llega una notificación: ahí podés sumar la etiqueta o apelar.",
+     "ok": "no tenés avisos pendientes"
+    }
+   ],
+   "aviso": "<b>Qué cambió:</b> desde el 2 de diciembre de 2026, el contenido realista hecho con IA y sin avisar deja de recomendarse a gente nueva. No se borra: lo siguen viendo tus seguidores. Si pasa seguido, puede afectar a toda la cuenta. Los nombres de los botones pueden cambiar según tu versión de la app."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Sirven en Claude, ChatGPT o el asistente que uses.",
+   "pasos": [
+    {
+     "t": "Saber si tengo que avisar",
+     "prompt": "Te cuento cómo hice un contenido para Instagram: [QUÉ PARTES HICE CON IA: IMAGEN, VIDEO, VOZ, TEXTO]. ¿Alguien podría creer que es una foto, un video o una grabación real? Contestame \"avisar\" o \"no hace falta\" y explicame por qué en dos líneas. Si dudás, decime que avise."
+    },
+    {
+     "t": "Revisar lo que ya publiqué",
+     "prompt": "Te paso la lista de mis últimas publicaciones con lo que usé en cada una: [LISTA]. Separá las que parecen reales y tienen IA de las que no. Ordenalas por las que más me conviene revisar primero."
+    },
+    {
+     "t": "Una línea para la descripción",
+     "prompt": "Escribime tres opciones de una línea para avisar en la descripción que [LA VOZ, LA IMAGEN O EL VIDEO] está hecho con IA. Que suene natural, sin pedir disculpas."
+    }
+   ],
+   "costo_titulo": "Dónde confirmarlo",
+   "costo": [
+    [
+     "Ayuda de Instagram",
+     "<a href=\"https://help.instagram.com/761121959519495\">Etiquetas de IA</a>"
+    ],
+    [
+     "Revisado",
+     "28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Hacelo antes de publicar.",
+     "Es más fácil que corregirlo después de un aviso."
+    ],
+    [
+     "La voz también cuenta.",
+     "Si la locución es de IA y suena real, avisá."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}
