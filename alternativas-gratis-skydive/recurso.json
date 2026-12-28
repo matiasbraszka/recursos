@@ -1,0 +1,114 @@
+{
+ "slug": "alternativas-gratis-skydive",
+ "tipo": "Guía gratis",
+ "titulo": "Alternativas gratis a Skydive: cuál te sirve",
+ "resaltar": "cuál te sirve",
+ "bajada": "NOCA, OpenUltron y Stardive: qué hace cada una, con qué equipo va y cómo instalar la más fácil.",
+ "puntos": [
+  "Las 3 alternativas, con su guía",
+  "Los pasos para instalar la más fácil",
+  "3 pedidos para ordenar tu cabeza"
+ ],
+ "archivo": "E:/reels/EST-0177/lead-magnet/alternativas-skydive.zip",
+ "boton": "Descargar los pedidos",
+ "portada": "E:/reels/EST-0177/lead-magnet/portada.jpg",
+ "cta_titulo": "¿Querés esto funcionando en tu negocio?",
+ "cta_bajada": "Escribime y vemos qué se puede automatizar en tu negocio.",
+ "wa_interes": "dejar esto configurado y funcionando en mi negocio",
+ "palabra": "TDAH",
+ "contenido": {
+  "slug": "alternativas-gratis-skydive",
+  "carpeta": "E:/reels/EST-0177/lead-magnet",
+  "p1": {
+   "h2": "La más fácil: <em>OpenUltron</em>",
+   "opciones": [
+    {
+     "k": "La alternativa directa",
+     "t": "NOCA, de NVIDIA",
+     "p": "Maneja una computadora aparte, así nunca toca la tuya. Va en Mac con chip de Apple o Linux, y se usa desde la terminal: no es por voz.<br><a href=\"https://recursos.matiasbraszka.com/noca-agente-nvidia/\">Ver la guía de NOCA</a>"
+    },
+    {
+     "k": "La más fácil, y por voz",
+     "t": "OpenUltron",
+     "p": "Para Windows. Le hablás, abre tus apps, maneja la música y lee tu pantalla. Es la que instalás acá abajo.<br><a href=\"https://recursos.matiasbraszka.com/openultron/\">Ver la guía completa</a>"
+    },
+    {
+     "k": "Para el celular",
+     "t": "Stardive",
+     "p": "Maneja el iPhone con tu voz. Necesita iOS 27 y se instala desde una Mac.<br><a href=\"https://recursos.matiasbraszka.com/stardive-iphone-voz/\">Ver la guía</a>"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revisá tu computadora",
+     "p": "Windows 10 u 11, micrófono y unos GB libres. No hace falta placa de video.",
+     "ok": "cumplís los requisitos"
+    },
+    {
+     "t": "Sacá tu clave gratis",
+     "p": "Entrá a <a href=\"https://build.nvidia.com\">build.nvidia.com</a>, creá una cuenta, abrí un modelo Nemotron y tocá <b>Get API Key</b>.",
+     "ok": "tenés una clave que empieza con nvapi-"
+    },
+    {
+     "t": "Pegá el pedido 1 en Claude Code",
+     "p": "Claude Code hace la instalación y te va pidiendo permiso. Vos leés y aceptás.",
+     "ok": "se abre OpenUltron"
+    },
+    {
+     "t": "Hablale",
+     "p": "Te hace leer tres frases para aprender tu voz. Para pasarlo a español, usá el pedido que está en la <a href=\"https://recursos.matiasbraszka.com/openultron/\">guía completa</a>.",
+     "ok": "te contesta en voz alta"
+    }
+   ],
+   "aviso": "<b>Para que no te sorprenda:</b> tu parte lleva unos minutos, pero las descargas pueden tardar más según tu internet: solo el modelo que funciona sin conexión pesa unos 2 GB. Y no es idéntico a Skydive: para tareas largas dentro de una app, Skydive sigue siendo más completo."
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "El primero va en Claude Code. Los otros sirven con cualquier asistente al que le hables.",
+   "pasos": [
+    {
+     "t": "Instalar OpenUltron",
+     "prompt": "Instalá OpenUltron en esta computadora con Windows. Usá solo el repositorio oficial:\nhttps://github.com/codeWithNitish01/OpenUltron\n\nSeguí su guía para agentes, docs/getting-started/voice-assistant.md. Antes de instalar algo, decime qué falta y esperá mi OK. No borres ni reemplaces programas que ya tenga. Cuando haga falta la clave gratis de NVIDIA, abrime el archivo en el Bloc de notas para que la pegue yo: no me la pidas en el chat. Al terminar, probalo conmigo y dejame un acceso directo en el escritorio."
+    },
+    {
+     "t": "Vaciar la cabeza",
+     "prompt": "Te voy a tirar todo lo que tengo en la cabeza, desordenado. No me interrumpas. Cuando diga \"listo\", separalo en tres listas: para hoy, para esta semana y para soltar. De la primera, decime una sola cosa para empezar ya."
+    },
+    {
+     "t": "Achicar una tarea",
+     "prompt": "Tengo que hacer esto y no arranco: [TAREA]. Partila en pasos de menos de diez minutos y dame solo el primero. Cuando te diga \"hecho\", pasame el que sigue."
+    },
+    {
+     "t": "Volver después de distraerte",
+     "prompt": "Me colgué. Estaba haciendo [TAREA] y llegué hasta [PUNTO]. Resumime en dos líneas dónde estaba y cuál es el próximo paso."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "OpenUltron",
+     "Gratis y de código abierto"
+    ],
+    [
+     "Clave de NVIDIA",
+     "Gratis"
+    ],
+    [
+     "Claude Code",
+     "Necesita un plan pago de Claude. Sin él, podés instalarlo a mano con los pasos del repositorio"
+    ]
+   ],
+   "tips": [
+    [
+     "Una cosa por vez.",
+     "Pedile siempre el próximo paso, no la lista entera."
+    ],
+    [
+     "Hablá sin ordenar.",
+     "De acomodarlo se ocupa el asistente."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}
