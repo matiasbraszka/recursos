@@ -1,0 +1,183 @@
+{
+ "slug": "100-animaciones-con-claude",
+ "tipo": "Guía gratis",
+ "palabra": "ANIMAR",
+ "titulo": "100 animaciones gratis para hacer con Claude: link y tutorial",
+ "resaltar": "link y tutorial",
+ "bajada": "El link a la página, cómo conectar Claude con Blender y los pedidos para adaptar cada animación a tu marca.",
+ "puntos": [
+  "El link a la página, sin registrarte",
+  "Cómo conectar Claude con Blender, paso a paso",
+  "6 pedidos para copiar y pegar"
+ ],
+ "cta_titulo": "¿Querés usar Claude para el contenido de tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué te conviene armar primero.",
+ "wa_interes": "usar Claude para el contenido de mi negocio",
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/reels/EST-0227/lead-magnet/portada.jpg",
+ "contenido": {
+  "slug": "100-animaciones-con-claude",
+  "carpeta": "E:/reels/EST-0227/lead-magnet",
+  "descargas": [
+   {
+    "t": "Abrir la página de las animaciones",
+    "url": "https://zanehoyer.com/"
+   },
+   {
+    "t": "Bajar Claude para escritorio",
+    "url": "https://claude.com/download"
+   },
+   {
+    "t": "Bajar Blender, gratis",
+    "url": "https://www.blender.org/download/",
+    "nota": "La página es de Zane Hoyer, que armó las animaciones y las comparte gratis. Está en inglés, pero no hace falta saberlo: acá te digo qué botón tocar."
+   }
+  ],
+  "p1": {
+   "h2": "De la página a <em>tu animación</em>",
+   "opciones": [
+    {
+     "k": "1",
+     "t": "100 animaciones",
+     "p": "Diez estilos con diez animaciones cada uno: mapas, 3D, documental, estilo Apple, texto en movimiento y más."
+    },
+    {
+     "k": "2",
+     "t": "Un prompt para cada una",
+     "p": "Copiás el texto y la imagen. No tenés que inventar nada."
+    },
+    {
+     "k": "3",
+     "t": "Con tu marca",
+     "p": "Claude cambia los textos, los colores y el producto por los tuyos."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Elegí una animación",
+     "p": "Entrá a <a href=\"https://zanehoyer.com/\" target=\"_blank\" rel=\"noopener\">zanehoyer.com</a> y tocá un estilo. La primera de cada estilo tiene el video terminado. Las otras muestran la imagen final.",
+     "ok": "tenés abierta la que te gusta"
+    },
+    {
+     "t": "Copiá el prompt y bajá la imagen",
+     "p": "Tocá <b>Copy prompt</b> y pegalo en una nota. Después tocá <b>Save image</b>. El botón <b>Customize image</b> no hace falta: abre otra página que cobra con créditos.",
+     "ok": "tenés el texto y la imagen guardados"
+    },
+    {
+     "t": "Instalá los dos programas",
+     "p": "Claude para escritorio y la última versión de Blender. Tiene que ser la app de Claude en la computadora: desde el navegador no se puede conectar.",
+     "ok": "los dos abren"
+    },
+    {
+     "t": "Sumá Blender en Claude",
+     "p": "En Claude, abrí <a href=\"https://claude.ai/desktop/customize/connectors\" target=\"_blank\" rel=\"noopener\">los conectores</a>, buscá <b>Blender</b> y agregalo.",
+     "ok": "Blender aparece en tu lista de conectores"
+    },
+    {
+     "t": "Sumá el complemento en Blender",
+     "p": "Abrí la <a href=\"https://www.blender.org/lab/mcp-server/\" target=\"_blank\" rel=\"noopener\">página oficial del conector</a> al lado de Blender y arrastrá el link de instalación adentro de Blender. Te pide agregar un repositorio llamado <b>lab</b>: aceptá. Arrastrá el mismo link otra vez para instalarlo.",
+     "ok": "figura en Edit, Preferences, Add-ons"
+    },
+    {
+     "t": "Encendé la conexión",
+     "p": "En Blender: <b>Edit, Preferences, Add-ons</b>. Buscá el complemento de MCP, activalo y tocá <b>start MCP server</b>. Esto se hace cada vez que abrís Blender. Después usá el <b>pedido 1</b>.",
+     "ok": "Claude te dice qué escena tenés abierta"
+    },
+    {
+     "t": "Pedí tu animación",
+     "p": "En un chat nuevo de Claude, subí la imagen y pegá el <b>pedido 3</b> con el prompt de la página al final. Completá lo que está entre corchetes.",
+     "ok": "Claude te muestra el cuadro final con tu marca"
+    },
+    {
+     "t": "Corregí y exportá",
+     "p": "Mirá la versión rápida y corregila con el <b>pedido 4</b>. Cuando te guste, pedí la versión en 4K con el <b>pedido 5</b>.",
+     "ok": "tenés el video en tu computadora"
+    }
+   ],
+   "aviso": "<b>Antes de empezar:</b> guardá tus proyectos de Blender y trabajá en un archivo nuevo. Claude hace cambios sobre la escena que tenés abierta.",
+   "capturas": [
+    {
+     "img": "pagina.jpg",
+     "capt": "La página: diez estilos, 100 prompts, sin registrarte."
+    },
+    {
+     "img": "animacion.jpg",
+     "capt": "Adentro de cada animación están Copy prompt y Save image."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Pedidos <em>para copiar</em>",
+   "sub": "Pegalos en Claude y cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "Comprobar la conexión",
+     "prompt": "Fijate si estás conectado con Blender en mi computadora. Decime qué versión tengo y qué escena está abierta. No cambies nada todavía."
+    },
+    {
+     "t": "Si no se conecta",
+     "prompt": "Quiero conectar Claude con Blender en mi computadora, que tiene [WINDOWS O MAC]. Ya hice esto: [CONTAME HASTA DÓNDE LLEGASTE]. Me aparece este error: [PEGÁ EL ERROR]. Guiame de a un paso, en palabras simples, y esperá a que te confirme antes de seguir."
+    },
+    {
+     "t": "Hacer la animación con tu marca",
+     "prompt": "Te paso una imagen y un prompt en inglés. La imagen es la referencia de cómo tiene que verse el cuadro final.\n\nQuiero la misma animación, pero con estos cambios:\n- Textos: [TUS TEXTOS]\n- Colores: [TUS COLORES]\n- Producto u objeto: [TU PRODUCTO]\n\nCómo quiero que trabajes:\n1. Usá Blender, en un archivo nuevo.\n2. Si el prompt nombra un archivo de Blender que no te pasé, armá todo desde cero.\n3. Primero mostrame solo el cuadro final. Esperá mi OK.\n4. Después haceme una versión rápida, en baja calidad, para ver el movimiento. Esperá mi OK.\n5. No exportes en 4K hasta que te lo pida.\n\nEste es el prompt:\n[PEGÁ ACÁ EL PROMPT DE LA PÁGINA]"
+    },
+    {
+     "t": "Corregir el movimiento",
+     "prompt": "Vi la versión rápida. Cambiá solo esto: [POR EJEMPLO: EL TEXTO APARECE TARDE, EN EL SEGUNDO 2]. Dejá todo lo demás igual y mostrame otra versión rápida."
+    },
+    {
+     "t": "Exportar en 4K",
+     "prompt": "Me gusta. Exportala en 4K y guardala en [CARPETA]. Antes de arrancar, decime cuánto calculás que tarda en mi computadora. Cuando termine, abrí el video y revisá que no haya parpadeos, textos cortados ni cuadros vacíos."
+    },
+    {
+     "t": "Seguir con el mismo estilo",
+     "prompt": "Quiero animar el resto de mi video con el mismo estilo de las animaciones que ya hicimos: mismos colores, letras y forma de moverse. Este es el guion: [PEGÁ TU GUION]. Proponeme qué partes conviene animar y qué se vería en cada una. Esperá mi OK antes de hacerlas."
+    }
+   ],
+   "costo_titulo": "Lo que cuesta",
+   "costo": [
+    [
+     "La página",
+     "Gratis y sin registrarte"
+    ],
+    [
+     "Blender",
+     "Gratis"
+    ],
+    [
+     "El conector",
+     "Funciona con cualquier plan de Claude, también el gratis"
+    ],
+    [
+     "Claude",
+     "Cada animación consume del uso de tu plan"
+    ],
+    [
+     "Información",
+     "<a href=\"https://academy.claude.com/tutorials/using-the-blender-connector-in-claude\" target=\"_blank\" rel=\"noopener\">Tutorial oficial de Claude</a>, visto el 28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Empezá por una con video.",
+     "Es la primera de cada estilo. Así sabés cómo se tiene que mover."
+    ],
+    [
+     "El 4K tarda.",
+     "Depende de tu computadora. Por eso conviene corregir todo en la versión rápida."
+    ],
+    [
+     "Poné lo tuyo.",
+     "Usá la animación de base y cambiá los textos, las marcas y las personas que aparecen."
+    ],
+    [
+     "Si usás ChatGPT.",
+     "El prompt de la página es el mismo, pero la conexión de esta guía es la de Claude."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}

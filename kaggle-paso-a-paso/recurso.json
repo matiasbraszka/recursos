@@ -1,0 +1,178 @@
+{
+ "slug": "kaggle-paso-a-paso",
+ "tipo": "Guía gratis",
+ "palabra": "KAGGLE",
+ "titulo": "Kaggle: una máquina de 330 GB de RAM gratis, paso a paso",
+ "resaltar": "paso a paso",
+ "bajada": "Cómo crear la cuenta, elegir la máquina, dejarla trabajando sola y manejarla con Claude Code.",
+ "puntos": [
+  "Los 8 pasos, desde la cuenta hasta el primer trabajo",
+  "Qué máquina elegir y cuántas horas tenés",
+  "Los códigos y los pedidos para copiar y pegar"
+ ],
+ "cta_titulo": "¿Querés usar IA en tu negocio?",
+ "cta_bajada": "Escribime por WhatsApp y vemos qué conviene automatizar primero.",
+ "wa_interes": "usar Claude para automatizar tareas en mi negocio",
+ "link": "",
+ "boton": "Ver la guía",
+ "portada": "E:/reels/EST-0228/lead-magnet/portada.jpg",
+ "contenido": {
+  "slug": "kaggle-paso-a-paso",
+  "carpeta": "E:/reels/EST-0228/lead-magnet",
+  "descargas": [
+   {
+    "t": "Abrir Kaggle",
+    "url": "https://www.kaggle.com/"
+   },
+   {
+    "t": "Ver los límites oficiales",
+    "url": "https://www.kaggle.com/docs/notebooks"
+   }
+  ],
+  "p1": {
+   "h2": "De cero a <em>funcionando</em>",
+   "opciones": [
+    {
+     "k": "TPU",
+     "t": "La de 330 GB de RAM",
+     "p": "96 núcleos. 20 horas por semana, hasta 9 seguidas. Para archivos enormes y modelos preparados para TPU."
+    },
+    {
+     "k": "GPU T4 x2",
+     "t": "Dos placas NVIDIA",
+     "p": "29 GB de RAM. Unas 30 horas por semana, hasta 12 seguidas. Para transcribir audios y usar modelos abiertos."
+    },
+    {
+     "k": "CPU",
+     "t": "Sin acelerador",
+     "p": "4 núcleos y 30 GB de RAM, hasta 12 horas seguidas. Para probar y para tareas simples."
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Creá la cuenta",
+     "p": "Entrá a <a href=\"https://www.kaggle.com/\" target=\"_blank\" rel=\"noopener\">kaggle.com</a> y tocá <b>Register</b> o <b>Sign Up</b>. Podés usar tu cuenta de Google.",
+     "ok": "ves tu foto de perfil arriba a la derecha"
+    },
+    {
+     "t": "Confirmá tu celular",
+     "p": "Tocá tu foto, entrá a <b>Settings</b> y buscá <b>Phone verification</b>. Te llega un código por mensaje. Sin este paso, las placas quedan bloqueadas.",
+     "ok": "tu número figura como verificado"
+    },
+    {
+     "t": "Abrí un notebook",
+     "p": "Tocá <b>Create</b> y después <b>New Notebook</b>. Es una página donde se escribe y se ejecuta código.",
+     "ok": "ves una celda vacía para escribir"
+    },
+    {
+     "t": "Elegí la máquina",
+     "p": "En el panel <b>Settings</b> del notebook, abrí <b>Accelerator</b> y elegí la TPU o la GPU T4 x2. Si hay mucha gente, te deja en espera. Si te pide otra verificación, seguí lo que dice la pantalla.",
+     "ok": "el notebook se reinicia con la máquina elegida"
+    },
+    {
+     "t": "Mirá qué te tocó",
+     "p": "Pegá el <b>código 1</b> en la celda y ejecutala. Te muestra los núcleos y la memoria reales.",
+     "ok": "ves los números de tu máquina"
+    },
+    {
+     "t": "Subí tus archivos",
+     "p": "En el panel <b>Input</b> están las opciones para subir los tuyos o sumar otros con <b>Add Input</b>. Dejalos en privado.",
+     "ok": "tu archivo aparece en la lista"
+    },
+    {
+     "t": "Dejalo trabajando solo",
+     "p": "Tocá <b>Save Version</b> y elegí <b>Save &amp; Run All</b>. Corre en Kaggle, así que podés cerrar la computadora. Guardá los resultados en <b>/kaggle/working</b>: entran hasta 20 GB.",
+     "ok": "la versión figura en ejecución"
+    },
+    {
+     "t": "Hacé que se repita",
+     "p": "En <b>Settings</b>, buscá <b>Schedule a notebook to run</b>. Podés elegir todos los días, todas las semanas o todos los meses.",
+     "ok": "aparece en tus notebooks programados"
+    }
+   ],
+   "aviso": "<b>Para qué se puede usar:</b> los <a href=\"https://www.kaggle.com/terms\" target=\"_blank\" rel=\"noopener\">términos de Kaggle</a> solo permiten el uso personal y no comercial. No lo uses para trabajos de clientes ni subas datos de otras personas. Para eso, conviene un servicio pago.",
+   "capturas": [
+    {
+     "img": "limites.jpg",
+     "capt": "La documentación de Kaggle: 96 núcleos y 330 GB de RAM con la TPU."
+    }
+   ]
+  },
+  "p2": {
+   "h1": "Para <em>copiar y pegar</em>",
+   "sub": "El 1 va en una celda de Kaggle y el 2 en la terminal de tu computadora. Los demás van en Claude Code. Cambiá lo que está entre corchetes.",
+   "pasos": [
+    {
+     "t": "En Kaggle: ver tu máquina",
+     "prompt": "!nproc\n!free -h"
+    },
+    {
+     "t": "En la terminal: conectar Kaggle con tu computadora",
+     "prompt": "pip install kaggle\nkaggle auth login"
+    },
+    {
+     "t": "En Claude Code: la primera prueba",
+     "prompt": "Quiero usar Kaggle desde mi computadora. Ya instalé el programa oficial de Kaggle e inicié sesión. Comprobá que funcione. Después creá un notebook privado que muestre los núcleos, la memoria y la placa que tiene, mandalo a Kaggle con la GPU T4 x2, esperá a que termine y mostrame el resultado. No sé programar: explicame cada paso en palabras simples."
+    },
+    {
+     "t": "Pasar audios largos a texto",
+     "prompt": "Tengo audios míos en la carpeta [CARPETA]. Subilos a Kaggle como datos privados y armá un notebook privado con la GPU T4 x2 que los pase a texto en español con un modelo abierto. Probá primero con uno corto y mostrame cómo queda. Si te digo que sí, seguí con el resto y traeme un archivo de texto por audio, con los minutos marcados."
+    },
+    {
+     "t": "Probar un modelo abierto",
+     "prompt": "Quiero probar en Kaggle un modelo de IA abierto que responda bien en español y entre en la GPU T4 x2. Antes de descargarlo, decime cuál elegiste, cuánto pesa y por qué. Después armá un notebook privado que responda estas preguntas y traeme las respuestas: [TUS PREGUNTAS]."
+    },
+    {
+     "t": "Abrir un Excel gigante",
+     "prompt": "Tengo un archivo muy pesado en [RUTA DEL ARCHIVO] y mi computadora no lo abre. Subilo a Kaggle como dato privado y armá un notebook privado que lo lea. Decime primero cuánta memoria necesita y elegí la máquina más chica que alcance. Quiero saber esto: [TU PREGUNTA]. Traeme la respuesta y una tabla resumida que pueda abrir en mi computadora."
+    }
+   ],
+   "costo_titulo": "Costos y límites",
+   "costo": [
+    [
+     "Kaggle",
+     "Gratis"
+    ],
+    [
+     "TPU",
+     "20 horas por semana, hasta 9 seguidas"
+    ],
+    [
+     "GPU",
+     "30 horas por semana, a veces más. Hasta 12 seguidas"
+    ],
+    [
+     "Claude Code",
+     "Usa tu plan de Claude"
+    ],
+    [
+     "Información",
+     "<a href=\"https://www.kaggle.com/docs/notebooks\" target=\"_blank\" rel=\"noopener\">Notebooks</a>, <a href=\"https://www.kaggle.com/docs/tpu\" target=\"_blank\" rel=\"noopener\">TPU</a> y <a href=\"https://www.kaggle.com/docs/efficient-gpu-usage\" target=\"_blank\" rel=\"noopener\">GPU</a>, vistos el 28/12/2026"
+    ]
+   ],
+   "tips": [
+    [
+     "Apagala cuando termines.",
+     "Prendida sigue gastando tus horas de la semana. Se corta desde Active Events, abajo a la izquierda."
+    ],
+    [
+     "Si no tenés Python.",
+     "Lo necesita el código 2. Pedile a Claude Code que te lo instale."
+    ],
+    [
+     "No la dejes quieta.",
+     "Si no tocás nada por 20 minutos, la sesión se puede cortar. Para trabajos largos, usá el paso 7."
+    ],
+    [
+     "Los 330 GB son de la TPU.",
+     "Con las placas NVIDIA tenés 29 GB de RAM. Los números pueden cambiar: el código 1 te dice los tuyos."
+    ],
+    [
+     "Si Claude Code no llega a usar la TPU.",
+     "Pedile que arme el notebook y elegí la TPU a mano, como en el paso 4."
+    ]
+   ]
+  }
+ },
+ "fecha": "2026-12-28"
+}
